@@ -2,7 +2,17 @@
 
 Hold the black inner carrier fixed and drive the centre shaft. The ratio gives the number of input turns for one turn of the turquoise outer casing. Each ratio uses two opposed cycloids, square OOBB flanges and 6810 casing bearings.
 
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+> AI-generated CAD images and instructions. Errors possible.
+
 [![Assembled gearbox](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/readme/assembled.png)](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/README.md)
+
+## 3D Print
+
+The combined editable printer project is in [`output/main/`](output/main/). Each gearbox has its own editable 3MF in its part folder; print all four named plates for the chosen ratio.
+
+## Assembly
 
 | Reduction | CAD and code | Print kit | Build notes | Assembly viewer | Booklet | Hardware |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +24,3 @@ Hold the black inner carrier fixed and drive the centre shaft. The ratio gives t
 Add the integer reduction to `RATIOS` in the [populate definition](working_oomp_populate.py). Run `python action_make_all.py` from the repository root to build each editable preset, export and check its geometry, and regenerate its print kit, guide and table row. The [shared native master](version_11.solidcraft) contains the design. Above 20:1, eccentricity is 30 mm divided by the reduction so both presets can use the same casing diameter and sleeve size. The build checks the resulting profile, assembly paths and print plates.
 
 The [build entry point](action_make_all.py) uses the configured SolidCraft Python environment, Blender and Bambu Studio.
-
-This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
-
-> AI-generated CAD images and instructions. Errors possible.

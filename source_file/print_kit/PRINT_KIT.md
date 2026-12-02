@@ -6,6 +6,8 @@ Open [the editable P1S project]({kit}) as a project in Bambu Studio. Print each 
 | --- | --- | ---: | ---: |
 {table}
 
+Sort the nut carriers before assembly. At the end that goes on the bench first, the small 6704 shaft tray is black and the larger eight-pocket 6810 tray is teal. Both take a yellow cover. At the finishing end, the one-piece shaft carrier is teal and the one-piece 6810 carrier is black. [Nut-carrier contact sheet](assembly/nut_carriers.png)
+
 Use the P1S 0.4 mm nozzle and textured PEI plate from the OOBB starter. The filament presets are Black 10101, Turquoise 10605 and Sunflower Yellow 10402. The fourth starter slot is unused. The kit uses loose contact sleeves. The alternative meshes (`{excluded}`) are available in [native_parts](native_parts/) for substitutions. See the [gearbox assembly notes](README.md) for hardware and installation order.
 
 ## Rebuilding this kit

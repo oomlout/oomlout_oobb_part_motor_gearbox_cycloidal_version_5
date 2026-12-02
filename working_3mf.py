@@ -81,14 +81,23 @@ def png(image, size):
 
 
 def read_recipe(part, recipe_path):
-    recipe = json.loads(recipe_path.read_text(encoding="utf8"))
     parameters = json.loads((part / "native_export_verification.json").read_text())["parameters"]
+    return resolve_recipe(recipe_path, parameters)
+
+
+def resolve_recipe(recipe_path, parameters):
+    recipe = json.loads(recipe_path.read_text(encoding="utf8"))
     recipe["title"] = recipe["title"].format(reduction=int(parameters["reduction"]))
     for plate in recipe["plates"]:
         for group in plate["groups"]:
             if isinstance(group.get("count"), str):
                 group["count"] = int(parameters[group["count"]])
     return recipe
+
+
+def print_filaments(recipe):
+    return {name: plate["filament"] for plate in recipe["plates"] for group in plate["groups"]
+            for name, *_ in placements(group)}
 
 
 def publish(part, recipe_path):

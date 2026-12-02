@@ -95,17 +95,17 @@ def define_assembly_cards(ratio=20):
         },
         {
             "title": "Place the empty nut trays",
-            "action": "Lower the square socket-side plate. Slide the large black eight-pocket tray and small turquoise four-pocket tray over the standing screws, with both sets of pockets open upward.",
+            "action": "Lower the square socket-side plate. Slide the large teal eight-pocket 6810 tray and small black four-pocket shaft tray over the standing screws, with both sets of pockets open upward.",
             "add": {"output_cap_plate": 12, "carrier_top_nut_tray": 19, "shaft_mount_upper_nut_tray": 25},
         },
         {
             "title": "Load the twelve mounting nuts",
-            "action": "Drop eight M3 nuts into the black tray and four into the turquoise tray. Seat the flats in their pockets while the screw heads remain supported.",
+            "action": "Drop eight M3 nuts into the teal tray and four into the black tray. Seat the flats in their pockets while the screw heads remain supported.",
             "add": {"hardware_carrier_top_mount_nut*": 14, "hardware_shaft_mount_nut_upper*": 14},
         },
         {
             "title": "Close both trays",
-            "action": "Lower the socket-end carrier core over the eight outer nuts and the small shaft nut carrier over the four inner nuts. Both covers should settle flat.",
+            "action": "Lower the large yellow 6810 carrier core onto the teal tray and the small yellow shaft nut carrier onto the black tray. Both covers should settle flat.",
             "add": {"carrier_top": 16, "shaft_mount_upper": 21},
         },
         {
@@ -150,7 +150,7 @@ def define_assembly_cards(ratio=20):
         },
         {
             "title": "Fit the finishing plate and carriers",
-            "action": "Lower the nut-side square plate, carrier core and shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.",
+            "action": "Lower the nut-side square plate, one-piece black 6810 carrier core and one-piece teal shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.",
             "add": {"output_nut_plate": 13, "carrier_bottom": 20, "shaft_mount_lower": 25},
         },
         {
@@ -191,6 +191,7 @@ def define_assembly_book(ratio=20):
             f"Use {ratio} 7 mm OD × 16 mm contact sleeves and six matching guide sleeves.",
             "Use a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk disc screws.",
             "Start at the socket end and build upwards. The two shaft screws stay parallel throughout assembly.",
+            "At the starting end, fit the small black four-pocket tray and large teal eight-pocket tray. Both covers are yellow. At the finishing end, the one-piece shaft carrier is teal and the 6810 carrier is black.",
             f"Mount the black carrier for {ratio}:1 casing output. With the casing fixed, the carrier gives {ratio - 1}:1 in the opposite direction.",
             "Regenerate the drawings from the project root with python working.py --assembly-only.",
             "Clearances and nut access were checked in CAD. Physical fit and load capacity are unverified.",
@@ -199,9 +200,9 @@ def define_assembly_book(ratio=20):
         "signature_pages": 4,
         "summary_step": True,
         "summary_view": "book_cover",
+        "parts_title": "Parts",
         "summary_title": "Printed parts",
         "hardware_title": "Hardware",
-        "viewer_start": "page-03",
         "viewer_layout": "a4-landscape-four-step",
         "logo_svg": "gearbox_native/book/oomlout.svg",
         "logo_symbol_subpaths": 3,

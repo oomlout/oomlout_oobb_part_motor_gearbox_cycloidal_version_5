@@ -18,7 +18,13 @@ Print each plate of the [editable P1S kit](working.3mf) once. It contains 58 pri
 
 Edit the shared master to change all gearboxes. Run `python action_make_all.py` to regenerate the populated ratios. Run `python working.py --assembly-only` to rebuild these instructions from the verified export.
 
+## 3D Print
+
+[Editable four-plate print kit](working.3mf) · [Plate description](plates.yaml) · [Print guide](PRINT_KIT.md). Print all four plates once: two turquoise, one black and one yellow. The combined collection is in [output/main](../../output/main/).
+
 ## Parts
+
+[Nut-carrier colour key](assembly/nut_carriers.png) · [Nut-loading steps](assembly/nut_carrier_steps.png)
 
 [![Labelled exploded assembly](exploded_labeled.png)](exploded_labeled.png)
 
@@ -37,9 +43,9 @@ Hardware for one square-flange gearbox with all mounting pockets populated. Exte
 
 ## Assembly
 
-[Open the assembly viewer](https://oomlout.github.io/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/30-to-1/) · [Download the offline viewer (ZIP)](https://oomlout.github.io/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/30-to-1/downloads/assembly-viewer.zip) · [Download the landscape A4 booklet](assembly/assembly_instructions.pdf)
+[Open the assembly viewer](https://oomlout.github.io/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/30-to-1/) · [Download the landscape A4 booklet](assembly/assembly_instructions.pdf)
 
-Open the downloaded HTML file in a browser for offline use. The viewer starts at steps 1–4. Print the PDF at actual size, using booklet imposition only once if folding it.
+The viewer opens on the cover. Print the PDF at actual size, using booklet imposition only once if folding it.
 
 Prepare a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk screws. Lay out the A and B cam pairs separately. The drawings show the native upper end on the bench, with the shaft screws pointing up.
 
@@ -55,15 +61,15 @@ Prepare a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk 
 
     [![Step 3. Seat the first two bearings](assembly/readme/step_03.png)](assembly/cards/step_03.png)
 
-4. **Place the empty nut trays.** Lower the square socket-side plate. Slide the large black eight-pocket tray and small turquoise four-pocket tray over the standing screws, with both sets of pockets open upward.
+4. **Place the empty nut trays.** Lower the square socket-side plate. Slide the large teal eight-pocket 6810 tray and small black four-pocket shaft tray over the standing screws, with both sets of pockets open upward.
 
     [![Step 4. Place the empty nut trays](assembly/readme/step_04.png)](assembly/cards/step_04.png)
 
-5. **Load the twelve mounting nuts.** Drop eight M3 nuts into the black tray and four into the turquoise tray. Seat the flats in their pockets while the screw heads remain supported.
+5. **Load the twelve mounting nuts.** Drop eight M3 nuts into the teal tray and four into the black tray. Seat the flats in their pockets while the screw heads remain supported.
 
     [![Step 5. Load the twelve mounting nuts](assembly/readme/step_05.png)](assembly/cards/step_05.png)
 
-6. **Close both trays.** Lower the socket-end carrier core over the eight outer nuts and the small shaft nut carrier over the four inner nuts. Both covers should settle flat.
+6. **Close both trays.** Lower the large yellow 6810 carrier core onto the teal tray and the small yellow shaft nut carrier onto the black tray. Both covers should settle flat.
 
     [![Step 6. Close both trays](assembly/readme/step_06.png)](assembly/cards/step_06.png)
 
@@ -99,7 +105,7 @@ Prepare a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk 
 
     [![Step 14. Install A and close its cam](assembly/readme/step_14.png)](assembly/cards/step_14.png)
 
-15. **Fit the finishing plate and carriers.** Lower the nut-side square plate, carrier core and shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.
+15. **Fit the finishing plate and carriers.** Lower the nut-side square plate, one-piece black 6810 carrier core and one-piece teal shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.
 
     [![Step 15. Fit the finishing plate and carriers](assembly/readme/step_15.png)](assembly/cards/step_15.png)
 

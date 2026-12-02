@@ -29,6 +29,10 @@ def draw_exploded(part, views, values, *, bodies=None):
     if bodies is None:
         bodies = exploded_meshes(part, views)
     v11 = 'carrier_top_nut_tray' in bodies
+    if v11:
+        from working_3mf import RECIPES, print_filaments, resolve_recipe
+        slots = print_filaments(resolve_recipe(RECIPES / 'version_11.json', values))
+        palette = {1: (64,72,78), 2: (49,164,150), 3: (244,192,45)}
 
     paper = '#fffdf8'
     ink = '#203746'
@@ -42,9 +46,8 @@ def draw_exploded(part, views, values, *, bodies=None):
     def color(name):
         if name.startswith('hardware_'): return (139,154,163)
         if v11:
-            if name.startswith(('printed_', 'connected_', 'shaft_end_')): return (244,192,45)
-            if name.startswith(('carrier','shaft_cam_')): return (64,72,78)
-            if name.startswith('shaft_mount_'): return (49,164,150)
+            if name in slots: return palette[slots[name]]
+            if name == 'connected_contact_ring': return palette[3]
         if name.startswith(('output_', 'connected_', 'printed_contact')): return (53,150,173)
         if name.startswith(('carrier','printed_drive')): return (92,126,164)
         if name.startswith('rotor_a'): return (71,167,132)

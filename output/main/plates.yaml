@@ -1,0 +1,684 @@
+project: OOBB V11 cycloidal gearboxes
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 8
+files:
+- file: working.3mf
+  sha256: bb6b60185726b3d20594a2d4a315f2d9ff6284108714691853b818927a62e15d
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction
+    name: Manual 20-to-1 gearbox / Turquoise - square housing
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_cap_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_nut_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_cap_cylinder.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_nut_cylinder.stl
+    source_sha256:
+    - aec7875aec0e7e5ef3b6382b641708810a94eb7efc740371b47024a018d4619b
+    - f01e265466dd490560f889bb7e437a7fc27f1badca08c3973133dcecf7d9a452
+    - 730f11903db3ae274834b7947b9249c9ba3a437a5da04f34fe203cd8ec155751
+    - a786fa58ad0b1048195eb626a0f050b2d398716cf958b5caf92033840b4022c7
+    objects:
+    - name: output cap plate
+      filament: 2
+    - name: output nut plate
+      filament: 2
+    - name: output cap cylinder
+      filament: 2
+    - name: output nut cylinder
+      filament: 2
+    printed_pieces: 4
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction
+    name: Manual 20-to-1 gearbox / Turquoise - cycloids, finishing shaft carrier and
+      6810 tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/rotor_a.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/rotor_a_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/rotor_b.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/rotor_b_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_mount_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_top_nut_tray.stl
+    source_sha256:
+    - d857090cdc4a4ae8f59575a7b6b47cc59fac11067fe021b26ac1984f08912184
+    - 26c25dc4b087464e24e5b2f4ac467b169ff613daef55d23501b85733fb8bb153
+    - 73bb29d3c2ba487d943e7f874c8b0f7e0ac6f0fb9950e78c633e1ca59e010d1e
+    - 438d111d10daa9a17e23977570e411c12ec0bb1779cf91fd0d0b948ab351a167
+    - 2773bd97d8704c8ce38c8faec41a4cbee93e4f9e392aa08111d461bf5ae58c68
+    - f407113291b8ef85346c2ac66ecfcbdaa39b98abd0bb640f90eced02388e1859
+    objects:
+    - name: rotor a
+      filament: 2
+    - name: rotor a cap
+      filament: 2
+    - name: rotor b
+      filament: 2
+    - name: rotor b cap
+      filament: 2
+    - name: shaft mount lower
+      filament: 2
+    - name: carrier top nut tray
+      filament: 2
+    printed_pieces: 6
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction
+    name: Manual 20-to-1 gearbox / Black - carriers, eccentric cams and shaft tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_bottom_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_top_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_bottom.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_mount_upper_nut_tray.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_b_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_a_outer.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_a_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_b_outer.stl
+    source_sha256:
+    - 79ae6ff3d913152933139f28e13bb836668463c488f4e855fc806f61c25247d0
+    - 241942b9491a945fa74f2acedb45f0ec498bbbe07db906043a45951c5d208ff9
+    - 22a6c3650b8908ebf754f0338a9508adba9ac96eb30f27de3d51a3ae7ac25d48
+    - d902d8f7664f9914da7580daba2455e4de39601221737767900a3b8b249e86c9
+    - a8900987c758ecdf02663ef8dc464cbbeec0cf65981de9097a7a9b676440ef02
+    - dce5f636d2ca5aa71fbb35c34f68f370d65ac7f5f665e3dfcfbf0f14bec668ec
+    - 9669e4cfd118bf3431d717323e3b288507f1e919d82841973e00e785c8ea0c35
+    - c5d4f9162cbd9593f8116b563b8175d010d375190a6bc206f648bfd5973fdbcb
+    objects:
+    - name: carrier bottom cap
+      filament: 1
+    - name: carrier top cap
+      filament: 1
+    - name: carrier bottom
+      filament: 1
+    - name: shaft mount upper nut tray
+      filament: 1
+    - name: shaft cam b inner
+      filament: 1
+    - name: shaft cam a outer
+      filament: 1
+    - name: shaft cam a inner
+      filament: 1
+    - name: shaft cam b outer
+      filament: 1
+    printed_pieces: 8
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction
+    name: Manual 20-to-1 gearbox / Sunflower yellow - sleeves, end journals and tray
+      covers
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (7).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (8).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (9).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (10).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (11).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (12).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (13).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (14).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (15).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (16).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (17).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (18).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (19).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_contact_sleeve
+      (20).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/printed_drive_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_end_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_end_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_mount_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_top.stl
+    source_sha256:
+    - 496e323be813c69fea9722e20e1d12765df7d131e4f9570f0e7fb7c68fc4dd3b
+    - 9ff963852b14013f43fb008d6c05bcaaddd3ddf1c8d6e3289d8dc2dbd57f478d
+    - bf1ebb36da8abf57123ffe094c6bb654fe27b0b7dd9f9f4b40f40225457716a6
+    - 273325487c30d399c25e16a2f4f4569b995416a5a6fcca4e10a4db67835a592d
+    - 38d385be1df4e8fcae6bdef067eb4f085e2d27f3df69f8f2bb5bf72a1ff2eef8
+    - 4ea05cbdae2e880330a52bab7b6876efedecd213c7f64d263412930cfd3d6520
+    - 3268bc20e52cd927cbd9de0a708034b42fb9498c743b1485733d51e807c52088
+    - 2c944fa954595da88f2e9501c4f283f4c53227c1424d9d09448a5fdc3d4ab63d
+    - a4278c269f971e169d7ac0ea408e63e58a88e667afebd85d9fd92252aff70f1c
+    - 9977aeada972ef93add451eb74251e72e20d2f6d7857f1af1207a05693cd31fa
+    - 77e1899859797703696ac51f5fe7848f60143d1f82c42c76f5196c3653d102d6
+    - b6b026ceac478d279f98f9feda558ed20df3c326730954a57f436f8661fc69c7
+    - 4b0f19c074954171814dc493d457715914a9b1475536e870b233f8ca04f6145e
+    - 7bfdda694aa6989fa37a5afbfecd308acdf3c82f12e9a404cd12b2b08ac2c069
+    - c9b8b0f163bca65cf49b10616625e204119414db32b58e2dda44c56760b1b3b7
+    - a86147de344fe9dce04c563b058bb188e0a2b68ccd37eb18af226266aaaff408
+    - a524293914826b65415e82e6e73d0378e234dd53d3fe7345d91d121bb641f369
+    - 7f0f3fe7efdbc1b9ff6ae4bac0ffb2b47b878c07c74be766b1fe7e548672fafa
+    - 7871bbab09bfbbf60690342eb3abb45c0fc12f664ff1dbdcc80f534ade7f52e7
+    - 0f849dbe1692a9cabfdb1769fbdbc6a2e803e5b492a6a18ad4dc91b7ef8dc11e
+    - ace729f7d58a3b271cfd607fced6361efdff609829459fa21a44ad7f7c014f78
+    - f0b2d6e39b92806bbb700ef71812a5cc9ae9abcedd8944fcf5a45d7f025d79d2
+    - 106d71fd41712efda90a0c5f236e22bd75f2eeb058f581e3b45ca55c2fa1a430
+    - 942993e42e692909ed1131024d58889ee7a49963bb1623d6b1a1f452d881aba5
+    - f82bc1b3b8b7607e819aae5e0c33d1968847d159c73a973a032602485e9a42cf
+    - 32e8419dd1a8783c6e20e6b11a4fbb30c6d1fa7a7705ebec7d5172c671387f75
+    - 0ac372111151c452c91eafa671896777b4045cfe3bebab69a993a11c01795d3d
+    - 1b3efda848399633f1cb9334668cce87ce4dcfa6a61e6d82afa58252d883d7b4
+    - 3ff38e4a8145b08a54d0fa9c2e35bbe1955df5244d9bdf54e1d95a8cfd120e75
+    - aa27c649c1dabb67c7de39e38e9d715deb938e9fb27dabc852ef9bb632ba3bc6
+    objects:
+    - name: printed contact sleeve
+      filament: 3
+    - name: printed contact sleeve (2)
+      filament: 3
+    - name: printed contact sleeve (3)
+      filament: 3
+    - name: printed contact sleeve (4)
+      filament: 3
+    - name: printed contact sleeve (5)
+      filament: 3
+    - name: printed contact sleeve (6)
+      filament: 3
+    - name: printed contact sleeve (7)
+      filament: 3
+    - name: printed contact sleeve (8)
+      filament: 3
+    - name: printed contact sleeve (9)
+      filament: 3
+    - name: printed contact sleeve (10)
+      filament: 3
+    - name: printed contact sleeve (11)
+      filament: 3
+    - name: printed contact sleeve (12)
+      filament: 3
+    - name: printed contact sleeve (13)
+      filament: 3
+    - name: printed contact sleeve (14)
+      filament: 3
+    - name: printed contact sleeve (15)
+      filament: 3
+    - name: printed contact sleeve (16)
+      filament: 3
+    - name: printed contact sleeve (17)
+      filament: 3
+    - name: printed contact sleeve (18)
+      filament: 3
+    - name: printed contact sleeve (19)
+      filament: 3
+    - name: printed contact sleeve (20)
+      filament: 3
+    - name: printed drive sleeve
+      filament: 3
+    - name: printed drive sleeve (2)
+      filament: 3
+    - name: printed drive sleeve (3)
+      filament: 3
+    - name: printed drive sleeve (4)
+      filament: 3
+    - name: printed drive sleeve (5)
+      filament: 3
+    - name: printed drive sleeve (6)
+      filament: 3
+    - name: shaft end upper
+      filament: 3
+    - name: shaft end lower
+      filament: 3
+    - name: shaft mount upper
+      filament: 3
+    - name: carrier top
+      filament: 3
+    printed_pieces: 30
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction
+    name: Manual 30-to-1 gearbox / Turquoise - square housing
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_cap_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_nut_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_cap_cylinder.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_nut_cylinder.stl
+    source_sha256:
+    - 3336e49a37c2a6b121e7c4a6fef6c9fe2c2a7bf603a39ba9a68e4b30fa8637cd
+    - 067700ffd955752ffa028f55d14a0166ca2da3daeeb887b4d5046e0a02aaab66
+    - af99cde6f274df96e7fd14711cacc749ca583aa9d04422264c048a2b6dc39823
+    - 0a1581b402ff891d07781794e33cad68063cd20fb5c385e2b0557fed4b594be9
+    objects:
+    - name: output cap plate
+      filament: 2
+    - name: output nut plate
+      filament: 2
+    - name: output cap cylinder
+      filament: 2
+    - name: output nut cylinder
+      filament: 2
+    printed_pieces: 4
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction
+    name: Manual 30-to-1 gearbox / Turquoise - cycloids, finishing shaft carrier and
+      6810 tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_a.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_a_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_b.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_b_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top_nut_tray.stl
+    source_sha256:
+    - 93702b24aab0ed09d5a4b0404e1be4527ce3d5bd222858f49e43db8046622b10
+    - d2707d25a703926b5d2e186fb6ab8b3f168c5f8d4c393ee013ba9e47c3a766bb
+    - f1a8634730defbedd93ced3f3b265bd76ab6afe50c6626c8701c2244a022c892
+    - 0a891e54adf9457f69ed97d80ed98c7bd1abfb0024b26bdf851bc49d924d0524
+    - 2773bd97d8704c8ce38c8faec41a4cbee93e4f9e392aa08111d461bf5ae58c68
+    - f407113291b8ef85346c2ac66ecfcbdaa39b98abd0bb640f90eced02388e1859
+    objects:
+    - name: rotor a
+      filament: 2
+    - name: rotor a cap
+      filament: 2
+    - name: rotor b
+      filament: 2
+    - name: rotor b cap
+      filament: 2
+    - name: shaft mount lower
+      filament: 2
+    - name: carrier top nut tray
+      filament: 2
+    printed_pieces: 6
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction
+    name: Manual 30-to-1 gearbox / Black - carriers, eccentric cams and shaft tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_bottom_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_bottom.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_upper_nut_tray.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_b_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_a_outer.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_a_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_b_outer.stl
+    source_sha256:
+    - 79ae6ff3d913152933139f28e13bb836668463c488f4e855fc806f61c25247d0
+    - 241942b9491a945fa74f2acedb45f0ec498bbbe07db906043a45951c5d208ff9
+    - 22a6c3650b8908ebf754f0338a9508adba9ac96eb30f27de3d51a3ae7ac25d48
+    - d902d8f7664f9914da7580daba2455e4de39601221737767900a3b8b249e86c9
+    - 67804a3027177ce0694da871b1e70d5eefe79ad9a1196c59d9d8ca3fa5888999
+    - 56af816e06b1b2f7bc69bb0bc496406d490b1e2470357564f7da116009dd503b
+    - da5c4d120d306779b693f0a5853d4d205645305ea396982f4952967b68f661b3
+    - 61eb43ce71bf103679ca61b1c8e4b87b28d75bf2db2c3a9cbb2ec241b430b62c
+    objects:
+    - name: carrier bottom cap
+      filament: 1
+    - name: carrier top cap
+      filament: 1
+    - name: carrier bottom
+      filament: 1
+    - name: shaft mount upper nut tray
+      filament: 1
+    - name: shaft cam b inner
+      filament: 1
+    - name: shaft cam a outer
+      filament: 1
+    - name: shaft cam a inner
+      filament: 1
+    - name: shaft cam b outer
+      filament: 1
+    printed_pieces: 8
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction
+    name: Manual 30-to-1 gearbox / Sunflower yellow - sleeves, end journals and tray
+      covers
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (7).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (8).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (9).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (10).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (11).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (12).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (13).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (14).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (15).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (16).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (17).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (18).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (19).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (20).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (21).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (22).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (23).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (24).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (25).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (26).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (27).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (28).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (29).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (30).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_end_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_end_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top.stl
+    source_sha256:
+    - 496e323be813c69fea9722e20e1d12765df7d131e4f9570f0e7fb7c68fc4dd3b
+    - 6bbc19dd337da3163a190f6de7c45456b67778e178bbfec9eef75776ad0e9d47
+    - 23918aeba32686e838f4ff10c5736120539f5aa8d97c0aa59e097ff70b263602
+    - bf1ebb36da8abf57123ffe094c6bb654fe27b0b7dd9f9f4b40f40225457716a6
+    - 42ea9501bd04c71e5e13e5a7bac87f8e24dc863c22c818945f5d5a38da9823ce
+    - c62871c8077e970cdda2f30007d31720a08495cc5b3783faa24e4309521fe0a8
+    - 38d385be1df4e8fcae6bdef067eb4f085e2d27f3df69f8f2bb5bf72a1ff2eef8
+    - 6828f4f3627fda1ca83e29a7a54d5a987ec42e9705ac3e2d9b0d34c795da2825
+    - fac103c1cf69461508b47e9383abf9897bfb8c3f5a11e4073b5d41871988f672
+    - 3268bc20e52cd927cbd9de0a708034b42fb9498c743b1485733d51e807c52088
+    - 0cfcc43d31d2b324ff718287961c8b4a91e7bcf28520bf6611b75c7b4a9dc198
+    - 2a7cdbaed6f920682a4e52f87ea849314ddf51b81cea273f7cbfb2ba534bf00a
+    - a4278c269f971e169d7ac0ea408e63e58a88e667afebd85d9fd92252aff70f1c
+    - 58357b11dce73c10f406f5700e142fd24aff9572589e050ada56e0360b864210
+    - feda4e9f7f619d92f13525d967c7fc61236631cf0dddaacf439725432f3ffe44
+    - 77e1899859797703696ac51f5fe7848f60143d1f82c42c76f5196c3653d102d6
+    - 8d369d34143aa19e8e0ea3d5966979a154ef5b0ce73bb587a655be25526efb7c
+    - 937743657e6f0f1022dc67875abf557fd59d337ad4e1b3e4ab4755eb562c5e7c
+    - 4b0f19c074954171814dc493d457715914a9b1475536e870b233f8ca04f6145e
+    - 91b564612fa2cbb24c6f9e6515b8d31a6ab7cd6674a47b7dde2f80b2d5ac4e4e
+    - 02da9e070b67b07c93c4e52b1f427d2b7d2e14c9ef0b7500a498a9823f57b66b
+    - c9b8b0f163bca65cf49b10616625e204119414db32b58e2dda44c56760b1b3b7
+    - cb14a11267e0de9d18ee9108a6d88969c3f876eb01225210cf2fc2c3d9138647
+    - d097bda75309049499db2195c1f8ce01c32362b1cbcfaab77f1120917bc58ede
+    - a524293914826b65415e82e6e73d0378e234dd53d3fe7345d91d121bb641f369
+    - 92e88afec852122f214e1088824bd78eaf849fb95e81952cbd5e7066fc09054f
+    - be8223c1d580d26e2eb0031b148f9e4d94017d0e158a0de259a4059bb41a49f1
+    - 7871bbab09bfbbf60690342eb3abb45c0fc12f664ff1dbdcc80f534ade7f52e7
+    - 8ddc050790c4cdaef658283465b3362bca9c887f359bc8277f4919da211192b3
+    - b07153272f2770a926ef4601587d3806e17c07088fb7ae74554eb987487d3cce
+    - ace729f7d58a3b271cfd607fced6361efdff609829459fa21a44ad7f7c014f78
+    - f0b2d6e39b92806bbb700ef71812a5cc9ae9abcedd8944fcf5a45d7f025d79d2
+    - 106d71fd41712efda90a0c5f236e22bd75f2eeb058f581e3b45ca55c2fa1a430
+    - 942993e42e692909ed1131024d58889ee7a49963bb1623d6b1a1f452d881aba5
+    - f82bc1b3b8b7607e819aae5e0c33d1968847d159c73a973a032602485e9a42cf
+    - 32e8419dd1a8783c6e20e6b11a4fbb30c6d1fa7a7705ebec7d5172c671387f75
+    - 0ac372111151c452c91eafa671896777b4045cfe3bebab69a993a11c01795d3d
+    - 1b3efda848399633f1cb9334668cce87ce4dcfa6a61e6d82afa58252d883d7b4
+    - 3ff38e4a8145b08a54d0fa9c2e35bbe1955df5244d9bdf54e1d95a8cfd120e75
+    - aa27c649c1dabb67c7de39e38e9d715deb938e9fb27dabc852ef9bb632ba3bc6
+    objects:
+    - name: printed contact sleeve
+      filament: 3
+    - name: printed contact sleeve (2)
+      filament: 3
+    - name: printed contact sleeve (3)
+      filament: 3
+    - name: printed contact sleeve (4)
+      filament: 3
+    - name: printed contact sleeve (5)
+      filament: 3
+    - name: printed contact sleeve (6)
+      filament: 3
+    - name: printed contact sleeve (7)
+      filament: 3
+    - name: printed contact sleeve (8)
+      filament: 3
+    - name: printed contact sleeve (9)
+      filament: 3
+    - name: printed contact sleeve (10)
+      filament: 3
+    - name: printed contact sleeve (11)
+      filament: 3
+    - name: printed contact sleeve (12)
+      filament: 3
+    - name: printed contact sleeve (13)
+      filament: 3
+    - name: printed contact sleeve (14)
+      filament: 3
+    - name: printed contact sleeve (15)
+      filament: 3
+    - name: printed contact sleeve (16)
+      filament: 3
+    - name: printed contact sleeve (17)
+      filament: 3
+    - name: printed contact sleeve (18)
+      filament: 3
+    - name: printed contact sleeve (19)
+      filament: 3
+    - name: printed contact sleeve (20)
+      filament: 3
+    - name: printed contact sleeve (21)
+      filament: 3
+    - name: printed contact sleeve (22)
+      filament: 3
+    - name: printed contact sleeve (23)
+      filament: 3
+    - name: printed contact sleeve (24)
+      filament: 3
+    - name: printed contact sleeve (25)
+      filament: 3
+    - name: printed contact sleeve (26)
+      filament: 3
+    - name: printed contact sleeve (27)
+      filament: 3
+    - name: printed contact sleeve (28)
+      filament: 3
+    - name: printed contact sleeve (29)
+      filament: 3
+    - name: printed contact sleeve (30)
+      filament: 3
+    - name: printed drive sleeve
+      filament: 3
+    - name: printed drive sleeve (2)
+      filament: 3
+    - name: printed drive sleeve (3)
+      filament: 3
+    - name: printed drive sleeve (4)
+      filament: 3
+    - name: printed drive sleeve (5)
+      filament: 3
+    - name: printed drive sleeve (6)
+      filament: 3
+    - name: shaft end upper
+      filament: 3
+    - name: shaft end lower
+      filament: 3
+    - name: shaft mount upper
+      filament: 3
+    - name: carrier top
+      filament: 3
+    printed_pieces: 40
+    notes: Use the complete set of named plates for this gearbox.
+makerworld:
+  category: null
+  license: null
+  design_type: Original
+  design_credits: null
+  original_model_url: null
+  assembly: null
+  hardware: null
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: OOBB V11 cycloidal gearboxes
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  - slot: 3
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#FEC600'
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#000000, #00B1B7, #FEC600'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: OOBB V11 cycloidal gearboxes · 1–8
+    description: Catalogue plates 1–8. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+slice_validation:
+- file: working.3mf
+  sha256: bb6b60185726b3d20594a2d4a315f2d9ff6284108714691853b818927a62e15d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 10002715
+    warnings: ''
+  - plate: 2
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2902889
+    warnings: ''
+  - plate: 3
+    objects: 8
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4778930
+    warnings: ''
+  - plate: 4
+    objects: 30
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 6319295
+    warnings: ''
+  - plate: 5
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 14221314
+    warnings: ''
+  - plate: 6
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3020336
+    warnings: ''
+  - plate: 7
+    objects: 8
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4781376
+    warnings: ''
+  - plate: 8
+    objects: 40
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 7918421
+    warnings: ''

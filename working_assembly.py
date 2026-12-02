@@ -15,7 +15,7 @@ from PIL import Image
 from gearbox_native.book import booklet, viewer
 from gearbox_native.book.geometry import ROOT, digest, geometry_index, meshes
 from working_oomp_populate import define_assembly_book, define_assembly_cards
-from working_3mf import RECIPES, placements, read_recipe
+from working_3mf import RECIPES, print_filaments, read_recipe
 
 BOOK = ROOT / "gearbox_native/book"
 STYLE = dict(page_mm=[297,210], columns=2, rows=2, margin_mm=6, gutter_mm=4,
@@ -28,8 +28,8 @@ def inventory(part, proof):
     """A cap and its threaded shank are separate CAD bodies on the same screw."""
     catalogue = json.loads((ROOT / "presentation/project.json").read_text(encoding="utf8"))
     recipe = read_recipe(part, RECIPES / "version_11.json")
-    printable = {name for plate in recipe["plates"] for group in plate["groups"]
-                 for name, *_ in placements(group)}
+    slots = print_filaments(recipe)
+    printable = set(slots)
     printed_labels = {key: next((p["name"] for p in catalogue["printed_parts"]
                                  if re.search(p["scene_pattern"], key)), key) for key in printable}
     printed_labels.update(carrier_top_nut_tray="Carrier nut tray",
@@ -45,8 +45,8 @@ def inventory(part, proof):
             if key.startswith("printed_"):
                 label = ("Contact" if "contact" in key else "Guide")+" sleeve 7 × 16 mm"
             record = {"name": label, "id": key, "provenance": "Native CAD body"}
-            colour = ("yellow" if key.startswith(("printed_", "shaft_end")) else
-                      "black" if key.startswith(("carrier", "shaft_cam")) else "teal")
+            colour = {1: "black", 2: "teal", 3: "yellow"}[slots[name]]
+            record["colour"] = colour
             physical = name
         else:
             canonical = name.replace("hardware_ring_cap_heads","hardware_ring_M3_shanks").replace("hardware_drive_caps","hardware_drive_shanks")
@@ -159,6 +159,8 @@ def publish(part, views=None):
         raise ValueError("The assembly inventory differs from the evaluated ring pattern")
     data["source_logo_sha256"] = digest(BOOK / "oomlout.svg")
     render(part,output,index,plan)
+    from gearbox_native.book import carrier_sheets
+    carrier_sheets.write(output, data)
     booklet.publish(output=output,data=data)
     booklet.review_outputs(output=output,data=data)
     viewer.publish(output=output,data=data)

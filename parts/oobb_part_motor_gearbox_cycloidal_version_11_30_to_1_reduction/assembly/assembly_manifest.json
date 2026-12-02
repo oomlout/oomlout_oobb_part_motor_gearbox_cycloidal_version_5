@@ -13,6 +13,7 @@
       "Use 30 7 mm OD \u00d7 16 mm contact sleeves and six matching guide sleeves.",
       "Use a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk disc screws.",
       "Start at the socket end and build upwards. The two shaft screws stay parallel throughout assembly.",
+      "At the starting end, fit the small black four-pocket tray and large teal eight-pocket tray. Both covers are yellow. At the finishing end, the one-piece shaft carrier is teal and the 6810 carrier is black.",
       "Mount the black carrier for 30:1 casing output. With the casing fixed, the carrier gives 29:1 in the opposite direction.",
       "Regenerate the drawings from the project root with python working.py --assembly-only.",
       "Clearances and nut access were checked in CAD. Physical fit and load capacity are unverified.",
@@ -21,12 +22,13 @@
     "signature_pages": 4,
     "summary_step": true,
     "summary_view": "book_cover",
+    "parts_title": "Parts",
     "summary_title": "Printed parts",
     "hardware_title": "Hardware",
-    "viewer_start": "page-03",
     "viewer_layout": "a4-landscape-four-step",
     "logo_svg": "gearbox_native/book/oomlout.svg",
-    "logo_symbol_subpaths": 3
+    "logo_symbol_subpaths": 3,
+    "viewer_start": "page-01"
   },
   "style": {
     "page_mm": [
@@ -54,6 +56,7 @@
       "name": "Starting E journal",
       "id": "shaft_end_upper",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "shaft_end_upper",
       "quantity": 1
     },
@@ -61,6 +64,7 @@
       "name": "Starting carrier cap",
       "id": "carrier_top_cap",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "carrier_top_cap",
       "quantity": 1
     },
@@ -68,6 +72,7 @@
       "name": "Starting bearing cylinder",
       "id": "output_cap_cylinder",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "output_cap_cylinder",
       "quantity": 1
     },
@@ -123,6 +128,7 @@
       "name": "Carrier nut tray",
       "id": "carrier_top_nut_tray",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "carrier_top_nut_tray",
       "quantity": 1
     },
@@ -130,6 +136,7 @@
       "name": "Shaft nut tray",
       "id": "shaft_mount_upper_nut_tray",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "shaft_mount_upper_nut_tray",
       "quantity": 1
     },
@@ -137,6 +144,7 @@
       "name": "Starting OOBB plate",
       "id": "output_cap_plate",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "output_cap_plate",
       "quantity": 1
     },
@@ -156,6 +164,7 @@
       "name": "Starting carrier core",
       "id": "carrier_top",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "carrier_top",
       "quantity": 1
     },
@@ -163,6 +172,7 @@
       "name": "Starting N nut carrier",
       "id": "shaft_mount_upper",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "shaft_mount_upper",
       "quantity": 1
     },
@@ -170,6 +180,7 @@
       "name": "Contact sleeve 7 \u00d7 16 mm",
       "id": "printed_contact_sleeve",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "printed_contact_sleeve",
       "quantity": 30
     },
@@ -177,6 +188,7 @@
       "name": "Guide sleeve 7 \u00d7 16 mm",
       "id": "printed_drive_sleeve",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "printed_drive_sleeve",
       "quantity": 6
     },
@@ -184,6 +196,7 @@
       "name": "B outer C half",
       "id": "shaft_cam_b_outer",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "shaft_cam_b_outer",
       "quantity": 1
     },
@@ -203,6 +216,7 @@
       "name": "Disc B screw half",
       "id": "rotor_b",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "rotor_b",
       "quantity": 1
     },
@@ -210,6 +224,7 @@
       "name": "Disc B nut half",
       "id": "rotor_b_cap",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "rotor_b_cap",
       "quantity": 1
     },
@@ -217,6 +232,7 @@
       "name": "B inner C half",
       "id": "shaft_cam_b_inner",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "shaft_cam_b_inner",
       "quantity": 1
     },
@@ -224,6 +240,7 @@
       "name": "A inner C half",
       "id": "shaft_cam_a_inner",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "shaft_cam_a_inner",
       "quantity": 1
     },
@@ -231,6 +248,7 @@
       "name": "Disc A screw half",
       "id": "rotor_a",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "rotor_a",
       "quantity": 1
     },
@@ -238,6 +256,7 @@
       "name": "Disc A nut half",
       "id": "rotor_a_cap",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "rotor_a_cap",
       "quantity": 1
     },
@@ -245,6 +264,7 @@
       "name": "A outer C half",
       "id": "shaft_cam_a_outer",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "shaft_cam_a_outer",
       "quantity": 1
     },
@@ -252,6 +272,7 @@
       "name": "Finishing OOBB plate",
       "id": "output_nut_plate",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "output_nut_plate",
       "quantity": 1
     },
@@ -259,6 +280,7 @@
       "name": "Finishing carrier core",
       "id": "carrier_bottom",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "carrier_bottom",
       "quantity": 1
     },
@@ -266,6 +288,7 @@
       "name": "Finishing N nut carrier",
       "id": "shaft_mount_lower",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "shaft_mount_lower",
       "quantity": 1
     },
@@ -273,6 +296,7 @@
       "name": "Finishing E journal",
       "id": "shaft_end_lower",
       "provenance": "Native CAD body",
+      "colour": "yellow",
       "key": "shaft_end_lower",
       "quantity": 1
     },
@@ -280,6 +304,7 @@
       "name": "Finishing carrier cap",
       "id": "carrier_bottom_cap",
       "provenance": "Native CAD body",
+      "colour": "black",
       "key": "carrier_bottom_cap",
       "quantity": 1
     },
@@ -287,6 +312,7 @@
       "name": "Finishing bearing cylinder",
       "id": "output_nut_cylinder",
       "provenance": "Native CAD body",
+      "colour": "teal",
       "key": "output_nut_cylinder",
       "quantity": 1
     }
@@ -408,7 +434,7 @@
     {
       "key": "step_04",
       "title": "Place the empty nut trays",
-      "action": "Lower the square socket-side plate. Slide the large black eight-pocket tray and small turquoise four-pocket tray over the standing screws, with both sets of pockets open upward.",
+      "action": "Lower the square socket-side plate. Slide the large teal eight-pocket 6810 tray and small black four-pocket shaft tray over the standing screws, with both sets of pockets open upward.",
       "add": [
         "output_cap_plate",
         "carrier_top_nut_tray",
@@ -423,7 +449,7 @@
     {
       "key": "step_05",
       "title": "Load the twelve mounting nuts",
-      "action": "Drop eight M3 nuts into the black tray and four into the turquoise tray. Seat the flats in their pockets while the screw heads remain supported.",
+      "action": "Drop eight M3 nuts into the teal tray and four into the black tray. Seat the flats in their pockets while the screw heads remain supported.",
       "add": [
         "hardware_carrier_top_mount_nut_1",
         "hardware_carrier_top_mount_nut_2",
@@ -445,7 +471,7 @@
     {
       "key": "step_06",
       "title": "Close both trays",
-      "action": "Lower the socket-end carrier core over the eight outer nuts and the small shaft nut carrier over the four inner nuts. Both covers should settle flat.",
+      "action": "Lower the large yellow 6810 carrier core onto the teal tray and the small yellow shaft nut carrier onto the black tray. Both covers should settle flat.",
       "add": [
         "carrier_top",
         "shaft_mount_upper"
@@ -604,7 +630,7 @@
     {
       "key": "step_15",
       "title": "Fit the finishing plate and carriers",
-      "action": "Lower the nut-side square plate, carrier core and shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.",
+      "action": "Lower the nut-side square plate, one-piece black 6810 carrier core and one-piece teal shaft nut carrier. Seat the six guide sleeves in the matching recesses. Keep both sets of mounting pockets facing up.",
       "add": [
         "output_nut_plate",
         "carrier_bottom",
@@ -756,6 +782,7 @@
         "name": "Starting E journal",
         "id": "shaft_end_upper",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "shaft_end_upper",
         "quantity": 1
       },
@@ -763,6 +790,7 @@
         "name": "Starting carrier cap",
         "id": "carrier_top_cap",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "carrier_top_cap",
         "quantity": 1
       },
@@ -770,6 +798,7 @@
         "name": "Starting bearing cylinder",
         "id": "output_cap_cylinder",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "output_cap_cylinder",
         "quantity": 1
       },
@@ -777,6 +806,7 @@
         "name": "Carrier nut tray",
         "id": "carrier_top_nut_tray",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "carrier_top_nut_tray",
         "quantity": 1
       },
@@ -784,6 +814,7 @@
         "name": "Shaft nut tray",
         "id": "shaft_mount_upper_nut_tray",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "shaft_mount_upper_nut_tray",
         "quantity": 1
       },
@@ -791,6 +822,7 @@
         "name": "Starting OOBB plate",
         "id": "output_cap_plate",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "output_cap_plate",
         "quantity": 1
       },
@@ -798,6 +830,7 @@
         "name": "Starting carrier core",
         "id": "carrier_top",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "carrier_top",
         "quantity": 1
       },
@@ -805,6 +838,7 @@
         "name": "Starting N nut carrier",
         "id": "shaft_mount_upper",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "shaft_mount_upper",
         "quantity": 1
       },
@@ -812,6 +846,7 @@
         "name": "Contact sleeve 7 \u00d7 16 mm",
         "id": "printed_contact_sleeve",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "printed_contact_sleeve",
         "quantity": 30
       },
@@ -819,6 +854,7 @@
         "name": "Guide sleeve 7 \u00d7 16 mm",
         "id": "printed_drive_sleeve",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "printed_drive_sleeve",
         "quantity": 6
       },
@@ -826,6 +862,7 @@
         "name": "B outer C half",
         "id": "shaft_cam_b_outer",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "shaft_cam_b_outer",
         "quantity": 1
       },
@@ -833,6 +870,7 @@
         "name": "Disc B screw half",
         "id": "rotor_b",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "rotor_b",
         "quantity": 1
       },
@@ -840,6 +878,7 @@
         "name": "Disc B nut half",
         "id": "rotor_b_cap",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "rotor_b_cap",
         "quantity": 1
       },
@@ -847,6 +886,7 @@
         "name": "B inner C half",
         "id": "shaft_cam_b_inner",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "shaft_cam_b_inner",
         "quantity": 1
       },
@@ -854,6 +894,7 @@
         "name": "A inner C half",
         "id": "shaft_cam_a_inner",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "shaft_cam_a_inner",
         "quantity": 1
       },
@@ -861,6 +902,7 @@
         "name": "Disc A screw half",
         "id": "rotor_a",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "rotor_a",
         "quantity": 1
       },
@@ -868,6 +910,7 @@
         "name": "Disc A nut half",
         "id": "rotor_a_cap",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "rotor_a_cap",
         "quantity": 1
       },
@@ -875,6 +918,7 @@
         "name": "A outer C half",
         "id": "shaft_cam_a_outer",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "shaft_cam_a_outer",
         "quantity": 1
       },
@@ -882,6 +926,7 @@
         "name": "Finishing OOBB plate",
         "id": "output_nut_plate",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "output_nut_plate",
         "quantity": 1
       },
@@ -889,6 +934,7 @@
         "name": "Finishing carrier core",
         "id": "carrier_bottom",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "carrier_bottom",
         "quantity": 1
       },
@@ -896,6 +942,7 @@
         "name": "Finishing N nut carrier",
         "id": "shaft_mount_lower",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "shaft_mount_lower",
         "quantity": 1
       },
@@ -903,6 +950,7 @@
         "name": "Finishing E journal",
         "id": "shaft_end_lower",
         "provenance": "Native CAD body",
+        "colour": "yellow",
         "key": "shaft_end_lower",
         "quantity": 1
       },
@@ -910,6 +958,7 @@
         "name": "Finishing carrier cap",
         "id": "carrier_bottom_cap",
         "provenance": "Native CAD body",
+        "colour": "black",
         "key": "carrier_bottom_cap",
         "quantity": 1
       },
@@ -917,6 +966,7 @@
         "name": "Finishing bearing cylinder",
         "id": "output_nut_cylinder",
         "provenance": "Native CAD body",
+        "colour": "teal",
         "key": "output_nut_cylinder",
         "quantity": 1
       }
@@ -1004,6 +1054,9 @@
       "kind": "details"
     },
     {
+      "kind": "parts"
+    },
+    {
       "kind": "instructions",
       "group": 0
     },
@@ -1028,13 +1081,14 @@
       "number": 20
     },
     {
-      "kind": "spacer"
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
-      "kind": "spacer"
-    },
-    {
-      "kind": "parts"
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
     },
     {
       "kind": "back"

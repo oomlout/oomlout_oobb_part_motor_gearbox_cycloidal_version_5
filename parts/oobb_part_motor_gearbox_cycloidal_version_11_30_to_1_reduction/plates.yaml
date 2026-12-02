@@ -1,0 +1,116 @@
+project: oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction
+source_paths_relative_to: repository root
+files:
+- file: working.3mf
+  sha256: 51cd3a2b05c14b301e4f99bddf3ad1b804b2f109f07e9655e6dcf9e704a62e9b
+  plates:
+  - plate: 1
+    name: Manual 30-to-1 gearbox / Turquoise - square housing
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_cap_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_nut_plate.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_cap_cylinder.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/output_nut_cylinder.stl
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 2
+    name: Manual 30-to-1 gearbox / Turquoise - cycloids, finishing shaft carrier and
+      6810 tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_a.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_a_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_b.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/rotor_b_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top_nut_tray.stl
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 3
+    name: Manual 30-to-1 gearbox / Black - carriers, eccentric cams and shaft tray
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_bottom_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top_cap.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_bottom.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_upper_nut_tray.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_b_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_a_outer.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_a_inner.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_cam_b_outer.stl
+    notes: Use the complete set of named plates for this gearbox.
+  - plate: 4
+    name: Manual 30-to-1 gearbox / Sunflower yellow - sleeves, end journals and tray
+      covers
+    source_stls:
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (7).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (8).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (9).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (10).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (11).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (12).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (13).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (14).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (15).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (16).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (17).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (18).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (19).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (20).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (21).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (22).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (23).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (24).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (25).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (26).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (27).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (28).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (29).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_contact_sleeve
+      (30).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (2).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (3).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (4).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (5).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/printed_drive_sleeve
+      (6).stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_end_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_end_lower.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/shaft_mount_upper.stl
+    - parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_parts/carrier_top.stl
+    notes: Use the complete set of named plates for this gearbox.

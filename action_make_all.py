@@ -9,6 +9,10 @@ def main(**kwargs):
     code = export_native(args)
     if code:
         raise SystemExit(code)
+    from working_print_projects import main as publish_print_projects
+    from gearbox_native.book.readmes import write_index
+    publish_print_projects()
+    write_index()
 
 
 if __name__ == "__main__":

@@ -26,7 +26,6 @@ def write(part, data):
         with Image.open(path/"cards"/(key+".png")) as image:
             ImageOps.contain(image,(400,300)).save(thumbs/(key+".png"))
     viewer = book["viewer_url"]
-    downloads = viewer + "downloads/"
     pdf = "assembly/assembly_instructions.pdf"
     ratio = int(data["parameters"]["ring_count"])
     eccentricity = data["parameters"]["eccentricity"]
@@ -41,7 +40,9 @@ def write(part, data):
              "[Full print layout](3dpr.scad) · [Individual STLs](native_parts/)",
              "", "Edit the shared master to change all gearboxes. Run `python action_make_all.py` to regenerate the populated ratios. "
              "Run `python working.py --assembly-only` to rebuild these instructions from the verified export.",
-             "", "## Parts", "", "[![Labelled exploded assembly](exploded_labeled.png)](exploded_labeled.png)",
+             "", "## 3D Print", "", "[Editable four-plate print kit](working.3mf) · [Plate description](plates.yaml) · [Print guide](PRINT_KIT.md). Print all four plates once: two turquoise, one black and one yellow. The combined collection is in [output/main](../../output/main/).",
+             "", "## Parts", "", "[Nut-carrier colour key](assembly/nut_carriers.png) · [Nut-loading steps](assembly/nut_carrier_steps.png)",
+             "", "[![Labelled exploded assembly](exploded_labeled.png)](exploded_labeled.png)",
              "", "Hardware for one square-flange gearbox with all mounting pockets populated. External frame, drive and load fasteners depend on the installation.",
              "", "| Hardware | Size or use | Quantity | OOMP code |", "| --- | --- | ---: | --- |"]
     uses = {"H1":"50 × 65 × 7 mm, one at each end", "H2":"20 × 27 × 4 mm, two shaft and two disc bearings",
@@ -51,8 +52,8 @@ def write(part, data):
         p = data["parts"][key]
         lines.append(f"| [{p['name']}]({p['url']}) | {use} | {p['quantity']} | [{p['md5_6_alpha']}]({p['short_url']}) |")
     lines += ["","[Complete printed and hardware inventory](assembly/parts.csv)", "", "## Assembly", "",
-              f"[Open the assembly viewer]({viewer}) · [Download the offline viewer (ZIP)]({downloads}assembly-viewer.zip) · [Download the landscape A4 booklet]({pdf})",
-              "", "Open the downloaded HTML file in a browser for offline use. The viewer starts at steps 1–4. "
+              f"[Open the assembly viewer]({viewer}) · [Download the landscape A4 booklet]({pdf})",
+              "", "The viewer opens on the cover. "
               "Print the PDF at actual size, using booklet imposition only once if folding it.",
               "", "Prepare a 2.5 mm hex key for the socket caps and a 2 mm key for the countersunk screws. "
               "Lay out the A and B cam pairs separately. The drawings show the native upper end on the bench, with the shaft screws pointing up.", ""]
@@ -72,7 +73,11 @@ def write_index():
     lines = [
         "# OOBB cycloidal gearbox", "",
         "Hold the black inner carrier fixed and drive the centre shaft. The ratio gives the number of input turns for one turn of the turquoise outer casing. Each ratio uses two opposed cycloids, square OOBB flanges and 6810 casing bearings.", "",
+        AI, "", NOTICE, "",
         f"[![Assembled gearbox](parts/{first}/assembly/readme/assembled.png)](parts/{first}/README.md)", "",
+        "## 3D Print", "",
+        "The combined editable printer project is in [`output/main/`](output/main/). Each gearbox has its own editable 3MF in its part folder; print all four named plates for the chosen ratio.", "",
+        "## Assembly", "",
         "| Reduction | CAD and code | Print kit | Build notes | Assembly viewer | Booklet | Hardware |",
         "| --- | --- | --- | --- | --- | --- | --- |",
     ]
@@ -87,6 +92,13 @@ def write_index():
               "Add the integer reduction to `RATIOS` in the [populate definition](working_oomp_populate.py). "
               "Run `python action_make_all.py` from the repository root to build each editable preset, export and check its geometry, and regenerate its print kit, guide and table row. "
               "The [shared native master](version_11.solidcraft) contains the design. Above 20:1, eccentricity is 30 mm divided by the reduction so both presets can use the same casing diameter and sleeve size. The build checks the resulting profile, assembly paths and print plates.",
-              "", "The [build entry point](action_make_all.py) uses the configured SolidCraft Python environment, Blender and Bambu Studio.",
-              "", AI, "", NOTICE, ""]
+              "", "The [build entry point](action_make_all.py) uses the configured SolidCraft Python environment, Blender and Bambu Studio.", ""]
     (ROOT/"README.md").write_text("\n".join(lines), encoding="utf8", newline="\n")
+    output = ROOT / "output/main"
+    if (output / "working.3mf").is_file():
+        text = ["# Cycloidal gearbox print collection", "", "[Open the combined editable 3MF](working.3mf). It contains four named plates per ratio; print all four plates for the gearbox you choose.", "", "| Ratio | Individual kit |", "| --- | --- |"]
+        for option in options:
+            folder = build_oomp_id(option)
+            text.append(f"| {option['reduction']}:1 | [Four-plate kit](../../parts/{folder}/working.3mf) |")
+        text += ["", "Plate colours: two turquoise, one black and one yellow per gearbox. See [plates.yaml](plates.yaml) for source files and plate details.", ""]
+        (output / "README.md").write_text("\n".join(text), encoding="utf8", newline="\n")
