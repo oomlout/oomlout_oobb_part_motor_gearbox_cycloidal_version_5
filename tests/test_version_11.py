@@ -1,6 +1,8 @@
 import json
+import hashlib
 import re
 import zipfile
+import yaml
 
 from gearbox_native.project import PROJECT, active_part
 from gearbox_native.version_11 import PART_ID, TRAYS
@@ -32,6 +34,16 @@ def test_populated_ratios_have_distinct_exports_and_instructions():
         plates = json.loads((part / "P1S_VALIDATION.json").read_text())["production_plates"]
         assert len(plates) == 4 and sum(p["objects"] for p in plates) == ratio + 28
         assert all(p["filament_changes"] == 0 and not p["warnings"] for p in plates)
+        index = yaml.safe_load((part / "plates.yaml").read_bytes())
+        volume, = index["files"]
+        checked, = index["slice_validation"]
+        assert hashlib.sha256((part / volume["file"]).read_bytes()).hexdigest() == volume["sha256"] == checked["sha256"]
+        for entry, result in zip(volume["plates"], checked["plates"], strict=True):
+            assert entry["plate"] == result["plate"]
+            assert entry["printed_pieces"] == result["objects"]
+            assert entry["filament_slots"] == result["filament_slots"] and not result["warnings"]
+            for source, digest in zip(entry["source_stls"], entry["source_sha256"], strict=True):
+                assert hashlib.sha256((PROJECT / source).read_bytes()).hexdigest() == digest
         proof = json.loads((part / "assembly_verification.json").read_text())
         assert all(s["clear"] for s in proof["steps"]) and not proof["clashes"]
         manifest = json.loads((part / "assembly/assembly_manifest.json").read_text())

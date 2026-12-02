@@ -11,6 +11,14 @@ files:
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_nut_plate.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_cap_cylinder.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/output_nut_cylinder.stl
+    source_sha256:
+    - aec7875aec0e7e5ef3b6382b641708810a94eb7efc740371b47024a018d4619b
+    - f01e265466dd490560f889bb7e437a7fc27f1badca08c3973133dcecf7d9a452
+    - 730f11903db3ae274834b7947b9249c9ba3a437a5da04f34fe203cd8ec155751
+    - a786fa58ad0b1048195eb626a0f050b2d398716cf958b5caf92033840b4022c7
+    printed_pieces: 4
+    filament_slots:
+    - 2
     notes: Use the complete set of named plates for this gearbox.
   - plate: 2
     name: Manual 20-to-1 gearbox / Turquoise - cycloids, finishing shaft carrier and
@@ -22,6 +30,16 @@ files:
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/rotor_b_cap.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_mount_lower.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_top_nut_tray.stl
+    source_sha256:
+    - d857090cdc4a4ae8f59575a7b6b47cc59fac11067fe021b26ac1984f08912184
+    - 26c25dc4b087464e24e5b2f4ac467b169ff613daef55d23501b85733fb8bb153
+    - 73bb29d3c2ba487d943e7f874c8b0f7e0ac6f0fb9950e78c633e1ca59e010d1e
+    - 438d111d10daa9a17e23977570e411c12ec0bb1779cf91fd0d0b948ab351a167
+    - 2773bd97d8704c8ce38c8faec41a4cbee93e4f9e392aa08111d461bf5ae58c68
+    - f407113291b8ef85346c2ac66ecfcbdaa39b98abd0bb640f90eced02388e1859
+    printed_pieces: 6
+    filament_slots:
+    - 2
     notes: Use the complete set of named plates for this gearbox.
   - plate: 3
     name: Manual 20-to-1 gearbox / Black - carriers, eccentric cams and shaft tray
@@ -34,6 +52,18 @@ files:
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_a_outer.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_a_inner.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_cam_b_outer.stl
+    source_sha256:
+    - 79ae6ff3d913152933139f28e13bb836668463c488f4e855fc806f61c25247d0
+    - 241942b9491a945fa74f2acedb45f0ec498bbbe07db906043a45951c5d208ff9
+    - 22a6c3650b8908ebf754f0338a9508adba9ac96eb30f27de3d51a3ae7ac25d48
+    - d902d8f7664f9914da7580daba2455e4de39601221737767900a3b8b249e86c9
+    - a8900987c758ecdf02663ef8dc464cbbeec0cf65981de9097a7a9b676440ef02
+    - dce5f636d2ca5aa71fbb35c34f68f370d65ac7f5f665e3dfcfbf0f14bec668ec
+    - 9669e4cfd118bf3431d717323e3b288507f1e919d82841973e00e785c8ea0c35
+    - c5d4f9162cbd9593f8116b563b8175d010d375190a6bc206f648bfd5973fdbcb
+    printed_pieces: 8
+    filament_slots:
+    - 1
     notes: Use the complete set of named plates for this gearbox.
   - plate: 4
     name: Manual 20-to-1 gearbox / Sunflower yellow - sleeves, end journals and tray
@@ -93,4 +123,71 @@ files:
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_end_lower.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/shaft_mount_upper.stl
     - parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_parts/carrier_top.stl
+    source_sha256:
+    - 496e323be813c69fea9722e20e1d12765df7d131e4f9570f0e7fb7c68fc4dd3b
+    - 9ff963852b14013f43fb008d6c05bcaaddd3ddf1c8d6e3289d8dc2dbd57f478d
+    - bf1ebb36da8abf57123ffe094c6bb654fe27b0b7dd9f9f4b40f40225457716a6
+    - 273325487c30d399c25e16a2f4f4569b995416a5a6fcca4e10a4db67835a592d
+    - 38d385be1df4e8fcae6bdef067eb4f085e2d27f3df69f8f2bb5bf72a1ff2eef8
+    - 4ea05cbdae2e880330a52bab7b6876efedecd213c7f64d263412930cfd3d6520
+    - 3268bc20e52cd927cbd9de0a708034b42fb9498c743b1485733d51e807c52088
+    - 2c944fa954595da88f2e9501c4f283f4c53227c1424d9d09448a5fdc3d4ab63d
+    - a4278c269f971e169d7ac0ea408e63e58a88e667afebd85d9fd92252aff70f1c
+    - 9977aeada972ef93add451eb74251e72e20d2f6d7857f1af1207a05693cd31fa
+    - 77e1899859797703696ac51f5fe7848f60143d1f82c42c76f5196c3653d102d6
+    - b6b026ceac478d279f98f9feda558ed20df3c326730954a57f436f8661fc69c7
+    - 4b0f19c074954171814dc493d457715914a9b1475536e870b233f8ca04f6145e
+    - 7bfdda694aa6989fa37a5afbfecd308acdf3c82f12e9a404cd12b2b08ac2c069
+    - c9b8b0f163bca65cf49b10616625e204119414db32b58e2dda44c56760b1b3b7
+    - a86147de344fe9dce04c563b058bb188e0a2b68ccd37eb18af226266aaaff408
+    - a524293914826b65415e82e6e73d0378e234dd53d3fe7345d91d121bb641f369
+    - 7f0f3fe7efdbc1b9ff6ae4bac0ffb2b47b878c07c74be766b1fe7e548672fafa
+    - 7871bbab09bfbbf60690342eb3abb45c0fc12f664ff1dbdcc80f534ade7f52e7
+    - 0f849dbe1692a9cabfdb1769fbdbc6a2e803e5b492a6a18ad4dc91b7ef8dc11e
+    - ace729f7d58a3b271cfd607fced6361efdff609829459fa21a44ad7f7c014f78
+    - f0b2d6e39b92806bbb700ef71812a5cc9ae9abcedd8944fcf5a45d7f025d79d2
+    - 106d71fd41712efda90a0c5f236e22bd75f2eeb058f581e3b45ca55c2fa1a430
+    - 942993e42e692909ed1131024d58889ee7a49963bb1623d6b1a1f452d881aba5
+    - f82bc1b3b8b7607e819aae5e0c33d1968847d159c73a973a032602485e9a42cf
+    - 32e8419dd1a8783c6e20e6b11a4fbb30c6d1fa7a7705ebec7d5172c671387f75
+    - 0ac372111151c452c91eafa671896777b4045cfe3bebab69a993a11c01795d3d
+    - 1b3efda848399633f1cb9334668cce87ce4dcfa6a61e6d82afa58252d883d7b4
+    - 3ff38e4a8145b08a54d0fa9c2e35bbe1955df5244d9bdf54e1d95a8cfd120e75
+    - aa27c649c1dabb67c7de39e38e9d715deb938e9fb27dabc852ef9bb632ba3bc6
+    printed_pieces: 30
+    filament_slots:
+    - 3
     notes: Use the complete set of named plates for this gearbox.
+slice_validation:
+- file: working.3mf
+  sha256: 262c9938f304b30e86733ae38a79612d594fc6b2e79a54fca0a369989c840d0d
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 4
+    filament_slots:
+    - 2
+    estimated_grams: 47.46
+    filament_changes: 0
+    warnings: ''
+  - plate: 2
+    objects: 6
+    filament_slots:
+    - 2
+    estimated_grams: 22.49
+    filament_changes: 0
+    warnings: ''
+  - plate: 3
+    objects: 8
+    filament_slots:
+    - 1
+    estimated_grams: 21.55
+    filament_changes: 0
+    warnings: ''
+  - plate: 4
+    objects: 30
+    filament_slots:
+    - 3
+    estimated_grams: 21.04
+    filament_changes: 0
+    warnings: ''

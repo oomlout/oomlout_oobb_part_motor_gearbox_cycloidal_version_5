@@ -55,6 +55,7 @@ def main(**kwargs):
     for part_id in dict.fromkeys(p.part_id for p in plates):
         folder = ROOT / "parts" / part_id
         kit = folder / "working.3mf"
+        archive_hash = hashlib.sha256(kit.read_bytes()).hexdigest()
         validation = json.loads((folder / "P1S_VALIDATION.json").read_text(encoding="utf-8"))
         with ZipFile(kit) as archive:
             for name, expected in validation["sha256"].items():
@@ -63,16 +64,38 @@ def main(**kwargs):
         selected = [p for p in plates if p.part_id == part_id]
         if len(selected) != len(validation["production_plates"]):
             raise ValueError(f"Production plate count differs: {part_id}")
-        rows = []
-        for number, plate in enumerate(selected, 1):
-            rows.append(dict(plate=number, name=plate.name, source_stls=plate.source_stls,
-                             notes=plate.notes))
-        index = dict(project=part_id, source_paths_relative_to="repository root",
-                     files=[dict(file="working.3mf", sha256=hashlib.sha256(kit.read_bytes()).hexdigest(), plates=rows)])
-        (folder / "plates.yaml").write_text(yaml.safe_dump(index, sort_keys=False, allow_unicode=True), encoding="utf-8")
         if kwargs["slice_profiles"]:
             with tempfile.TemporaryDirectory() as scratch:
                 slice_project(kit, Path(scratch) / "slice")
+            if hashlib.sha256(kit.read_bytes()).hexdigest() != archive_hash:
+                raise ValueError(f"Production kit changed while slicing: {part_id}")
+            validation = json.loads((folder / "P1S_VALIDATION.json").read_text(encoding="utf-8"))
+        rows = []
+        for number, plate in enumerate(selected, 1):
+            rows.append(dict(plate=number, name=plate.name, source_stls=plate.source_stls,
+                             source_sha256=[hashlib.sha256((ROOT / source).read_bytes()).hexdigest() for source in plate.source_stls],
+                             printed_pieces=len(plate.pieces), filament_slots=sorted(set(plate.slots())),
+                             notes=plate.notes))
+        index = dict(project=part_id, source_paths_relative_to="repository root",
+                     files=[dict(file="working.3mf", sha256=archive_hash, plates=rows)])
+        previous_path = folder / "plates.yaml"
+        previous = yaml.safe_load(previous_path.read_bytes()) if previous_path.is_file() else {}
+        prior = (previous or {}).get("slice_validation", [])
+        if kwargs["slice_profiles"]:
+            checked = validation["production_plates"]
+            for number, (plate, result) in enumerate(zip(selected, checked, strict=True), 1):
+                if (result["plate"] != number or result["objects"] != len(plate.pieces)
+                        or sorted(result["filament_slots"]) != sorted(set(plate.slots())) or result["warnings"]):
+                    raise ValueError(f"Slice evidence does not match the production recipe: {part_id} plate {number}")
+            index["slice_validation"] = [dict(file="working.3mf", sha256=archive_hash,
+                                               slicer=validation["slicer"], plates=checked)]
+        elif (len(prior) == 1 and prior[0].get("file") == "working.3mf" and prior[0].get("sha256") == archive_hash
+              and len(prior[0].get("plates", [])) == len(rows)
+              and all(p.get("plate") == number and p.get("objects") == len(plate.pieces)
+                      and sorted(p.get("filament_slots", [])) == sorted(set(plate.slots())) and not p.get("warnings")
+                      for number, (plate, p) in enumerate(zip(selected, prior[0]["plates"], strict=True), 1))):
+            index["slice_validation"] = prior
+        (folder / "plates.yaml").write_text(yaml.safe_dump(index, sort_keys=False, allow_unicode=True), encoding="utf-8")
     if not kwargs["filter"]:
         folder = ROOT / "output/main"
         publish_summary(plates=plates, template=ROOT / "source_file/print_profiles/default.3mf",
