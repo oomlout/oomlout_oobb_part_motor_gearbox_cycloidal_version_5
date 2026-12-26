@@ -1,7 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+bip_39_wordlist.txt text eol=lf
 # Sealed artefacts and the acceptance policy have byte-level verification hashes.
 parts/** -text
+parts/**/working.yaml whitespace=cr-at-eol
+parts/**/assembly/*.json whitespace=cr-at-eol
+parts/**/assembly/*.csv whitespace=cr-at-eol
+parts/**/part_*/README.md whitespace=cr-at-eol
+parts/**/pieces.json whitespace=cr-at-eol
 navigation_oobb/** -text
 releases/** -text
 gearbox_native/acceptance.py -text

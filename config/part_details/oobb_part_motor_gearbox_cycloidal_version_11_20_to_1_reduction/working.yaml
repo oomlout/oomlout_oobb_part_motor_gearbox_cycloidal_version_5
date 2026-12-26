@@ -1,0 +1,245 @@
+id: oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction
+reduction: 20
+native_parameters:
+  reduction: '20'
+printed_pieces:
+- index: 1
+  role: output_cap_cylinder
+  body: output_cap_cylinder
+  plate: 1
+  step: 1
+- index: 2
+  role: carrier_top_cap
+  body: carrier_top_cap
+  plate: 3
+  step: 1
+- index: 3
+  role: shaft_end_upper
+  body: shaft_end_upper
+  plate: 4
+  step: 1
+- index: 4
+  role: output_cap_plate
+  body: output_cap_plate
+  plate: 1
+  step: 4
+- index: 5
+  role: carrier_top_nut_tray
+  body: carrier_top_nut_tray
+  plate: 2
+  step: 4
+- index: 6
+  role: shaft_mount_upper_nut_tray
+  body: shaft_mount_upper_nut_tray
+  plate: 3
+  step: 4
+- index: 7
+  role: carrier_top
+  body: carrier_top
+  plate: 4
+  step: 6
+- index: 8
+  role: shaft_mount_upper
+  body: shaft_mount_upper
+  plate: 4
+  step: 6
+- index: 9
+  role: shaft_cam_b_outer
+  body: shaft_cam_b_outer
+  plate: 3
+  step: 8
+- index: 10
+  role: rotor_b
+  body: rotor_b
+  plate: 2
+  step: 9
+- index: 11
+  role: rotor_b_cap
+  body: rotor_b_cap
+  plate: 2
+  step: 9
+- index: 12
+  role: shaft_cam_b_inner
+  body: shaft_cam_b_inner
+  plate: 3
+  step: 11
+- index: 13
+  role: shaft_cam_a_inner
+  body: shaft_cam_a_inner
+  plate: 3
+  step: 11
+- index: 14
+  role: rotor_a_cap
+  body: rotor_a_cap
+  plate: 2
+  step: 12
+- index: 15
+  role: rotor_a
+  body: rotor_a
+  plate: 2
+  step: 12
+- index: 16
+  role: shaft_cam_a_outer
+  body: shaft_cam_a_outer
+  plate: 3
+  step: 14
+- index: 17
+  role: output_nut_plate
+  body: output_nut_plate
+  plate: 1
+  step: 15
+- index: 18
+  role: carrier_bottom
+  body: carrier_bottom
+  plate: 3
+  step: 15
+- index: 19
+  role: shaft_mount_lower
+  body: shaft_mount_lower
+  plate: 2
+  step: 15
+- index: 20
+  role: output_nut_cylinder
+  body: output_nut_cylinder
+  plate: 1
+  step: 18
+- index: 21
+  role: carrier_bottom_cap
+  body: carrier_bottom_cap
+  plate: 3
+  step: 18
+- index: 22
+  role: shaft_end_lower
+  body: shaft_end_lower
+  plate: 4
+  step: 18
+- index: 23
+  role: printed_drive_sleeve
+  body: printed_drive_sleeve
+  plate: 4
+  step: 7
+- index: 24
+  role: printed_drive_sleeve_2
+  body: printed_drive_sleeve (2)
+  plate: 4
+  step: 7
+- index: 25
+  role: printed_drive_sleeve_3
+  body: printed_drive_sleeve (3)
+  plate: 4
+  step: 7
+- index: 26
+  role: printed_drive_sleeve_4
+  body: printed_drive_sleeve (4)
+  plate: 4
+  step: 7
+- index: 27
+  role: printed_drive_sleeve_5
+  body: printed_drive_sleeve (5)
+  plate: 4
+  step: 7
+- index: 28
+  role: printed_drive_sleeve_6
+  body: printed_drive_sleeve (6)
+  plate: 4
+  step: 7
+- index: 29
+  role: printed_contact_sleeve
+  body: printed_contact_sleeve
+  plate: 4
+  step: 7
+- index: 30
+  role: printed_contact_sleeve_2
+  body: printed_contact_sleeve (2)
+  plate: 4
+  step: 7
+- index: 31
+  role: printed_contact_sleeve_3
+  body: printed_contact_sleeve (3)
+  plate: 4
+  step: 7
+- index: 32
+  role: printed_contact_sleeve_4
+  body: printed_contact_sleeve (4)
+  plate: 4
+  step: 7
+- index: 33
+  role: printed_contact_sleeve_5
+  body: printed_contact_sleeve (5)
+  plate: 4
+  step: 7
+- index: 34
+  role: printed_contact_sleeve_6
+  body: printed_contact_sleeve (6)
+  plate: 4
+  step: 7
+- index: 35
+  role: printed_contact_sleeve_7
+  body: printed_contact_sleeve (7)
+  plate: 4
+  step: 7
+- index: 36
+  role: printed_contact_sleeve_8
+  body: printed_contact_sleeve (8)
+  plate: 4
+  step: 7
+- index: 37
+  role: printed_contact_sleeve_9
+  body: printed_contact_sleeve (9)
+  plate: 4
+  step: 7
+- index: 38
+  role: printed_contact_sleeve_10
+  body: printed_contact_sleeve (10)
+  plate: 4
+  step: 7
+- index: 39
+  role: printed_contact_sleeve_11
+  body: printed_contact_sleeve (11)
+  plate: 4
+  step: 7
+- index: 40
+  role: printed_contact_sleeve_12
+  body: printed_contact_sleeve (12)
+  plate: 4
+  step: 7
+- index: 41
+  role: printed_contact_sleeve_13
+  body: printed_contact_sleeve (13)
+  plate: 4
+  step: 7
+- index: 42
+  role: printed_contact_sleeve_14
+  body: printed_contact_sleeve (14)
+  plate: 4
+  step: 7
+- index: 43
+  role: printed_contact_sleeve_15
+  body: printed_contact_sleeve (15)
+  plate: 4
+  step: 7
+- index: 44
+  role: printed_contact_sleeve_16
+  body: printed_contact_sleeve (16)
+  plate: 4
+  step: 7
+- index: 45
+  role: printed_contact_sleeve_17
+  body: printed_contact_sleeve (17)
+  plate: 4
+  step: 7
+- index: 46
+  role: printed_contact_sleeve_18
+  body: printed_contact_sleeve (18)
+  plate: 4
+  step: 7
+- index: 47
+  role: printed_contact_sleeve_19
+  body: printed_contact_sleeve (19)
+  plate: 4
+  step: 7
+- index: 48
+  role: printed_contact_sleeve_20
+  body: printed_contact_sleeve (20)
+  plate: 4
+  step: 7

@@ -159,16 +159,24 @@ def publish(part, views=None):
         raise ValueError("The assembly inventory differs from the evaluated ring pattern")
     data["source_logo_sha256"] = digest(BOOK / "oomlout.svg")
     render(part,output,index,plan)
+    from working_pieces import index_kit
+    index_kit(folder=part, data=data)
     from gearbox_native.book import carrier_sheets
     carrier_sheets.write(output, data)
     booklet.publish(output=output,data=data)
     booklet.review_outputs(output=output,data=data)
-    viewer.publish(output=output,data=data)
-    fields = ["key","name","quantity","id","md5","md5_6_alpha","short_url","provenance"]
+    fields = ["key","name","quantity","id","md5","md5_6_alpha","short_url","provenance",
+              "index","body","plate","step","identity_source"]
     with (output/"parts.csv").open("w",newline="",encoding="utf-8-sig") as file:
         writer = csv.DictWriter(file,fields,extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(data["parts"].values())
+        for item in data["parts"].values():
+            if "pieces" in item:
+                for piece in item["pieces"]:
+                    writer.writerow(dict(piece, provenance="Native CAD body"))
+            else:
+                writer.writerow(dict(item, identity_source=item.get("url", "")))
+    viewer.publish(output=output,data=data)
     from gearbox_native.book.readmes import write
     write(part,data)
 

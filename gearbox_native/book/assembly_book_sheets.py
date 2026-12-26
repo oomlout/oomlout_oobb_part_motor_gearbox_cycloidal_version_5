@@ -172,3 +172,37 @@ def draw_workshop_page(pdf, *, data, page):
         for row in range(int((start-bottom)/(9*mm)) + 1):
             y = start - row*9*mm
             pdf.line(left, y, right, y)
+
+
+def draw_print_index(pdf, *, data, page):
+    bold, regular, mono, mono_bold = sheet_fonts()
+    left, right, top, bottom = sheet_header(pdf, data, page["title"])
+    pieces = []
+    for step in data["steps"]:
+        for item in step["pieces"]:
+            pieces.append(item)
+    pieces.sort(key=lambda item: item["index"])
+    length = ceil(len(pieces) / 2)
+    row = (top - bottom - 12*mm) / length
+    if row < 4*mm:
+        raise ValueError("Add another print index page for this reduction")
+    pdf.setFont(regular, 9)
+    pdf.drawString(left, top - 2*mm, "Choose a numbered row to open the print files. The step column gives the first use of each piece.")
+    width = (right - left - 8*mm) / 2
+    for col in range(2):
+        x = left + col*(width + 8*mm)
+        offsets = (1, 12, 79, 92, 106)
+        pdf.setFont(bold, 8)
+        for dx, label in zip(offsets, ("No.", "Printed piece", "Plate", "Step", "oom.lt/a/"), strict=True):
+            pdf.drawString(x+dx*mm, top-9*mm, label)
+        for i, piece in enumerate(pieces[col*length:(col+1)*length]):
+            y = top - 11*mm - (i+1)*row
+            if i % 2 == 0:
+                pdf.setFillGray(.95)
+                pdf.rect(x, y, width, row, stroke=0, fill=1)
+                pdf.setFillGray(0)
+            cells = (f'P{piece["index"]}', piece["name"], str(piece["plate"]), str(piece["step"]), piece["md5_6_alpha"])
+            for dx, value, font in zip(offsets, cells, (mono_bold, regular, mono, mono, mono_bold), strict=True):
+                pdf.setFont(font, 7.8)
+                pdf.drawString(x+dx*mm, y+row/2-2.6, value)
+            pdf.linkURL(piece["identity_source"], (x, y, x+width, y+row), thickness=0)

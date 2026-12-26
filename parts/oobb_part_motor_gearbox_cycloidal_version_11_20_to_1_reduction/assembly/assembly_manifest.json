@@ -15,7 +15,7 @@
       "Start at the socket end and build upwards. The two shaft screws stay parallel throughout assembly.",
       "At the starting end, fit the small black four-pocket tray and large teal eight-pocket tray. Both covers are yellow. At the finishing end, the one-piece shaft carrier is teal and the 6810 carrier is black.",
       "Mount the black carrier for 20:1 casing output. With the casing fixed, the carrier gives 19:1 in the opposite direction.",
-      "Regenerate the drawings from the project root with python working.py --assembly-only.",
+      "Find every numbered print by plate and step on page 10. Select its code to open the individual files.",
       "Clearances and nut access were checked in CAD. Physical fit and load capacity are unverified.",
       "AI-generated CAD images and instructions. Errors possible."
     ],
@@ -28,6 +28,7 @@
     "viewer_layout": "a4-landscape-four-step",
     "logo_svg": "gearbox_native/book/oomlout.svg",
     "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction",
     "viewer_start": "page-01"
   },
   "style": {
@@ -58,7 +59,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_end_upper",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_end_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+          "name": "Starting E journal",
+          "quantity": 1,
+          "index": 3,
+          "md5_6_alpha": "9190ck_3",
+          "short_url": "https://oom.lt/a/9190ck_3",
+          "short_label": "oom.lt/a/9190ck_3",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_3",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_3",
+            "md5": "https://oom.lt/md5/e78cdc_3",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_3"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+          "body": "shaft_end_upper",
+          "plate": 4,
+          "step": 1
+        }
+      ]
     },
     "carrier_top_cap": {
       "name": "Starting carrier cap",
@@ -66,7 +89,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_top_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+          "name": "Starting carrier cap",
+          "quantity": 1,
+          "index": 2,
+          "md5_6_alpha": "9190ck_2",
+          "short_url": "https://oom.lt/a/9190ck_2",
+          "short_label": "oom.lt/a/9190ck_2",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_2",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_2",
+            "md5": "https://oom.lt/md5/e78cdc_2",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_2"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+          "body": "carrier_top_cap",
+          "plate": 3,
+          "step": 1
+        }
+      ]
     },
     "output_cap_cylinder": {
       "name": "Starting bearing cylinder",
@@ -74,7 +119,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_cap_cylinder",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_cap_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+          "name": "Starting bearing cylinder",
+          "quantity": 1,
+          "index": 1,
+          "md5_6_alpha": "9190ck_1",
+          "short_url": "https://oom.lt/a/9190ck_1",
+          "short_label": "oom.lt/a/9190ck_1",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_1",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_1",
+            "md5": "https://oom.lt/md5/e78cdc_1",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_1"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+          "body": "output_cap_cylinder",
+          "plate": 1,
+          "step": 1
+        }
+      ]
     },
     "H4": {
       "name": "M3 x 35 socket-cap screw",
@@ -130,7 +197,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "carrier_top_nut_tray",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+          "name": "Carrier nut tray",
+          "quantity": 1,
+          "index": 5,
+          "md5_6_alpha": "9190ck_5",
+          "short_url": "https://oom.lt/a/9190ck_5",
+          "short_label": "oom.lt/a/9190ck_5",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_5",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_5",
+            "md5": "https://oom.lt/md5/e78cdc_5",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_5"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+          "body": "carrier_top_nut_tray",
+          "plate": 2,
+          "step": 4
+        }
+      ]
     },
     "shaft_mount_upper_nut_tray": {
       "name": "Shaft nut tray",
@@ -138,7 +227,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_mount_upper_nut_tray",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_upper_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+          "name": "Shaft nut tray",
+          "quantity": 1,
+          "index": 6,
+          "md5_6_alpha": "9190ck_6",
+          "short_url": "https://oom.lt/a/9190ck_6",
+          "short_label": "oom.lt/a/9190ck_6",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_6",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_6",
+            "md5": "https://oom.lt/md5/e78cdc_6",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_6"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+          "body": "shaft_mount_upper_nut_tray",
+          "plate": 3,
+          "step": 4
+        }
+      ]
     },
     "output_cap_plate": {
       "name": "Starting OOBB plate",
@@ -146,7 +257,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_cap_plate",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_cap_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+          "name": "Starting OOBB plate",
+          "quantity": 1,
+          "index": 4,
+          "md5_6_alpha": "9190ck_4",
+          "short_url": "https://oom.lt/a/9190ck_4",
+          "short_label": "oom.lt/a/9190ck_4",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_4",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_4",
+            "md5": "https://oom.lt/md5/e78cdc_4",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_4"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+          "body": "output_cap_plate",
+          "plate": 1,
+          "step": 4
+        }
+      ]
     },
     "H6": {
       "name": "M3 hex nut",
@@ -166,7 +299,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "carrier_top",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+          "name": "Starting carrier core",
+          "quantity": 1,
+          "index": 7,
+          "md5_6_alpha": "9190ck_7",
+          "short_url": "https://oom.lt/a/9190ck_7",
+          "short_label": "oom.lt/a/9190ck_7",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_7",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_7",
+            "md5": "https://oom.lt/md5/e78cdc_7",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_7"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+          "body": "carrier_top",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     "shaft_mount_upper": {
       "name": "Starting N nut carrier",
@@ -174,7 +329,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_mount_upper",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+          "name": "Starting N nut carrier",
+          "quantity": 1,
+          "index": 8,
+          "md5_6_alpha": "9190ck_8",
+          "short_url": "https://oom.lt/a/9190ck_8",
+          "short_label": "oom.lt/a/9190ck_8",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_8",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_8",
+            "md5": "https://oom.lt/md5/e78cdc_8",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_8"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+          "body": "shaft_mount_upper",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     "printed_contact_sleeve": {
       "name": "Contact sleeve 7 \u00d7 16 mm",
@@ -182,7 +359,409 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "printed_contact_sleeve",
-      "quantity": 20
+      "quantity": 20,
+      "pieces": [
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+          "name": "Contact sleeve 7 \u00d7 16 mm (1/20)",
+          "quantity": 1,
+          "index": 29,
+          "md5_6_alpha": "9190ck_29",
+          "short_url": "https://oom.lt/a/9190ck_29",
+          "short_label": "oom.lt/a/9190ck_29",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_29",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_29",
+            "md5": "https://oom.lt/md5/e78cdc_29",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_29"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+          "body": "printed_contact_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+          "name": "Contact sleeve 7 \u00d7 16 mm (2/20)",
+          "quantity": 1,
+          "index": 30,
+          "md5_6_alpha": "9190ck_30",
+          "short_url": "https://oom.lt/a/9190ck_30",
+          "short_label": "oom.lt/a/9190ck_30",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_30",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_30",
+            "md5": "https://oom.lt/md5/e78cdc_30",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_30"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+          "body": "printed_contact_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+          "name": "Contact sleeve 7 \u00d7 16 mm (3/20)",
+          "quantity": 1,
+          "index": 31,
+          "md5_6_alpha": "9190ck_31",
+          "short_url": "https://oom.lt/a/9190ck_31",
+          "short_label": "oom.lt/a/9190ck_31",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_31",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_31",
+            "md5": "https://oom.lt/md5/e78cdc_31",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_31"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+          "body": "printed_contact_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+          "name": "Contact sleeve 7 \u00d7 16 mm (4/20)",
+          "quantity": 1,
+          "index": 32,
+          "md5_6_alpha": "9190ck_32",
+          "short_url": "https://oom.lt/a/9190ck_32",
+          "short_label": "oom.lt/a/9190ck_32",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_32",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_32",
+            "md5": "https://oom.lt/md5/e78cdc_32",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_32"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+          "body": "printed_contact_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+          "name": "Contact sleeve 7 \u00d7 16 mm (5/20)",
+          "quantity": 1,
+          "index": 33,
+          "md5_6_alpha": "9190ck_33",
+          "short_url": "https://oom.lt/a/9190ck_33",
+          "short_label": "oom.lt/a/9190ck_33",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_33",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_33",
+            "md5": "https://oom.lt/md5/e78cdc_33",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_33"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+          "body": "printed_contact_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+          "name": "Contact sleeve 7 \u00d7 16 mm (6/20)",
+          "quantity": 1,
+          "index": 34,
+          "md5_6_alpha": "9190ck_34",
+          "short_url": "https://oom.lt/a/9190ck_34",
+          "short_label": "oom.lt/a/9190ck_34",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_34",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_34",
+            "md5": "https://oom.lt/md5/e78cdc_34",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_34"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+          "body": "printed_contact_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+          "name": "Contact sleeve 7 \u00d7 16 mm (7/20)",
+          "quantity": 1,
+          "index": 35,
+          "md5_6_alpha": "9190ck_35",
+          "short_url": "https://oom.lt/a/9190ck_35",
+          "short_label": "oom.lt/a/9190ck_35",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_35",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_35",
+            "md5": "https://oom.lt/md5/e78cdc_35",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_35"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+          "body": "printed_contact_sleeve (7)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+          "name": "Contact sleeve 7 \u00d7 16 mm (8/20)",
+          "quantity": 1,
+          "index": 36,
+          "md5_6_alpha": "9190ck_36",
+          "short_url": "https://oom.lt/a/9190ck_36",
+          "short_label": "oom.lt/a/9190ck_36",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_36",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_36",
+            "md5": "https://oom.lt/md5/e78cdc_36",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_36"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+          "body": "printed_contact_sleeve (8)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+          "name": "Contact sleeve 7 \u00d7 16 mm (9/20)",
+          "quantity": 1,
+          "index": 37,
+          "md5_6_alpha": "9190ck_37",
+          "short_url": "https://oom.lt/a/9190ck_37",
+          "short_label": "oom.lt/a/9190ck_37",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_37",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_37",
+            "md5": "https://oom.lt/md5/e78cdc_37",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_37"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+          "body": "printed_contact_sleeve (9)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+          "name": "Contact sleeve 7 \u00d7 16 mm (10/20)",
+          "quantity": 1,
+          "index": 38,
+          "md5_6_alpha": "9190ck_38",
+          "short_url": "https://oom.lt/a/9190ck_38",
+          "short_label": "oom.lt/a/9190ck_38",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_38",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_38",
+            "md5": "https://oom.lt/md5/e78cdc_38",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_38"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+          "body": "printed_contact_sleeve (10)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+          "name": "Contact sleeve 7 \u00d7 16 mm (11/20)",
+          "quantity": 1,
+          "index": 39,
+          "md5_6_alpha": "9190ck_39",
+          "short_url": "https://oom.lt/a/9190ck_39",
+          "short_label": "oom.lt/a/9190ck_39",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_39",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_39",
+            "md5": "https://oom.lt/md5/e78cdc_39",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_39"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+          "body": "printed_contact_sleeve (11)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+          "name": "Contact sleeve 7 \u00d7 16 mm (12/20)",
+          "quantity": 1,
+          "index": 40,
+          "md5_6_alpha": "9190ck_40",
+          "short_url": "https://oom.lt/a/9190ck_40",
+          "short_label": "oom.lt/a/9190ck_40",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_40",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_40",
+            "md5": "https://oom.lt/md5/e78cdc_40",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_40"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+          "body": "printed_contact_sleeve (12)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+          "name": "Contact sleeve 7 \u00d7 16 mm (13/20)",
+          "quantity": 1,
+          "index": 41,
+          "md5_6_alpha": "9190ck_41",
+          "short_url": "https://oom.lt/a/9190ck_41",
+          "short_label": "oom.lt/a/9190ck_41",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_41",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_41",
+            "md5": "https://oom.lt/md5/e78cdc_41",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_41"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+          "body": "printed_contact_sleeve (13)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+          "name": "Contact sleeve 7 \u00d7 16 mm (14/20)",
+          "quantity": 1,
+          "index": 42,
+          "md5_6_alpha": "9190ck_42",
+          "short_url": "https://oom.lt/a/9190ck_42",
+          "short_label": "oom.lt/a/9190ck_42",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_42",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_42",
+            "md5": "https://oom.lt/md5/e78cdc_42",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_42"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+          "body": "printed_contact_sleeve (14)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+          "name": "Contact sleeve 7 \u00d7 16 mm (15/20)",
+          "quantity": 1,
+          "index": 43,
+          "md5_6_alpha": "9190ck_43",
+          "short_url": "https://oom.lt/a/9190ck_43",
+          "short_label": "oom.lt/a/9190ck_43",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_43",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_43",
+            "md5": "https://oom.lt/md5/e78cdc_43",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_43"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+          "body": "printed_contact_sleeve (15)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+          "name": "Contact sleeve 7 \u00d7 16 mm (16/20)",
+          "quantity": 1,
+          "index": 44,
+          "md5_6_alpha": "9190ck_44",
+          "short_url": "https://oom.lt/a/9190ck_44",
+          "short_label": "oom.lt/a/9190ck_44",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_44",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_44",
+            "md5": "https://oom.lt/md5/e78cdc_44",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_44"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+          "body": "printed_contact_sleeve (16)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+          "name": "Contact sleeve 7 \u00d7 16 mm (17/20)",
+          "quantity": 1,
+          "index": 45,
+          "md5_6_alpha": "9190ck_45",
+          "short_url": "https://oom.lt/a/9190ck_45",
+          "short_label": "oom.lt/a/9190ck_45",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_45",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_45",
+            "md5": "https://oom.lt/md5/e78cdc_45",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_45"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+          "body": "printed_contact_sleeve (17)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+          "name": "Contact sleeve 7 \u00d7 16 mm (18/20)",
+          "quantity": 1,
+          "index": 46,
+          "md5_6_alpha": "9190ck_46",
+          "short_url": "https://oom.lt/a/9190ck_46",
+          "short_label": "oom.lt/a/9190ck_46",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_46",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_46",
+            "md5": "https://oom.lt/md5/e78cdc_46",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_46"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+          "body": "printed_contact_sleeve (18)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+          "name": "Contact sleeve 7 \u00d7 16 mm (19/20)",
+          "quantity": 1,
+          "index": 47,
+          "md5_6_alpha": "9190ck_47",
+          "short_url": "https://oom.lt/a/9190ck_47",
+          "short_label": "oom.lt/a/9190ck_47",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_47",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_47",
+            "md5": "https://oom.lt/md5/e78cdc_47",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_47"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+          "body": "printed_contact_sleeve (19)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+          "name": "Contact sleeve 7 \u00d7 16 mm (20/20)",
+          "quantity": 1,
+          "index": 48,
+          "md5_6_alpha": "9190ck_48",
+          "short_url": "https://oom.lt/a/9190ck_48",
+          "short_label": "oom.lt/a/9190ck_48",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_48",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_48",
+            "md5": "https://oom.lt/md5/e78cdc_48",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_48"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+          "body": "printed_contact_sleeve (20)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     "printed_drive_sleeve": {
       "name": "Guide sleeve 7 \u00d7 16 mm",
@@ -190,7 +769,129 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "printed_drive_sleeve",
-      "quantity": 6
+      "quantity": 6,
+      "pieces": [
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+          "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+          "quantity": 1,
+          "index": 23,
+          "md5_6_alpha": "9190ck_23",
+          "short_url": "https://oom.lt/a/9190ck_23",
+          "short_label": "oom.lt/a/9190ck_23",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_23",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_23",
+            "md5": "https://oom.lt/md5/e78cdc_23",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_23"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+          "body": "printed_drive_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+          "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+          "quantity": 1,
+          "index": 24,
+          "md5_6_alpha": "9190ck_24",
+          "short_url": "https://oom.lt/a/9190ck_24",
+          "short_label": "oom.lt/a/9190ck_24",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_24",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_24",
+            "md5": "https://oom.lt/md5/e78cdc_24",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_24"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+          "body": "printed_drive_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+          "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+          "quantity": 1,
+          "index": 25,
+          "md5_6_alpha": "9190ck_25",
+          "short_url": "https://oom.lt/a/9190ck_25",
+          "short_label": "oom.lt/a/9190ck_25",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_25",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_25",
+            "md5": "https://oom.lt/md5/e78cdc_25",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_25"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+          "body": "printed_drive_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+          "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+          "quantity": 1,
+          "index": 26,
+          "md5_6_alpha": "9190ck_26",
+          "short_url": "https://oom.lt/a/9190ck_26",
+          "short_label": "oom.lt/a/9190ck_26",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_26",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_26",
+            "md5": "https://oom.lt/md5/e78cdc_26",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_26"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+          "body": "printed_drive_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+          "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+          "quantity": 1,
+          "index": 27,
+          "md5_6_alpha": "9190ck_27",
+          "short_url": "https://oom.lt/a/9190ck_27",
+          "short_label": "oom.lt/a/9190ck_27",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_27",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_27",
+            "md5": "https://oom.lt/md5/e78cdc_27",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_27"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+          "body": "printed_drive_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+          "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+          "quantity": 1,
+          "index": 28,
+          "md5_6_alpha": "9190ck_28",
+          "short_url": "https://oom.lt/a/9190ck_28",
+          "short_label": "oom.lt/a/9190ck_28",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_28",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_28",
+            "md5": "https://oom.lt/md5/e78cdc_28",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_28"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+          "body": "printed_drive_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     "shaft_cam_b_outer": {
       "name": "B outer C half",
@@ -198,7 +899,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_b_outer",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_b_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+          "name": "B outer C half",
+          "quantity": 1,
+          "index": 9,
+          "md5_6_alpha": "9190ck_9",
+          "short_url": "https://oom.lt/a/9190ck_9",
+          "short_label": "oom.lt/a/9190ck_9",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_9",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_9",
+            "md5": "https://oom.lt/md5/e78cdc_9",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_9"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+          "body": "shaft_cam_b_outer",
+          "plate": 3,
+          "step": 8
+        }
+      ]
     },
     "H5": {
       "name": "M3 x 6 countersunk screw",
@@ -218,7 +941,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_b",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_b",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+          "name": "Disc B screw half",
+          "quantity": 1,
+          "index": 10,
+          "md5_6_alpha": "9190ck_10",
+          "short_url": "https://oom.lt/a/9190ck_10",
+          "short_label": "oom.lt/a/9190ck_10",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_10",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_10",
+            "md5": "https://oom.lt/md5/e78cdc_10",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_10"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+          "body": "rotor_b",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     "rotor_b_cap": {
       "name": "Disc B nut half",
@@ -226,7 +971,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_b_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_b_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+          "name": "Disc B nut half",
+          "quantity": 1,
+          "index": 11,
+          "md5_6_alpha": "9190ck_11",
+          "short_url": "https://oom.lt/a/9190ck_11",
+          "short_label": "oom.lt/a/9190ck_11",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_11",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_11",
+            "md5": "https://oom.lt/md5/e78cdc_11",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_11"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+          "body": "rotor_b_cap",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     "shaft_cam_b_inner": {
       "name": "B inner C half",
@@ -234,7 +1001,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_b_inner",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_b_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+          "name": "B inner C half",
+          "quantity": 1,
+          "index": 12,
+          "md5_6_alpha": "9190ck_12",
+          "short_url": "https://oom.lt/a/9190ck_12",
+          "short_label": "oom.lt/a/9190ck_12",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_12",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_12",
+            "md5": "https://oom.lt/md5/e78cdc_12",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_12"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+          "body": "shaft_cam_b_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     "shaft_cam_a_inner": {
       "name": "A inner C half",
@@ -242,7 +1031,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_a_inner",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_a_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+          "name": "A inner C half",
+          "quantity": 1,
+          "index": 13,
+          "md5_6_alpha": "9190ck_13",
+          "short_url": "https://oom.lt/a/9190ck_13",
+          "short_label": "oom.lt/a/9190ck_13",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_13",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_13",
+            "md5": "https://oom.lt/md5/e78cdc_13",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_13"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+          "body": "shaft_cam_a_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     "rotor_a": {
       "name": "Disc A screw half",
@@ -250,7 +1061,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_a",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_a",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+          "name": "Disc A screw half",
+          "quantity": 1,
+          "index": 15,
+          "md5_6_alpha": "9190ck_15",
+          "short_url": "https://oom.lt/a/9190ck_15",
+          "short_label": "oom.lt/a/9190ck_15",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_15",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_15",
+            "md5": "https://oom.lt/md5/e78cdc_15",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_15"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+          "body": "rotor_a",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     "rotor_a_cap": {
       "name": "Disc A nut half",
@@ -258,7 +1091,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_a_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_a_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+          "name": "Disc A nut half",
+          "quantity": 1,
+          "index": 14,
+          "md5_6_alpha": "9190ck_14",
+          "short_url": "https://oom.lt/a/9190ck_14",
+          "short_label": "oom.lt/a/9190ck_14",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_14",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_14",
+            "md5": "https://oom.lt/md5/e78cdc_14",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_14"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+          "body": "rotor_a_cap",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     "shaft_cam_a_outer": {
       "name": "A outer C half",
@@ -266,7 +1121,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_a_outer",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_a_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+          "name": "A outer C half",
+          "quantity": 1,
+          "index": 16,
+          "md5_6_alpha": "9190ck_16",
+          "short_url": "https://oom.lt/a/9190ck_16",
+          "short_label": "oom.lt/a/9190ck_16",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_16",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_16",
+            "md5": "https://oom.lt/md5/e78cdc_16",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_16"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+          "body": "shaft_cam_a_outer",
+          "plate": 3,
+          "step": 14
+        }
+      ]
     },
     "output_nut_plate": {
       "name": "Finishing OOBB plate",
@@ -274,7 +1151,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_nut_plate",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_nut_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+          "name": "Finishing OOBB plate",
+          "quantity": 1,
+          "index": 17,
+          "md5_6_alpha": "9190ck_17",
+          "short_url": "https://oom.lt/a/9190ck_17",
+          "short_label": "oom.lt/a/9190ck_17",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_17",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_17",
+            "md5": "https://oom.lt/md5/e78cdc_17",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_17"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+          "body": "output_nut_plate",
+          "plate": 1,
+          "step": 15
+        }
+      ]
     },
     "carrier_bottom": {
       "name": "Finishing carrier core",
@@ -282,7 +1181,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_bottom",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_bottom",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+          "name": "Finishing carrier core",
+          "quantity": 1,
+          "index": 18,
+          "md5_6_alpha": "9190ck_18",
+          "short_url": "https://oom.lt/a/9190ck_18",
+          "short_label": "oom.lt/a/9190ck_18",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_18",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_18",
+            "md5": "https://oom.lt/md5/e78cdc_18",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_18"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+          "body": "carrier_bottom",
+          "plate": 3,
+          "step": 15
+        }
+      ]
     },
     "shaft_mount_lower": {
       "name": "Finishing N nut carrier",
@@ -290,7 +1211,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "shaft_mount_lower",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+          "name": "Finishing N nut carrier",
+          "quantity": 1,
+          "index": 19,
+          "md5_6_alpha": "9190ck_19",
+          "short_url": "https://oom.lt/a/9190ck_19",
+          "short_label": "oom.lt/a/9190ck_19",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_19",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_19",
+            "md5": "https://oom.lt/md5/e78cdc_19",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_19"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+          "body": "shaft_mount_lower",
+          "plate": 2,
+          "step": 15
+        }
+      ]
     },
     "shaft_end_lower": {
       "name": "Finishing E journal",
@@ -298,7 +1241,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_end_lower",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_end_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+          "name": "Finishing E journal",
+          "quantity": 1,
+          "index": 22,
+          "md5_6_alpha": "9190ck_22",
+          "short_url": "https://oom.lt/a/9190ck_22",
+          "short_label": "oom.lt/a/9190ck_22",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_22",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_22",
+            "md5": "https://oom.lt/md5/e78cdc_22",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_22"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+          "body": "shaft_end_lower",
+          "plate": 4,
+          "step": 18
+        }
+      ]
     },
     "carrier_bottom_cap": {
       "name": "Finishing carrier cap",
@@ -306,7 +1271,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_bottom_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_bottom_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+          "name": "Finishing carrier cap",
+          "quantity": 1,
+          "index": 21,
+          "md5_6_alpha": "9190ck_21",
+          "short_url": "https://oom.lt/a/9190ck_21",
+          "short_label": "oom.lt/a/9190ck_21",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_21",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_21",
+            "md5": "https://oom.lt/md5/e78cdc_21",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_21"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+          "body": "carrier_bottom_cap",
+          "plate": 3,
+          "step": 18
+        }
+      ]
     },
     "output_nut_cylinder": {
       "name": "Finishing bearing cylinder",
@@ -314,7 +1301,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_nut_cylinder",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_nut_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+          "name": "Finishing bearing cylinder",
+          "quantity": 1,
+          "index": 20,
+          "md5_6_alpha": "9190ck_20",
+          "short_url": "https://oom.lt/a/9190ck_20",
+          "short_label": "oom.lt/a/9190ck_20",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_20",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_20",
+            "md5": "https://oom.lt/md5/e78cdc_20",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_20"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+          "body": "output_nut_cylinder",
+          "plate": 1,
+          "step": 18
+        }
+      ]
     }
   },
   "steps": [
@@ -331,7 +1340,69 @@
         "carrier_top_cap": 1,
         "output_cap_cylinder": 1,
         "shaft_end_upper": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_cap_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+          "name": "Starting bearing cylinder",
+          "quantity": 1,
+          "index": 1,
+          "md5_6_alpha": "9190ck_1",
+          "short_url": "https://oom.lt/a/9190ck_1",
+          "short_label": "oom.lt/a/9190ck_1",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_1",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_1",
+            "md5": "https://oom.lt/md5/e78cdc_1",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_1"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+          "body": "output_cap_cylinder",
+          "plate": 1,
+          "step": 1
+        },
+        {
+          "key": "carrier_top_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+          "name": "Starting carrier cap",
+          "quantity": 1,
+          "index": 2,
+          "md5_6_alpha": "9190ck_2",
+          "short_url": "https://oom.lt/a/9190ck_2",
+          "short_label": "oom.lt/a/9190ck_2",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_2",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_2",
+            "md5": "https://oom.lt/md5/e78cdc_2",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_2"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+          "body": "carrier_top_cap",
+          "plate": 3,
+          "step": 1
+        },
+        {
+          "key": "shaft_end_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+          "name": "Starting E journal",
+          "quantity": 1,
+          "index": 3,
+          "md5_6_alpha": "9190ck_3",
+          "short_url": "https://oom.lt/a/9190ck_3",
+          "short_label": "oom.lt/a/9190ck_3",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_3",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_3",
+            "md5": "https://oom.lt/md5/e78cdc_3",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_3"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+          "body": "shaft_end_upper",
+          "plate": 4,
+          "step": 1
+        }
+      ]
     },
     {
       "key": "step_02",
@@ -396,7 +1467,8 @@
       "loose_parts": {
         "H3": 20,
         "H4": 8
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_03",
@@ -409,7 +1481,8 @@
       "loose_parts": {
         "H1": 1,
         "H2": 1
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_04",
@@ -424,7 +1497,69 @@
         "carrier_top_nut_tray": 1,
         "output_cap_plate": 1,
         "shaft_mount_upper_nut_tray": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_cap_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+          "name": "Starting OOBB plate",
+          "quantity": 1,
+          "index": 4,
+          "md5_6_alpha": "9190ck_4",
+          "short_url": "https://oom.lt/a/9190ck_4",
+          "short_label": "oom.lt/a/9190ck_4",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_4",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_4",
+            "md5": "https://oom.lt/md5/e78cdc_4",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_4"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+          "body": "output_cap_plate",
+          "plate": 1,
+          "step": 4
+        },
+        {
+          "key": "carrier_top_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+          "name": "Carrier nut tray",
+          "quantity": 1,
+          "index": 5,
+          "md5_6_alpha": "9190ck_5",
+          "short_url": "https://oom.lt/a/9190ck_5",
+          "short_label": "oom.lt/a/9190ck_5",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_5",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_5",
+            "md5": "https://oom.lt/md5/e78cdc_5",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_5"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+          "body": "carrier_top_nut_tray",
+          "plate": 2,
+          "step": 4
+        },
+        {
+          "key": "shaft_mount_upper_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+          "name": "Shaft nut tray",
+          "quantity": 1,
+          "index": 6,
+          "md5_6_alpha": "9190ck_6",
+          "short_url": "https://oom.lt/a/9190ck_6",
+          "short_label": "oom.lt/a/9190ck_6",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_6",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_6",
+            "md5": "https://oom.lt/md5/e78cdc_6",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_6"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+          "body": "shaft_mount_upper_nut_tray",
+          "plate": 3,
+          "step": 4
+        }
+      ]
     },
     {
       "key": "step_05",
@@ -446,7 +1581,8 @@
       ],
       "loose_parts": {
         "H6": 12
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_06",
@@ -459,7 +1595,49 @@
       "loose_parts": {
         "carrier_top": 1,
         "shaft_mount_upper": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "carrier_top",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+          "name": "Starting carrier core",
+          "quantity": 1,
+          "index": 7,
+          "md5_6_alpha": "9190ck_7",
+          "short_url": "https://oom.lt/a/9190ck_7",
+          "short_label": "oom.lt/a/9190ck_7",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_7",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_7",
+            "md5": "https://oom.lt/md5/e78cdc_7",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_7"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+          "body": "carrier_top",
+          "plate": 4,
+          "step": 6
+        },
+        {
+          "key": "shaft_mount_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+          "name": "Starting N nut carrier",
+          "quantity": 1,
+          "index": 8,
+          "md5_6_alpha": "9190ck_8",
+          "short_url": "https://oom.lt/a/9190ck_8",
+          "short_label": "oom.lt/a/9190ck_8",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_8",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_8",
+            "md5": "https://oom.lt/md5/e78cdc_8",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_8"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+          "body": "shaft_mount_upper",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     {
       "key": "step_07",
@@ -496,7 +1674,529 @@
       "loose_parts": {
         "printed_contact_sleeve": 20,
         "printed_drive_sleeve": 6
-      }
+      },
+      "pieces": [
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+          "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+          "quantity": 1,
+          "index": 23,
+          "md5_6_alpha": "9190ck_23",
+          "short_url": "https://oom.lt/a/9190ck_23",
+          "short_label": "oom.lt/a/9190ck_23",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_23",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_23",
+            "md5": "https://oom.lt/md5/e78cdc_23",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_23"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+          "body": "printed_drive_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+          "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+          "quantity": 1,
+          "index": 24,
+          "md5_6_alpha": "9190ck_24",
+          "short_url": "https://oom.lt/a/9190ck_24",
+          "short_label": "oom.lt/a/9190ck_24",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_24",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_24",
+            "md5": "https://oom.lt/md5/e78cdc_24",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_24"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+          "body": "printed_drive_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+          "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+          "quantity": 1,
+          "index": 25,
+          "md5_6_alpha": "9190ck_25",
+          "short_url": "https://oom.lt/a/9190ck_25",
+          "short_label": "oom.lt/a/9190ck_25",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_25",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_25",
+            "md5": "https://oom.lt/md5/e78cdc_25",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_25"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+          "body": "printed_drive_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+          "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+          "quantity": 1,
+          "index": 26,
+          "md5_6_alpha": "9190ck_26",
+          "short_url": "https://oom.lt/a/9190ck_26",
+          "short_label": "oom.lt/a/9190ck_26",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_26",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_26",
+            "md5": "https://oom.lt/md5/e78cdc_26",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_26"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+          "body": "printed_drive_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+          "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+          "quantity": 1,
+          "index": 27,
+          "md5_6_alpha": "9190ck_27",
+          "short_url": "https://oom.lt/a/9190ck_27",
+          "short_label": "oom.lt/a/9190ck_27",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_27",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_27",
+            "md5": "https://oom.lt/md5/e78cdc_27",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_27"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+          "body": "printed_drive_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+          "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+          "quantity": 1,
+          "index": 28,
+          "md5_6_alpha": "9190ck_28",
+          "short_url": "https://oom.lt/a/9190ck_28",
+          "short_label": "oom.lt/a/9190ck_28",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_28",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_28",
+            "md5": "https://oom.lt/md5/e78cdc_28",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_28"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+          "body": "printed_drive_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+          "name": "Contact sleeve 7 \u00d7 16 mm (1/20)",
+          "quantity": 1,
+          "index": 29,
+          "md5_6_alpha": "9190ck_29",
+          "short_url": "https://oom.lt/a/9190ck_29",
+          "short_label": "oom.lt/a/9190ck_29",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_29",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_29",
+            "md5": "https://oom.lt/md5/e78cdc_29",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_29"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+          "body": "printed_contact_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+          "name": "Contact sleeve 7 \u00d7 16 mm (2/20)",
+          "quantity": 1,
+          "index": 30,
+          "md5_6_alpha": "9190ck_30",
+          "short_url": "https://oom.lt/a/9190ck_30",
+          "short_label": "oom.lt/a/9190ck_30",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_30",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_30",
+            "md5": "https://oom.lt/md5/e78cdc_30",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_30"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+          "body": "printed_contact_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+          "name": "Contact sleeve 7 \u00d7 16 mm (3/20)",
+          "quantity": 1,
+          "index": 31,
+          "md5_6_alpha": "9190ck_31",
+          "short_url": "https://oom.lt/a/9190ck_31",
+          "short_label": "oom.lt/a/9190ck_31",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_31",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_31",
+            "md5": "https://oom.lt/md5/e78cdc_31",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_31"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+          "body": "printed_contact_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+          "name": "Contact sleeve 7 \u00d7 16 mm (4/20)",
+          "quantity": 1,
+          "index": 32,
+          "md5_6_alpha": "9190ck_32",
+          "short_url": "https://oom.lt/a/9190ck_32",
+          "short_label": "oom.lt/a/9190ck_32",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_32",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_32",
+            "md5": "https://oom.lt/md5/e78cdc_32",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_32"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+          "body": "printed_contact_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+          "name": "Contact sleeve 7 \u00d7 16 mm (5/20)",
+          "quantity": 1,
+          "index": 33,
+          "md5_6_alpha": "9190ck_33",
+          "short_url": "https://oom.lt/a/9190ck_33",
+          "short_label": "oom.lt/a/9190ck_33",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_33",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_33",
+            "md5": "https://oom.lt/md5/e78cdc_33",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_33"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+          "body": "printed_contact_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+          "name": "Contact sleeve 7 \u00d7 16 mm (6/20)",
+          "quantity": 1,
+          "index": 34,
+          "md5_6_alpha": "9190ck_34",
+          "short_url": "https://oom.lt/a/9190ck_34",
+          "short_label": "oom.lt/a/9190ck_34",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_34",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_34",
+            "md5": "https://oom.lt/md5/e78cdc_34",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_34"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+          "body": "printed_contact_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+          "name": "Contact sleeve 7 \u00d7 16 mm (7/20)",
+          "quantity": 1,
+          "index": 35,
+          "md5_6_alpha": "9190ck_35",
+          "short_url": "https://oom.lt/a/9190ck_35",
+          "short_label": "oom.lt/a/9190ck_35",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_35",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_35",
+            "md5": "https://oom.lt/md5/e78cdc_35",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_35"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+          "body": "printed_contact_sleeve (7)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+          "name": "Contact sleeve 7 \u00d7 16 mm (8/20)",
+          "quantity": 1,
+          "index": 36,
+          "md5_6_alpha": "9190ck_36",
+          "short_url": "https://oom.lt/a/9190ck_36",
+          "short_label": "oom.lt/a/9190ck_36",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_36",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_36",
+            "md5": "https://oom.lt/md5/e78cdc_36",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_36"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+          "body": "printed_contact_sleeve (8)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+          "name": "Contact sleeve 7 \u00d7 16 mm (9/20)",
+          "quantity": 1,
+          "index": 37,
+          "md5_6_alpha": "9190ck_37",
+          "short_url": "https://oom.lt/a/9190ck_37",
+          "short_label": "oom.lt/a/9190ck_37",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_37",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_37",
+            "md5": "https://oom.lt/md5/e78cdc_37",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_37"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+          "body": "printed_contact_sleeve (9)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+          "name": "Contact sleeve 7 \u00d7 16 mm (10/20)",
+          "quantity": 1,
+          "index": 38,
+          "md5_6_alpha": "9190ck_38",
+          "short_url": "https://oom.lt/a/9190ck_38",
+          "short_label": "oom.lt/a/9190ck_38",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_38",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_38",
+            "md5": "https://oom.lt/md5/e78cdc_38",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_38"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+          "body": "printed_contact_sleeve (10)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+          "name": "Contact sleeve 7 \u00d7 16 mm (11/20)",
+          "quantity": 1,
+          "index": 39,
+          "md5_6_alpha": "9190ck_39",
+          "short_url": "https://oom.lt/a/9190ck_39",
+          "short_label": "oom.lt/a/9190ck_39",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_39",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_39",
+            "md5": "https://oom.lt/md5/e78cdc_39",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_39"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+          "body": "printed_contact_sleeve (11)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+          "name": "Contact sleeve 7 \u00d7 16 mm (12/20)",
+          "quantity": 1,
+          "index": 40,
+          "md5_6_alpha": "9190ck_40",
+          "short_url": "https://oom.lt/a/9190ck_40",
+          "short_label": "oom.lt/a/9190ck_40",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_40",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_40",
+            "md5": "https://oom.lt/md5/e78cdc_40",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_40"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+          "body": "printed_contact_sleeve (12)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+          "name": "Contact sleeve 7 \u00d7 16 mm (13/20)",
+          "quantity": 1,
+          "index": 41,
+          "md5_6_alpha": "9190ck_41",
+          "short_url": "https://oom.lt/a/9190ck_41",
+          "short_label": "oom.lt/a/9190ck_41",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_41",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_41",
+            "md5": "https://oom.lt/md5/e78cdc_41",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_41"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+          "body": "printed_contact_sleeve (13)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+          "name": "Contact sleeve 7 \u00d7 16 mm (14/20)",
+          "quantity": 1,
+          "index": 42,
+          "md5_6_alpha": "9190ck_42",
+          "short_url": "https://oom.lt/a/9190ck_42",
+          "short_label": "oom.lt/a/9190ck_42",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_42",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_42",
+            "md5": "https://oom.lt/md5/e78cdc_42",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_42"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+          "body": "printed_contact_sleeve (14)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+          "name": "Contact sleeve 7 \u00d7 16 mm (15/20)",
+          "quantity": 1,
+          "index": 43,
+          "md5_6_alpha": "9190ck_43",
+          "short_url": "https://oom.lt/a/9190ck_43",
+          "short_label": "oom.lt/a/9190ck_43",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_43",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_43",
+            "md5": "https://oom.lt/md5/e78cdc_43",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_43"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+          "body": "printed_contact_sleeve (15)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+          "name": "Contact sleeve 7 \u00d7 16 mm (16/20)",
+          "quantity": 1,
+          "index": 44,
+          "md5_6_alpha": "9190ck_44",
+          "short_url": "https://oom.lt/a/9190ck_44",
+          "short_label": "oom.lt/a/9190ck_44",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_44",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_44",
+            "md5": "https://oom.lt/md5/e78cdc_44",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_44"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+          "body": "printed_contact_sleeve (16)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+          "name": "Contact sleeve 7 \u00d7 16 mm (17/20)",
+          "quantity": 1,
+          "index": 45,
+          "md5_6_alpha": "9190ck_45",
+          "short_url": "https://oom.lt/a/9190ck_45",
+          "short_label": "oom.lt/a/9190ck_45",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_45",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_45",
+            "md5": "https://oom.lt/md5/e78cdc_45",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_45"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+          "body": "printed_contact_sleeve (17)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+          "name": "Contact sleeve 7 \u00d7 16 mm (18/20)",
+          "quantity": 1,
+          "index": 46,
+          "md5_6_alpha": "9190ck_46",
+          "short_url": "https://oom.lt/a/9190ck_46",
+          "short_label": "oom.lt/a/9190ck_46",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_46",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_46",
+            "md5": "https://oom.lt/md5/e78cdc_46",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_46"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+          "body": "printed_contact_sleeve (18)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+          "name": "Contact sleeve 7 \u00d7 16 mm (19/20)",
+          "quantity": 1,
+          "index": 47,
+          "md5_6_alpha": "9190ck_47",
+          "short_url": "https://oom.lt/a/9190ck_47",
+          "short_label": "oom.lt/a/9190ck_47",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_47",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_47",
+            "md5": "https://oom.lt/md5/e78cdc_47",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_47"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+          "body": "printed_contact_sleeve (19)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+          "name": "Contact sleeve 7 \u00d7 16 mm (20/20)",
+          "quantity": 1,
+          "index": 48,
+          "md5_6_alpha": "9190ck_48",
+          "short_url": "https://oom.lt/a/9190ck_48",
+          "short_label": "oom.lt/a/9190ck_48",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_48",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_48",
+            "md5": "https://oom.lt/md5/e78cdc_48",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_48"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+          "body": "printed_contact_sleeve (20)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     {
       "key": "step_08",
@@ -507,7 +2207,29 @@
       ],
       "loose_parts": {
         "shaft_cam_b_outer": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_b_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+          "name": "B outer C half",
+          "quantity": 1,
+          "index": 9,
+          "md5_6_alpha": "9190ck_9",
+          "short_url": "https://oom.lt/a/9190ck_9",
+          "short_label": "oom.lt/a/9190ck_9",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_9",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_9",
+            "md5": "https://oom.lt/md5/e78cdc_9",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_9"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+          "body": "shaft_cam_b_outer",
+          "plate": 3,
+          "step": 8
+        }
+      ]
     },
     {
       "key": "step_09",
@@ -522,7 +2244,49 @@
         "H2": 1,
         "rotor_b": 1,
         "rotor_b_cap": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "rotor_b",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+          "name": "Disc B screw half",
+          "quantity": 1,
+          "index": 10,
+          "md5_6_alpha": "9190ck_10",
+          "short_url": "https://oom.lt/a/9190ck_10",
+          "short_label": "oom.lt/a/9190ck_10",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_10",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_10",
+            "md5": "https://oom.lt/md5/e78cdc_10",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_10"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+          "body": "rotor_b",
+          "plate": 2,
+          "step": 9
+        },
+        {
+          "key": "rotor_b_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+          "name": "Disc B nut half",
+          "quantity": 1,
+          "index": 11,
+          "md5_6_alpha": "9190ck_11",
+          "short_url": "https://oom.lt/a/9190ck_11",
+          "short_label": "oom.lt/a/9190ck_11",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_11",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_11",
+            "md5": "https://oom.lt/md5/e78cdc_11",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_11"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+          "body": "rotor_b_cap",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     {
       "key": "step_10",
@@ -539,7 +2303,8 @@
       "loose_parts": {
         "H5": 3,
         "H6": 3
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_11",
@@ -552,7 +2317,49 @@
       "loose_parts": {
         "shaft_cam_a_inner": 1,
         "shaft_cam_b_inner": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_b_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+          "name": "B inner C half",
+          "quantity": 1,
+          "index": 12,
+          "md5_6_alpha": "9190ck_12",
+          "short_url": "https://oom.lt/a/9190ck_12",
+          "short_label": "oom.lt/a/9190ck_12",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_12",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_12",
+            "md5": "https://oom.lt/md5/e78cdc_12",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_12"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+          "body": "shaft_cam_b_inner",
+          "plate": 3,
+          "step": 11
+        },
+        {
+          "key": "shaft_cam_a_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+          "name": "A inner C half",
+          "quantity": 1,
+          "index": 13,
+          "md5_6_alpha": "9190ck_13",
+          "short_url": "https://oom.lt/a/9190ck_13",
+          "short_label": "oom.lt/a/9190ck_13",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_13",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_13",
+            "md5": "https://oom.lt/md5/e78cdc_13",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_13"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+          "body": "shaft_cam_a_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     {
       "key": "step_12",
@@ -567,7 +2374,49 @@
         "H2": 1,
         "rotor_a": 1,
         "rotor_a_cap": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "rotor_a_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+          "name": "Disc A nut half",
+          "quantity": 1,
+          "index": 14,
+          "md5_6_alpha": "9190ck_14",
+          "short_url": "https://oom.lt/a/9190ck_14",
+          "short_label": "oom.lt/a/9190ck_14",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_14",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_14",
+            "md5": "https://oom.lt/md5/e78cdc_14",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_14"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+          "body": "rotor_a_cap",
+          "plate": 2,
+          "step": 12
+        },
+        {
+          "key": "rotor_a",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+          "name": "Disc A screw half",
+          "quantity": 1,
+          "index": 15,
+          "md5_6_alpha": "9190ck_15",
+          "short_url": "https://oom.lt/a/9190ck_15",
+          "short_label": "oom.lt/a/9190ck_15",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_15",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_15",
+            "md5": "https://oom.lt/md5/e78cdc_15",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_15"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+          "body": "rotor_a",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     {
       "key": "step_13",
@@ -584,7 +2433,8 @@
       "loose_parts": {
         "H5": 3,
         "H6": 3
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_14",
@@ -595,7 +2445,29 @@
       ],
       "loose_parts": {
         "shaft_cam_a_outer": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_a_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+          "name": "A outer C half",
+          "quantity": 1,
+          "index": 16,
+          "md5_6_alpha": "9190ck_16",
+          "short_url": "https://oom.lt/a/9190ck_16",
+          "short_label": "oom.lt/a/9190ck_16",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_16",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_16",
+            "md5": "https://oom.lt/md5/e78cdc_16",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_16"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+          "body": "shaft_cam_a_outer",
+          "plate": 3,
+          "step": 14
+        }
+      ]
     },
     {
       "key": "step_15",
@@ -610,7 +2482,69 @@
         "carrier_bottom": 1,
         "output_nut_plate": 1,
         "shaft_mount_lower": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_nut_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+          "name": "Finishing OOBB plate",
+          "quantity": 1,
+          "index": 17,
+          "md5_6_alpha": "9190ck_17",
+          "short_url": "https://oom.lt/a/9190ck_17",
+          "short_label": "oom.lt/a/9190ck_17",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_17",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_17",
+            "md5": "https://oom.lt/md5/e78cdc_17",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_17"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+          "body": "output_nut_plate",
+          "plate": 1,
+          "step": 15
+        },
+        {
+          "key": "carrier_bottom",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+          "name": "Finishing carrier core",
+          "quantity": 1,
+          "index": 18,
+          "md5_6_alpha": "9190ck_18",
+          "short_url": "https://oom.lt/a/9190ck_18",
+          "short_label": "oom.lt/a/9190ck_18",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_18",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_18",
+            "md5": "https://oom.lt/md5/e78cdc_18",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_18"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+          "body": "carrier_bottom",
+          "plate": 3,
+          "step": 15
+        },
+        {
+          "key": "shaft_mount_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+          "name": "Finishing N nut carrier",
+          "quantity": 1,
+          "index": 19,
+          "md5_6_alpha": "9190ck_19",
+          "short_url": "https://oom.lt/a/9190ck_19",
+          "short_label": "oom.lt/a/9190ck_19",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_19",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_19",
+            "md5": "https://oom.lt/md5/e78cdc_19",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_19"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+          "body": "shaft_mount_lower",
+          "plate": 2,
+          "step": 15
+        }
+      ]
     },
     {
       "key": "step_16",
@@ -632,7 +2566,8 @@
       ],
       "loose_parts": {
         "H6": 12
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_17",
@@ -645,7 +2580,8 @@
       "loose_parts": {
         "H1": 1,
         "H2": 1
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_18",
@@ -660,7 +2596,69 @@
         "carrier_bottom_cap": 1,
         "output_nut_cylinder": 1,
         "shaft_end_lower": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_nut_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+          "name": "Finishing bearing cylinder",
+          "quantity": 1,
+          "index": 20,
+          "md5_6_alpha": "9190ck_20",
+          "short_url": "https://oom.lt/a/9190ck_20",
+          "short_label": "oom.lt/a/9190ck_20",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_20",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_20",
+            "md5": "https://oom.lt/md5/e78cdc_20",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_20"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+          "body": "output_nut_cylinder",
+          "plate": 1,
+          "step": 18
+        },
+        {
+          "key": "carrier_bottom_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+          "name": "Finishing carrier cap",
+          "quantity": 1,
+          "index": 21,
+          "md5_6_alpha": "9190ck_21",
+          "short_url": "https://oom.lt/a/9190ck_21",
+          "short_label": "oom.lt/a/9190ck_21",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_21",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_21",
+            "md5": "https://oom.lt/md5/e78cdc_21",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_21"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+          "body": "carrier_bottom_cap",
+          "plate": 3,
+          "step": 18
+        },
+        {
+          "key": "shaft_end_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+          "name": "Finishing E journal",
+          "quantity": 1,
+          "index": 22,
+          "md5_6_alpha": "9190ck_22",
+          "short_url": "https://oom.lt/a/9190ck_22",
+          "short_label": "oom.lt/a/9190ck_22",
+          "links": {
+            "a": "https://oom.lt/a/9190ck_22",
+            "bip": "https://oom.lt/bip/travel_group_diet_stool_22",
+            "md5": "https://oom.lt/md5/e78cdc_22",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_22"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+          "body": "shaft_end_lower",
+          "plate": 4,
+          "step": 18
+        }
+      ]
     },
     {
       "key": "step_19",
@@ -698,7 +2696,8 @@
       ],
       "loose_parts": {
         "H6": 28
-      }
+      },
+      "pieces": []
     }
   ],
   "printed_keys": [
@@ -736,6 +2735,32 @@
     "guide_count": 6.0
   },
   "source_logo_sha256": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+  "source_hashes": {
+    "working_assembly.py": "68d0c3025297c8e4ca6174f9d436c29424a6706da9f2cebdfb367a975fa91b69",
+    "working_oomp_populate.py": "7b1f00078c747f977e2137996a2d4c581d47230062f3f899d8fda2cc6ed77722",
+    "working_populate.py": "17a1d922c317568032aaf25c5ac1392533c26910702ab5df84fc0e7207b7cc51",
+    "working_printed_pieces.py": "b08459181c295eea56a955c38837c6385c48c8a00408c292b4df7a6944000dc5",
+    "working_pieces.py": "686084f58732a240c241cb5c6432ec3bdc40fda3c1a3b8404bf85a524e48a3d9",
+    "working_3mf.py": "a79d2919bb4bb7245f33cde47350774d6983d6c3c1da36ebf44b484fad5d27be",
+    "source_file/print_kit/version_11.json": "9f9388ee9a16e84dd9fcee21813005e46e5ea45ecdb9dae2518c4de1c60d68c1",
+    "gearbox_native/book/booklet.py": "901d3487b0cbe8dc5d240a5faa0bfff600f865a90cc42f6643ab91065aa56bb0",
+    "gearbox_native/book/assembly_book_sheets.py": "7129250fe4fd936f1b3bf5829bd01654f4c29c03397d086c600da7bdeb46830a",
+    "presentation/scripts/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "gearbox_native/book/viewer.py": "580c989c9768fca778b67421b87cf71b59bb06beea81274bac194e76ee099c89",
+    "gearbox_native/book/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "gearbox_native/book/readmes.py": "465f31167b7a6fa13cd2edbcb0827f3190092a83a73139500828d4b74c117f4b",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "config/part_details/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.yaml": "e049e0855b1d76d7766cd18a33f59f33791c7ace09656c102b22403ae1c24c67",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/pieces.json": "05a0ec388323d08214f938d36ac7900a99959c98e8064635d9bfc2384222245c",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/native_export_verification.json": "13537a19f25e031e0ecfea26ffa9eebb7a98d924c321ce763dcec38f1dc3da6d",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.yaml": "ce10c96fc4aaccb65c040bf908ab12b7a162d0f77c893b958acb47318754d75a",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly_verification.json": "1a046593f80e37bda6637b3194c206c23fd161ca2bb9459c22740e6f56649bee",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/P1S_VALIDATION.json": "8e81bf431e2fbb6b256a99d1f116c4792f2e0adf1c5457deeaffddd76f0b216e",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf": "262c9938f304b30e86733ae38a79612d594fc6b2e79a54fca0a369989c840d0d",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/true.step": "5583482212eac09d97bb71cc98151faf007c85d0246bb765e87c0497d2176fc1",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl": "49d6e0bf79e2893ce797e83d385b139e4b78f0d296064d8aac5d9f3c4699d54c"
+  },
   "summary_inventory": {
     "printed": [
       {
@@ -744,7 +2769,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_end_upper",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_end_upper",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+            "name": "Starting E journal",
+            "quantity": 1,
+            "index": 3,
+            "md5_6_alpha": "9190ck_3",
+            "short_url": "https://oom.lt/a/9190ck_3",
+            "short_label": "oom.lt/a/9190ck_3",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_3",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_3",
+              "md5": "https://oom.lt/md5/e78cdc_3",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_3"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_3",
+            "body": "shaft_end_upper",
+            "plate": 4,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Starting carrier cap",
@@ -752,7 +2799,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_top_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+            "name": "Starting carrier cap",
+            "quantity": 1,
+            "index": 2,
+            "md5_6_alpha": "9190ck_2",
+            "short_url": "https://oom.lt/a/9190ck_2",
+            "short_label": "oom.lt/a/9190ck_2",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_2",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_2",
+              "md5": "https://oom.lt/md5/e78cdc_2",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_2"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_2",
+            "body": "carrier_top_cap",
+            "plate": 3,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Starting bearing cylinder",
@@ -760,7 +2829,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_cap_cylinder",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_cap_cylinder",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+            "name": "Starting bearing cylinder",
+            "quantity": 1,
+            "index": 1,
+            "md5_6_alpha": "9190ck_1",
+            "short_url": "https://oom.lt/a/9190ck_1",
+            "short_label": "oom.lt/a/9190ck_1",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_1",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_1",
+              "md5": "https://oom.lt/md5/e78cdc_1",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_1"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1",
+            "body": "output_cap_cylinder",
+            "plate": 1,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Carrier nut tray",
@@ -768,7 +2859,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "carrier_top_nut_tray",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top_nut_tray",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+            "name": "Carrier nut tray",
+            "quantity": 1,
+            "index": 5,
+            "md5_6_alpha": "9190ck_5",
+            "short_url": "https://oom.lt/a/9190ck_5",
+            "short_label": "oom.lt/a/9190ck_5",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_5",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_5",
+              "md5": "https://oom.lt/md5/e78cdc_5",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_5"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_5",
+            "body": "carrier_top_nut_tray",
+            "plate": 2,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Shaft nut tray",
@@ -776,7 +2889,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_mount_upper_nut_tray",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_upper_nut_tray",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+            "name": "Shaft nut tray",
+            "quantity": 1,
+            "index": 6,
+            "md5_6_alpha": "9190ck_6",
+            "short_url": "https://oom.lt/a/9190ck_6",
+            "short_label": "oom.lt/a/9190ck_6",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_6",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_6",
+              "md5": "https://oom.lt/md5/e78cdc_6",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_6"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_6",
+            "body": "shaft_mount_upper_nut_tray",
+            "plate": 3,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Starting OOBB plate",
@@ -784,7 +2919,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_cap_plate",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_cap_plate",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+            "name": "Starting OOBB plate",
+            "quantity": 1,
+            "index": 4,
+            "md5_6_alpha": "9190ck_4",
+            "short_url": "https://oom.lt/a/9190ck_4",
+            "short_label": "oom.lt/a/9190ck_4",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_4",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_4",
+              "md5": "https://oom.lt/md5/e78cdc_4",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_4"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_4",
+            "body": "output_cap_plate",
+            "plate": 1,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Starting carrier core",
@@ -792,7 +2949,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "carrier_top",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+            "name": "Starting carrier core",
+            "quantity": 1,
+            "index": 7,
+            "md5_6_alpha": "9190ck_7",
+            "short_url": "https://oom.lt/a/9190ck_7",
+            "short_label": "oom.lt/a/9190ck_7",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_7",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_7",
+              "md5": "https://oom.lt/md5/e78cdc_7",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_7"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_7",
+            "body": "carrier_top",
+            "plate": 4,
+            "step": 6
+          }
+        ]
       },
       {
         "name": "Starting N nut carrier",
@@ -800,7 +2979,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_mount_upper",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_upper",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+            "name": "Starting N nut carrier",
+            "quantity": 1,
+            "index": 8,
+            "md5_6_alpha": "9190ck_8",
+            "short_url": "https://oom.lt/a/9190ck_8",
+            "short_label": "oom.lt/a/9190ck_8",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_8",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_8",
+              "md5": "https://oom.lt/md5/e78cdc_8",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_8"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_8",
+            "body": "shaft_mount_upper",
+            "plate": 4,
+            "step": 6
+          }
+        ]
       },
       {
         "name": "Contact sleeve 7 \u00d7 16 mm",
@@ -808,7 +3009,409 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "printed_contact_sleeve",
-        "quantity": 20
+        "quantity": 20,
+        "pieces": [
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+            "name": "Contact sleeve 7 \u00d7 16 mm (1/20)",
+            "quantity": 1,
+            "index": 29,
+            "md5_6_alpha": "9190ck_29",
+            "short_url": "https://oom.lt/a/9190ck_29",
+            "short_label": "oom.lt/a/9190ck_29",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_29",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_29",
+              "md5": "https://oom.lt/md5/e78cdc_29",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_29"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_29",
+            "body": "printed_contact_sleeve",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+            "name": "Contact sleeve 7 \u00d7 16 mm (2/20)",
+            "quantity": 1,
+            "index": 30,
+            "md5_6_alpha": "9190ck_30",
+            "short_url": "https://oom.lt/a/9190ck_30",
+            "short_label": "oom.lt/a/9190ck_30",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_30",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_30",
+              "md5": "https://oom.lt/md5/e78cdc_30",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_30"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_30",
+            "body": "printed_contact_sleeve (2)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+            "name": "Contact sleeve 7 \u00d7 16 mm (3/20)",
+            "quantity": 1,
+            "index": 31,
+            "md5_6_alpha": "9190ck_31",
+            "short_url": "https://oom.lt/a/9190ck_31",
+            "short_label": "oom.lt/a/9190ck_31",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_31",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_31",
+              "md5": "https://oom.lt/md5/e78cdc_31",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_31"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_31",
+            "body": "printed_contact_sleeve (3)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+            "name": "Contact sleeve 7 \u00d7 16 mm (4/20)",
+            "quantity": 1,
+            "index": 32,
+            "md5_6_alpha": "9190ck_32",
+            "short_url": "https://oom.lt/a/9190ck_32",
+            "short_label": "oom.lt/a/9190ck_32",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_32",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_32",
+              "md5": "https://oom.lt/md5/e78cdc_32",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_32"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_32",
+            "body": "printed_contact_sleeve (4)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+            "name": "Contact sleeve 7 \u00d7 16 mm (5/20)",
+            "quantity": 1,
+            "index": 33,
+            "md5_6_alpha": "9190ck_33",
+            "short_url": "https://oom.lt/a/9190ck_33",
+            "short_label": "oom.lt/a/9190ck_33",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_33",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_33",
+              "md5": "https://oom.lt/md5/e78cdc_33",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_33"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_33",
+            "body": "printed_contact_sleeve (5)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+            "name": "Contact sleeve 7 \u00d7 16 mm (6/20)",
+            "quantity": 1,
+            "index": 34,
+            "md5_6_alpha": "9190ck_34",
+            "short_url": "https://oom.lt/a/9190ck_34",
+            "short_label": "oom.lt/a/9190ck_34",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_34",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_34",
+              "md5": "https://oom.lt/md5/e78cdc_34",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_34"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_34",
+            "body": "printed_contact_sleeve (6)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+            "name": "Contact sleeve 7 \u00d7 16 mm (7/20)",
+            "quantity": 1,
+            "index": 35,
+            "md5_6_alpha": "9190ck_35",
+            "short_url": "https://oom.lt/a/9190ck_35",
+            "short_label": "oom.lt/a/9190ck_35",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_35",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_35",
+              "md5": "https://oom.lt/md5/e78cdc_35",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_35"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_35",
+            "body": "printed_contact_sleeve (7)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+            "name": "Contact sleeve 7 \u00d7 16 mm (8/20)",
+            "quantity": 1,
+            "index": 36,
+            "md5_6_alpha": "9190ck_36",
+            "short_url": "https://oom.lt/a/9190ck_36",
+            "short_label": "oom.lt/a/9190ck_36",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_36",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_36",
+              "md5": "https://oom.lt/md5/e78cdc_36",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_36"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_36",
+            "body": "printed_contact_sleeve (8)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+            "name": "Contact sleeve 7 \u00d7 16 mm (9/20)",
+            "quantity": 1,
+            "index": 37,
+            "md5_6_alpha": "9190ck_37",
+            "short_url": "https://oom.lt/a/9190ck_37",
+            "short_label": "oom.lt/a/9190ck_37",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_37",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_37",
+              "md5": "https://oom.lt/md5/e78cdc_37",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_37"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_37",
+            "body": "printed_contact_sleeve (9)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+            "name": "Contact sleeve 7 \u00d7 16 mm (10/20)",
+            "quantity": 1,
+            "index": 38,
+            "md5_6_alpha": "9190ck_38",
+            "short_url": "https://oom.lt/a/9190ck_38",
+            "short_label": "oom.lt/a/9190ck_38",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_38",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_38",
+              "md5": "https://oom.lt/md5/e78cdc_38",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_38"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_38",
+            "body": "printed_contact_sleeve (10)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+            "name": "Contact sleeve 7 \u00d7 16 mm (11/20)",
+            "quantity": 1,
+            "index": 39,
+            "md5_6_alpha": "9190ck_39",
+            "short_url": "https://oom.lt/a/9190ck_39",
+            "short_label": "oom.lt/a/9190ck_39",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_39",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_39",
+              "md5": "https://oom.lt/md5/e78cdc_39",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_39"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_39",
+            "body": "printed_contact_sleeve (11)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+            "name": "Contact sleeve 7 \u00d7 16 mm (12/20)",
+            "quantity": 1,
+            "index": 40,
+            "md5_6_alpha": "9190ck_40",
+            "short_url": "https://oom.lt/a/9190ck_40",
+            "short_label": "oom.lt/a/9190ck_40",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_40",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_40",
+              "md5": "https://oom.lt/md5/e78cdc_40",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_40"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_40",
+            "body": "printed_contact_sleeve (12)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+            "name": "Contact sleeve 7 \u00d7 16 mm (13/20)",
+            "quantity": 1,
+            "index": 41,
+            "md5_6_alpha": "9190ck_41",
+            "short_url": "https://oom.lt/a/9190ck_41",
+            "short_label": "oom.lt/a/9190ck_41",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_41",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_41",
+              "md5": "https://oom.lt/md5/e78cdc_41",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_41"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_41",
+            "body": "printed_contact_sleeve (13)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+            "name": "Contact sleeve 7 \u00d7 16 mm (14/20)",
+            "quantity": 1,
+            "index": 42,
+            "md5_6_alpha": "9190ck_42",
+            "short_url": "https://oom.lt/a/9190ck_42",
+            "short_label": "oom.lt/a/9190ck_42",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_42",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_42",
+              "md5": "https://oom.lt/md5/e78cdc_42",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_42"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_42",
+            "body": "printed_contact_sleeve (14)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+            "name": "Contact sleeve 7 \u00d7 16 mm (15/20)",
+            "quantity": 1,
+            "index": 43,
+            "md5_6_alpha": "9190ck_43",
+            "short_url": "https://oom.lt/a/9190ck_43",
+            "short_label": "oom.lt/a/9190ck_43",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_43",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_43",
+              "md5": "https://oom.lt/md5/e78cdc_43",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_43"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_43",
+            "body": "printed_contact_sleeve (15)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+            "name": "Contact sleeve 7 \u00d7 16 mm (16/20)",
+            "quantity": 1,
+            "index": 44,
+            "md5_6_alpha": "9190ck_44",
+            "short_url": "https://oom.lt/a/9190ck_44",
+            "short_label": "oom.lt/a/9190ck_44",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_44",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_44",
+              "md5": "https://oom.lt/md5/e78cdc_44",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_44"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_44",
+            "body": "printed_contact_sleeve (16)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+            "name": "Contact sleeve 7 \u00d7 16 mm (17/20)",
+            "quantity": 1,
+            "index": 45,
+            "md5_6_alpha": "9190ck_45",
+            "short_url": "https://oom.lt/a/9190ck_45",
+            "short_label": "oom.lt/a/9190ck_45",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_45",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_45",
+              "md5": "https://oom.lt/md5/e78cdc_45",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_45"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_45",
+            "body": "printed_contact_sleeve (17)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+            "name": "Contact sleeve 7 \u00d7 16 mm (18/20)",
+            "quantity": 1,
+            "index": 46,
+            "md5_6_alpha": "9190ck_46",
+            "short_url": "https://oom.lt/a/9190ck_46",
+            "short_label": "oom.lt/a/9190ck_46",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_46",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_46",
+              "md5": "https://oom.lt/md5/e78cdc_46",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_46"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_46",
+            "body": "printed_contact_sleeve (18)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+            "name": "Contact sleeve 7 \u00d7 16 mm (19/20)",
+            "quantity": 1,
+            "index": 47,
+            "md5_6_alpha": "9190ck_47",
+            "short_url": "https://oom.lt/a/9190ck_47",
+            "short_label": "oom.lt/a/9190ck_47",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_47",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_47",
+              "md5": "https://oom.lt/md5/e78cdc_47",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_47"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_47",
+            "body": "printed_contact_sleeve (19)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+            "name": "Contact sleeve 7 \u00d7 16 mm (20/20)",
+            "quantity": 1,
+            "index": 48,
+            "md5_6_alpha": "9190ck_48",
+            "short_url": "https://oom.lt/a/9190ck_48",
+            "short_label": "oom.lt/a/9190ck_48",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_48",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_48",
+              "md5": "https://oom.lt/md5/e78cdc_48",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_48"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_48",
+            "body": "printed_contact_sleeve (20)",
+            "plate": 4,
+            "step": 7
+          }
+        ]
       },
       {
         "name": "Guide sleeve 7 \u00d7 16 mm",
@@ -816,7 +3419,129 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "printed_drive_sleeve",
-        "quantity": 6
+        "quantity": 6,
+        "pieces": [
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+            "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+            "quantity": 1,
+            "index": 23,
+            "md5_6_alpha": "9190ck_23",
+            "short_url": "https://oom.lt/a/9190ck_23",
+            "short_label": "oom.lt/a/9190ck_23",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_23",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_23",
+              "md5": "https://oom.lt/md5/e78cdc_23",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_23"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_23",
+            "body": "printed_drive_sleeve",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+            "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+            "quantity": 1,
+            "index": 24,
+            "md5_6_alpha": "9190ck_24",
+            "short_url": "https://oom.lt/a/9190ck_24",
+            "short_label": "oom.lt/a/9190ck_24",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_24",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_24",
+              "md5": "https://oom.lt/md5/e78cdc_24",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_24"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_24",
+            "body": "printed_drive_sleeve (2)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+            "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+            "quantity": 1,
+            "index": 25,
+            "md5_6_alpha": "9190ck_25",
+            "short_url": "https://oom.lt/a/9190ck_25",
+            "short_label": "oom.lt/a/9190ck_25",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_25",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_25",
+              "md5": "https://oom.lt/md5/e78cdc_25",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_25"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_25",
+            "body": "printed_drive_sleeve (3)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+            "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+            "quantity": 1,
+            "index": 26,
+            "md5_6_alpha": "9190ck_26",
+            "short_url": "https://oom.lt/a/9190ck_26",
+            "short_label": "oom.lt/a/9190ck_26",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_26",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_26",
+              "md5": "https://oom.lt/md5/e78cdc_26",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_26"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_26",
+            "body": "printed_drive_sleeve (4)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+            "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+            "quantity": 1,
+            "index": 27,
+            "md5_6_alpha": "9190ck_27",
+            "short_url": "https://oom.lt/a/9190ck_27",
+            "short_label": "oom.lt/a/9190ck_27",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_27",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_27",
+              "md5": "https://oom.lt/md5/e78cdc_27",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_27"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_27",
+            "body": "printed_drive_sleeve (5)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+            "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+            "quantity": 1,
+            "index": 28,
+            "md5_6_alpha": "9190ck_28",
+            "short_url": "https://oom.lt/a/9190ck_28",
+            "short_label": "oom.lt/a/9190ck_28",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_28",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_28",
+              "md5": "https://oom.lt/md5/e78cdc_28",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_28"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_28",
+            "body": "printed_drive_sleeve (6)",
+            "plate": 4,
+            "step": 7
+          }
+        ]
       },
       {
         "name": "B outer C half",
@@ -824,7 +3549,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_b_outer",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_b_outer",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+            "name": "B outer C half",
+            "quantity": 1,
+            "index": 9,
+            "md5_6_alpha": "9190ck_9",
+            "short_url": "https://oom.lt/a/9190ck_9",
+            "short_label": "oom.lt/a/9190ck_9",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_9",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_9",
+              "md5": "https://oom.lt/md5/e78cdc_9",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_9"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_9",
+            "body": "shaft_cam_b_outer",
+            "plate": 3,
+            "step": 8
+          }
+        ]
       },
       {
         "name": "Disc B screw half",
@@ -832,7 +3579,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_b",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_b",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+            "name": "Disc B screw half",
+            "quantity": 1,
+            "index": 10,
+            "md5_6_alpha": "9190ck_10",
+            "short_url": "https://oom.lt/a/9190ck_10",
+            "short_label": "oom.lt/a/9190ck_10",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_10",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_10",
+              "md5": "https://oom.lt/md5/e78cdc_10",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_10"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_10",
+            "body": "rotor_b",
+            "plate": 2,
+            "step": 9
+          }
+        ]
       },
       {
         "name": "Disc B nut half",
@@ -840,7 +3609,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_b_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_b_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+            "name": "Disc B nut half",
+            "quantity": 1,
+            "index": 11,
+            "md5_6_alpha": "9190ck_11",
+            "short_url": "https://oom.lt/a/9190ck_11",
+            "short_label": "oom.lt/a/9190ck_11",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_11",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_11",
+              "md5": "https://oom.lt/md5/e78cdc_11",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_11"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_11",
+            "body": "rotor_b_cap",
+            "plate": 2,
+            "step": 9
+          }
+        ]
       },
       {
         "name": "B inner C half",
@@ -848,7 +3639,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_b_inner",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_b_inner",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+            "name": "B inner C half",
+            "quantity": 1,
+            "index": 12,
+            "md5_6_alpha": "9190ck_12",
+            "short_url": "https://oom.lt/a/9190ck_12",
+            "short_label": "oom.lt/a/9190ck_12",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_12",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_12",
+              "md5": "https://oom.lt/md5/e78cdc_12",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_12"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_12",
+            "body": "shaft_cam_b_inner",
+            "plate": 3,
+            "step": 11
+          }
+        ]
       },
       {
         "name": "A inner C half",
@@ -856,7 +3669,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_a_inner",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_a_inner",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+            "name": "A inner C half",
+            "quantity": 1,
+            "index": 13,
+            "md5_6_alpha": "9190ck_13",
+            "short_url": "https://oom.lt/a/9190ck_13",
+            "short_label": "oom.lt/a/9190ck_13",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_13",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_13",
+              "md5": "https://oom.lt/md5/e78cdc_13",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_13"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_13",
+            "body": "shaft_cam_a_inner",
+            "plate": 3,
+            "step": 11
+          }
+        ]
       },
       {
         "name": "Disc A screw half",
@@ -864,7 +3699,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_a",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_a",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+            "name": "Disc A screw half",
+            "quantity": 1,
+            "index": 15,
+            "md5_6_alpha": "9190ck_15",
+            "short_url": "https://oom.lt/a/9190ck_15",
+            "short_label": "oom.lt/a/9190ck_15",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_15",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_15",
+              "md5": "https://oom.lt/md5/e78cdc_15",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_15"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_15",
+            "body": "rotor_a",
+            "plate": 2,
+            "step": 12
+          }
+        ]
       },
       {
         "name": "Disc A nut half",
@@ -872,7 +3729,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_a_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_a_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+            "name": "Disc A nut half",
+            "quantity": 1,
+            "index": 14,
+            "md5_6_alpha": "9190ck_14",
+            "short_url": "https://oom.lt/a/9190ck_14",
+            "short_label": "oom.lt/a/9190ck_14",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_14",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_14",
+              "md5": "https://oom.lt/md5/e78cdc_14",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_14"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_14",
+            "body": "rotor_a_cap",
+            "plate": 2,
+            "step": 12
+          }
+        ]
       },
       {
         "name": "A outer C half",
@@ -880,7 +3759,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_a_outer",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_a_outer",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+            "name": "A outer C half",
+            "quantity": 1,
+            "index": 16,
+            "md5_6_alpha": "9190ck_16",
+            "short_url": "https://oom.lt/a/9190ck_16",
+            "short_label": "oom.lt/a/9190ck_16",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_16",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_16",
+              "md5": "https://oom.lt/md5/e78cdc_16",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_16"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_16",
+            "body": "shaft_cam_a_outer",
+            "plate": 3,
+            "step": 14
+          }
+        ]
       },
       {
         "name": "Finishing OOBB plate",
@@ -888,7 +3789,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_nut_plate",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_nut_plate",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+            "name": "Finishing OOBB plate",
+            "quantity": 1,
+            "index": 17,
+            "md5_6_alpha": "9190ck_17",
+            "short_url": "https://oom.lt/a/9190ck_17",
+            "short_label": "oom.lt/a/9190ck_17",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_17",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_17",
+              "md5": "https://oom.lt/md5/e78cdc_17",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_17"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_17",
+            "body": "output_nut_plate",
+            "plate": 1,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing carrier core",
@@ -896,7 +3819,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_bottom",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_bottom",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+            "name": "Finishing carrier core",
+            "quantity": 1,
+            "index": 18,
+            "md5_6_alpha": "9190ck_18",
+            "short_url": "https://oom.lt/a/9190ck_18",
+            "short_label": "oom.lt/a/9190ck_18",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_18",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_18",
+              "md5": "https://oom.lt/md5/e78cdc_18",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_18"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_18",
+            "body": "carrier_bottom",
+            "plate": 3,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing N nut carrier",
@@ -904,7 +3849,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "shaft_mount_lower",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_lower",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+            "name": "Finishing N nut carrier",
+            "quantity": 1,
+            "index": 19,
+            "md5_6_alpha": "9190ck_19",
+            "short_url": "https://oom.lt/a/9190ck_19",
+            "short_label": "oom.lt/a/9190ck_19",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_19",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_19",
+              "md5": "https://oom.lt/md5/e78cdc_19",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_19"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_19",
+            "body": "shaft_mount_lower",
+            "plate": 2,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing E journal",
@@ -912,7 +3879,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_end_lower",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_end_lower",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+            "name": "Finishing E journal",
+            "quantity": 1,
+            "index": 22,
+            "md5_6_alpha": "9190ck_22",
+            "short_url": "https://oom.lt/a/9190ck_22",
+            "short_label": "oom.lt/a/9190ck_22",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_22",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_22",
+              "md5": "https://oom.lt/md5/e78cdc_22",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_22"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_22",
+            "body": "shaft_end_lower",
+            "plate": 4,
+            "step": 18
+          }
+        ]
       },
       {
         "name": "Finishing carrier cap",
@@ -920,7 +3909,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_bottom_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_bottom_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+            "name": "Finishing carrier cap",
+            "quantity": 1,
+            "index": 21,
+            "md5_6_alpha": "9190ck_21",
+            "short_url": "https://oom.lt/a/9190ck_21",
+            "short_label": "oom.lt/a/9190ck_21",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_21",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_21",
+              "md5": "https://oom.lt/md5/e78cdc_21",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_21"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_21",
+            "body": "carrier_bottom_cap",
+            "plate": 3,
+            "step": 18
+          }
+        ]
       },
       {
         "name": "Finishing bearing cylinder",
@@ -928,7 +3939,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_nut_cylinder",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_nut_cylinder",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+            "name": "Finishing bearing cylinder",
+            "quantity": 1,
+            "index": 20,
+            "md5_6_alpha": "9190ck_20",
+            "short_url": "https://oom.lt/a/9190ck_20",
+            "short_label": "oom.lt/a/9190ck_20",
+            "links": {
+              "a": "https://oom.lt/a/9190ck_20",
+              "bip": "https://oom.lt/bip/travel_group_diet_stool_20",
+              "md5": "https://oom.lt/md5/e78cdc_20",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction_20"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_20",
+            "body": "output_nut_cylinder",
+            "plate": 1,
+            "step": 18
+          }
+        ]
       }
     ],
     "hardware": [
@@ -1042,13 +4075,13 @@
     },
     {
       "kind": "spacer",
-      "title": "Build notes",
-      "ruling": "lines"
+      "title": "Print index",
+      "ruling": "pieces"
     },
     {
       "kind": "spacer",
-      "title": "Sketches",
-      "ruling": "dots"
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
       "kind": "back"

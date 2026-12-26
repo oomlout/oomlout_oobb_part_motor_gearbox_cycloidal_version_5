@@ -15,7 +15,7 @@
       "Start at the socket end and build upwards. The two shaft screws stay parallel throughout assembly.",
       "At the starting end, fit the small black four-pocket tray and large teal eight-pocket tray. Both covers are yellow. At the finishing end, the one-piece shaft carrier is teal and the 6810 carrier is black.",
       "Mount the black carrier for 30:1 casing output. With the casing fixed, the carrier gives 29:1 in the opposite direction.",
-      "Regenerate the drawings from the project root with python working.py --assembly-only.",
+      "Find every numbered print by plate and step on page 10. Select its code to open the individual files.",
       "Clearances and nut access were checked in CAD. Physical fit and load capacity are unverified.",
       "AI-generated CAD images and instructions. Errors possible."
     ],
@@ -28,6 +28,7 @@
     "viewer_layout": "a4-landscape-four-step",
     "logo_svg": "gearbox_native/book/oomlout.svg",
     "logo_symbol_subpaths": 3,
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction",
     "viewer_start": "page-01"
   },
   "style": {
@@ -58,7 +59,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_end_upper",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_end_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+          "name": "Starting E journal",
+          "quantity": 1,
+          "index": 3,
+          "md5_6_alpha": "1pm6rs_3",
+          "short_url": "https://oom.lt/a/1pm6rs_3",
+          "short_label": "oom.lt/a/1pm6rs_3",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_3",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_3",
+            "md5": "https://oom.lt/md5/2bdd93_3",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_3"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+          "body": "shaft_end_upper",
+          "plate": 4,
+          "step": 1
+        }
+      ]
     },
     "carrier_top_cap": {
       "name": "Starting carrier cap",
@@ -66,7 +89,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_top_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+          "name": "Starting carrier cap",
+          "quantity": 1,
+          "index": 2,
+          "md5_6_alpha": "1pm6rs_2",
+          "short_url": "https://oom.lt/a/1pm6rs_2",
+          "short_label": "oom.lt/a/1pm6rs_2",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_2",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_2",
+            "md5": "https://oom.lt/md5/2bdd93_2",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_2"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+          "body": "carrier_top_cap",
+          "plate": 3,
+          "step": 1
+        }
+      ]
     },
     "output_cap_cylinder": {
       "name": "Starting bearing cylinder",
@@ -74,7 +119,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_cap_cylinder",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_cap_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+          "name": "Starting bearing cylinder",
+          "quantity": 1,
+          "index": 1,
+          "md5_6_alpha": "1pm6rs_1",
+          "short_url": "https://oom.lt/a/1pm6rs_1",
+          "short_label": "oom.lt/a/1pm6rs_1",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_1",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_1",
+            "md5": "https://oom.lt/md5/2bdd93_1",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_1"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+          "body": "output_cap_cylinder",
+          "plate": 1,
+          "step": 1
+        }
+      ]
     },
     "H4": {
       "name": "M3 x 35 socket-cap screw",
@@ -130,7 +197,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "carrier_top_nut_tray",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+          "name": "Carrier nut tray",
+          "quantity": 1,
+          "index": 5,
+          "md5_6_alpha": "1pm6rs_5",
+          "short_url": "https://oom.lt/a/1pm6rs_5",
+          "short_label": "oom.lt/a/1pm6rs_5",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_5",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_5",
+            "md5": "https://oom.lt/md5/2bdd93_5",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_5"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+          "body": "carrier_top_nut_tray",
+          "plate": 2,
+          "step": 4
+        }
+      ]
     },
     "shaft_mount_upper_nut_tray": {
       "name": "Shaft nut tray",
@@ -138,7 +227,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_mount_upper_nut_tray",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_upper_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+          "name": "Shaft nut tray",
+          "quantity": 1,
+          "index": 6,
+          "md5_6_alpha": "1pm6rs_6",
+          "short_url": "https://oom.lt/a/1pm6rs_6",
+          "short_label": "oom.lt/a/1pm6rs_6",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_6",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_6",
+            "md5": "https://oom.lt/md5/2bdd93_6",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_6"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+          "body": "shaft_mount_upper_nut_tray",
+          "plate": 3,
+          "step": 4
+        }
+      ]
     },
     "output_cap_plate": {
       "name": "Starting OOBB plate",
@@ -146,7 +257,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_cap_plate",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_cap_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+          "name": "Starting OOBB plate",
+          "quantity": 1,
+          "index": 4,
+          "md5_6_alpha": "1pm6rs_4",
+          "short_url": "https://oom.lt/a/1pm6rs_4",
+          "short_label": "oom.lt/a/1pm6rs_4",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_4",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_4",
+            "md5": "https://oom.lt/md5/2bdd93_4",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_4"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+          "body": "output_cap_plate",
+          "plate": 1,
+          "step": 4
+        }
+      ]
     },
     "H6": {
       "name": "M3 hex nut",
@@ -166,7 +299,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "carrier_top",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_top",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+          "name": "Starting carrier core",
+          "quantity": 1,
+          "index": 7,
+          "md5_6_alpha": "1pm6rs_7",
+          "short_url": "https://oom.lt/a/1pm6rs_7",
+          "short_label": "oom.lt/a/1pm6rs_7",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_7",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_7",
+            "md5": "https://oom.lt/md5/2bdd93_7",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_7"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+          "body": "carrier_top",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     "shaft_mount_upper": {
       "name": "Starting N nut carrier",
@@ -174,7 +329,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_mount_upper",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+          "name": "Starting N nut carrier",
+          "quantity": 1,
+          "index": 8,
+          "md5_6_alpha": "1pm6rs_8",
+          "short_url": "https://oom.lt/a/1pm6rs_8",
+          "short_label": "oom.lt/a/1pm6rs_8",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_8",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_8",
+            "md5": "https://oom.lt/md5/2bdd93_8",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_8"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+          "body": "shaft_mount_upper",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     "printed_contact_sleeve": {
       "name": "Contact sleeve 7 \u00d7 16 mm",
@@ -182,7 +359,609 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "printed_contact_sleeve",
-      "quantity": 30
+      "quantity": 30,
+      "pieces": [
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+          "name": "Contact sleeve 7 \u00d7 16 mm (1/30)",
+          "quantity": 1,
+          "index": 29,
+          "md5_6_alpha": "1pm6rs_29",
+          "short_url": "https://oom.lt/a/1pm6rs_29",
+          "short_label": "oom.lt/a/1pm6rs_29",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_29",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_29",
+            "md5": "https://oom.lt/md5/2bdd93_29",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_29"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+          "body": "printed_contact_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+          "name": "Contact sleeve 7 \u00d7 16 mm (2/30)",
+          "quantity": 1,
+          "index": 30,
+          "md5_6_alpha": "1pm6rs_30",
+          "short_url": "https://oom.lt/a/1pm6rs_30",
+          "short_label": "oom.lt/a/1pm6rs_30",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_30",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_30",
+            "md5": "https://oom.lt/md5/2bdd93_30",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_30"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+          "body": "printed_contact_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+          "name": "Contact sleeve 7 \u00d7 16 mm (3/30)",
+          "quantity": 1,
+          "index": 31,
+          "md5_6_alpha": "1pm6rs_31",
+          "short_url": "https://oom.lt/a/1pm6rs_31",
+          "short_label": "oom.lt/a/1pm6rs_31",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_31",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_31",
+            "md5": "https://oom.lt/md5/2bdd93_31",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_31"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+          "body": "printed_contact_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+          "name": "Contact sleeve 7 \u00d7 16 mm (4/30)",
+          "quantity": 1,
+          "index": 32,
+          "md5_6_alpha": "1pm6rs_32",
+          "short_url": "https://oom.lt/a/1pm6rs_32",
+          "short_label": "oom.lt/a/1pm6rs_32",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_32",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_32",
+            "md5": "https://oom.lt/md5/2bdd93_32",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_32"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+          "body": "printed_contact_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+          "name": "Contact sleeve 7 \u00d7 16 mm (5/30)",
+          "quantity": 1,
+          "index": 33,
+          "md5_6_alpha": "1pm6rs_33",
+          "short_url": "https://oom.lt/a/1pm6rs_33",
+          "short_label": "oom.lt/a/1pm6rs_33",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_33",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_33",
+            "md5": "https://oom.lt/md5/2bdd93_33",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_33"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+          "body": "printed_contact_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+          "name": "Contact sleeve 7 \u00d7 16 mm (6/30)",
+          "quantity": 1,
+          "index": 34,
+          "md5_6_alpha": "1pm6rs_34",
+          "short_url": "https://oom.lt/a/1pm6rs_34",
+          "short_label": "oom.lt/a/1pm6rs_34",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_34",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_34",
+            "md5": "https://oom.lt/md5/2bdd93_34",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_34"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+          "body": "printed_contact_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+          "name": "Contact sleeve 7 \u00d7 16 mm (7/30)",
+          "quantity": 1,
+          "index": 35,
+          "md5_6_alpha": "1pm6rs_35",
+          "short_url": "https://oom.lt/a/1pm6rs_35",
+          "short_label": "oom.lt/a/1pm6rs_35",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_35",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_35",
+            "md5": "https://oom.lt/md5/2bdd93_35",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_35"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+          "body": "printed_contact_sleeve (7)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+          "name": "Contact sleeve 7 \u00d7 16 mm (8/30)",
+          "quantity": 1,
+          "index": 36,
+          "md5_6_alpha": "1pm6rs_36",
+          "short_url": "https://oom.lt/a/1pm6rs_36",
+          "short_label": "oom.lt/a/1pm6rs_36",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_36",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_36",
+            "md5": "https://oom.lt/md5/2bdd93_36",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_36"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+          "body": "printed_contact_sleeve (8)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+          "name": "Contact sleeve 7 \u00d7 16 mm (9/30)",
+          "quantity": 1,
+          "index": 37,
+          "md5_6_alpha": "1pm6rs_37",
+          "short_url": "https://oom.lt/a/1pm6rs_37",
+          "short_label": "oom.lt/a/1pm6rs_37",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_37",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_37",
+            "md5": "https://oom.lt/md5/2bdd93_37",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_37"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+          "body": "printed_contact_sleeve (9)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+          "name": "Contact sleeve 7 \u00d7 16 mm (10/30)",
+          "quantity": 1,
+          "index": 38,
+          "md5_6_alpha": "1pm6rs_38",
+          "short_url": "https://oom.lt/a/1pm6rs_38",
+          "short_label": "oom.lt/a/1pm6rs_38",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_38",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_38",
+            "md5": "https://oom.lt/md5/2bdd93_38",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_38"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+          "body": "printed_contact_sleeve (10)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+          "name": "Contact sleeve 7 \u00d7 16 mm (11/30)",
+          "quantity": 1,
+          "index": 39,
+          "md5_6_alpha": "1pm6rs_39",
+          "short_url": "https://oom.lt/a/1pm6rs_39",
+          "short_label": "oom.lt/a/1pm6rs_39",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_39",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_39",
+            "md5": "https://oom.lt/md5/2bdd93_39",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_39"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+          "body": "printed_contact_sleeve (11)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+          "name": "Contact sleeve 7 \u00d7 16 mm (12/30)",
+          "quantity": 1,
+          "index": 40,
+          "md5_6_alpha": "1pm6rs_40",
+          "short_url": "https://oom.lt/a/1pm6rs_40",
+          "short_label": "oom.lt/a/1pm6rs_40",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_40",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_40",
+            "md5": "https://oom.lt/md5/2bdd93_40",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_40"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+          "body": "printed_contact_sleeve (12)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+          "name": "Contact sleeve 7 \u00d7 16 mm (13/30)",
+          "quantity": 1,
+          "index": 41,
+          "md5_6_alpha": "1pm6rs_41",
+          "short_url": "https://oom.lt/a/1pm6rs_41",
+          "short_label": "oom.lt/a/1pm6rs_41",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_41",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_41",
+            "md5": "https://oom.lt/md5/2bdd93_41",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_41"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+          "body": "printed_contact_sleeve (13)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+          "name": "Contact sleeve 7 \u00d7 16 mm (14/30)",
+          "quantity": 1,
+          "index": 42,
+          "md5_6_alpha": "1pm6rs_42",
+          "short_url": "https://oom.lt/a/1pm6rs_42",
+          "short_label": "oom.lt/a/1pm6rs_42",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_42",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_42",
+            "md5": "https://oom.lt/md5/2bdd93_42",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_42"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+          "body": "printed_contact_sleeve (14)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+          "name": "Contact sleeve 7 \u00d7 16 mm (15/30)",
+          "quantity": 1,
+          "index": 43,
+          "md5_6_alpha": "1pm6rs_43",
+          "short_url": "https://oom.lt/a/1pm6rs_43",
+          "short_label": "oom.lt/a/1pm6rs_43",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_43",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_43",
+            "md5": "https://oom.lt/md5/2bdd93_43",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_43"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+          "body": "printed_contact_sleeve (15)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+          "name": "Contact sleeve 7 \u00d7 16 mm (16/30)",
+          "quantity": 1,
+          "index": 44,
+          "md5_6_alpha": "1pm6rs_44",
+          "short_url": "https://oom.lt/a/1pm6rs_44",
+          "short_label": "oom.lt/a/1pm6rs_44",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_44",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_44",
+            "md5": "https://oom.lt/md5/2bdd93_44",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_44"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+          "body": "printed_contact_sleeve (16)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+          "name": "Contact sleeve 7 \u00d7 16 mm (17/30)",
+          "quantity": 1,
+          "index": 45,
+          "md5_6_alpha": "1pm6rs_45",
+          "short_url": "https://oom.lt/a/1pm6rs_45",
+          "short_label": "oom.lt/a/1pm6rs_45",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_45",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_45",
+            "md5": "https://oom.lt/md5/2bdd93_45",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_45"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+          "body": "printed_contact_sleeve (17)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+          "name": "Contact sleeve 7 \u00d7 16 mm (18/30)",
+          "quantity": 1,
+          "index": 46,
+          "md5_6_alpha": "1pm6rs_46",
+          "short_url": "https://oom.lt/a/1pm6rs_46",
+          "short_label": "oom.lt/a/1pm6rs_46",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_46",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_46",
+            "md5": "https://oom.lt/md5/2bdd93_46",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_46"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+          "body": "printed_contact_sleeve (18)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+          "name": "Contact sleeve 7 \u00d7 16 mm (19/30)",
+          "quantity": 1,
+          "index": 47,
+          "md5_6_alpha": "1pm6rs_47",
+          "short_url": "https://oom.lt/a/1pm6rs_47",
+          "short_label": "oom.lt/a/1pm6rs_47",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_47",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_47",
+            "md5": "https://oom.lt/md5/2bdd93_47",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_47"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+          "body": "printed_contact_sleeve (19)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+          "name": "Contact sleeve 7 \u00d7 16 mm (20/30)",
+          "quantity": 1,
+          "index": 48,
+          "md5_6_alpha": "1pm6rs_48",
+          "short_url": "https://oom.lt/a/1pm6rs_48",
+          "short_label": "oom.lt/a/1pm6rs_48",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_48",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_48",
+            "md5": "https://oom.lt/md5/2bdd93_48",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_48"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+          "body": "printed_contact_sleeve (20)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+          "name": "Contact sleeve 7 \u00d7 16 mm (21/30)",
+          "quantity": 1,
+          "index": 49,
+          "md5_6_alpha": "1pm6rs_49",
+          "short_url": "https://oom.lt/a/1pm6rs_49",
+          "short_label": "oom.lt/a/1pm6rs_49",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_49",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_49",
+            "md5": "https://oom.lt/md5/2bdd93_49",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_49"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+          "body": "printed_contact_sleeve (21)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+          "name": "Contact sleeve 7 \u00d7 16 mm (22/30)",
+          "quantity": 1,
+          "index": 50,
+          "md5_6_alpha": "1pm6rs_50",
+          "short_url": "https://oom.lt/a/1pm6rs_50",
+          "short_label": "oom.lt/a/1pm6rs_50",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_50",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_50",
+            "md5": "https://oom.lt/md5/2bdd93_50",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_50"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+          "body": "printed_contact_sleeve (22)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+          "name": "Contact sleeve 7 \u00d7 16 mm (23/30)",
+          "quantity": 1,
+          "index": 51,
+          "md5_6_alpha": "1pm6rs_51",
+          "short_url": "https://oom.lt/a/1pm6rs_51",
+          "short_label": "oom.lt/a/1pm6rs_51",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_51",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_51",
+            "md5": "https://oom.lt/md5/2bdd93_51",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_51"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+          "body": "printed_contact_sleeve (23)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+          "name": "Contact sleeve 7 \u00d7 16 mm (24/30)",
+          "quantity": 1,
+          "index": 52,
+          "md5_6_alpha": "1pm6rs_52",
+          "short_url": "https://oom.lt/a/1pm6rs_52",
+          "short_label": "oom.lt/a/1pm6rs_52",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_52",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_52",
+            "md5": "https://oom.lt/md5/2bdd93_52",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_52"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+          "body": "printed_contact_sleeve (24)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+          "name": "Contact sleeve 7 \u00d7 16 mm (25/30)",
+          "quantity": 1,
+          "index": 53,
+          "md5_6_alpha": "1pm6rs_53",
+          "short_url": "https://oom.lt/a/1pm6rs_53",
+          "short_label": "oom.lt/a/1pm6rs_53",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_53",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_53",
+            "md5": "https://oom.lt/md5/2bdd93_53",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_53"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+          "body": "printed_contact_sleeve (25)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+          "name": "Contact sleeve 7 \u00d7 16 mm (26/30)",
+          "quantity": 1,
+          "index": 54,
+          "md5_6_alpha": "1pm6rs_54",
+          "short_url": "https://oom.lt/a/1pm6rs_54",
+          "short_label": "oom.lt/a/1pm6rs_54",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_54",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_54",
+            "md5": "https://oom.lt/md5/2bdd93_54",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_54"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+          "body": "printed_contact_sleeve (26)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+          "name": "Contact sleeve 7 \u00d7 16 mm (27/30)",
+          "quantity": 1,
+          "index": 55,
+          "md5_6_alpha": "1pm6rs_55",
+          "short_url": "https://oom.lt/a/1pm6rs_55",
+          "short_label": "oom.lt/a/1pm6rs_55",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_55",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_55",
+            "md5": "https://oom.lt/md5/2bdd93_55",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_55"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+          "body": "printed_contact_sleeve (27)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+          "name": "Contact sleeve 7 \u00d7 16 mm (28/30)",
+          "quantity": 1,
+          "index": 56,
+          "md5_6_alpha": "1pm6rs_56",
+          "short_url": "https://oom.lt/a/1pm6rs_56",
+          "short_label": "oom.lt/a/1pm6rs_56",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_56",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_56",
+            "md5": "https://oom.lt/md5/2bdd93_56",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_56"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+          "body": "printed_contact_sleeve (28)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+          "name": "Contact sleeve 7 \u00d7 16 mm (29/30)",
+          "quantity": 1,
+          "index": 57,
+          "md5_6_alpha": "1pm6rs_57",
+          "short_url": "https://oom.lt/a/1pm6rs_57",
+          "short_label": "oom.lt/a/1pm6rs_57",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_57",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_57",
+            "md5": "https://oom.lt/md5/2bdd93_57",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_57"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+          "body": "printed_contact_sleeve (29)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+          "name": "Contact sleeve 7 \u00d7 16 mm (30/30)",
+          "quantity": 1,
+          "index": 58,
+          "md5_6_alpha": "1pm6rs_58",
+          "short_url": "https://oom.lt/a/1pm6rs_58",
+          "short_label": "oom.lt/a/1pm6rs_58",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_58",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_58",
+            "md5": "https://oom.lt/md5/2bdd93_58",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_58"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+          "body": "printed_contact_sleeve (30)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     "printed_drive_sleeve": {
       "name": "Guide sleeve 7 \u00d7 16 mm",
@@ -190,7 +969,129 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "printed_drive_sleeve",
-      "quantity": 6
+      "quantity": 6,
+      "pieces": [
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+          "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+          "quantity": 1,
+          "index": 23,
+          "md5_6_alpha": "1pm6rs_23",
+          "short_url": "https://oom.lt/a/1pm6rs_23",
+          "short_label": "oom.lt/a/1pm6rs_23",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_23",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_23",
+            "md5": "https://oom.lt/md5/2bdd93_23",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_23"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+          "body": "printed_drive_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+          "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+          "quantity": 1,
+          "index": 24,
+          "md5_6_alpha": "1pm6rs_24",
+          "short_url": "https://oom.lt/a/1pm6rs_24",
+          "short_label": "oom.lt/a/1pm6rs_24",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_24",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_24",
+            "md5": "https://oom.lt/md5/2bdd93_24",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_24"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+          "body": "printed_drive_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+          "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+          "quantity": 1,
+          "index": 25,
+          "md5_6_alpha": "1pm6rs_25",
+          "short_url": "https://oom.lt/a/1pm6rs_25",
+          "short_label": "oom.lt/a/1pm6rs_25",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_25",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_25",
+            "md5": "https://oom.lt/md5/2bdd93_25",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_25"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+          "body": "printed_drive_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+          "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+          "quantity": 1,
+          "index": 26,
+          "md5_6_alpha": "1pm6rs_26",
+          "short_url": "https://oom.lt/a/1pm6rs_26",
+          "short_label": "oom.lt/a/1pm6rs_26",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_26",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_26",
+            "md5": "https://oom.lt/md5/2bdd93_26",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_26"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+          "body": "printed_drive_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+          "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+          "quantity": 1,
+          "index": 27,
+          "md5_6_alpha": "1pm6rs_27",
+          "short_url": "https://oom.lt/a/1pm6rs_27",
+          "short_label": "oom.lt/a/1pm6rs_27",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_27",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_27",
+            "md5": "https://oom.lt/md5/2bdd93_27",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_27"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+          "body": "printed_drive_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+          "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+          "quantity": 1,
+          "index": 28,
+          "md5_6_alpha": "1pm6rs_28",
+          "short_url": "https://oom.lt/a/1pm6rs_28",
+          "short_label": "oom.lt/a/1pm6rs_28",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_28",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_28",
+            "md5": "https://oom.lt/md5/2bdd93_28",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_28"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+          "body": "printed_drive_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     "shaft_cam_b_outer": {
       "name": "B outer C half",
@@ -198,7 +1099,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_b_outer",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_b_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+          "name": "B outer C half",
+          "quantity": 1,
+          "index": 9,
+          "md5_6_alpha": "1pm6rs_9",
+          "short_url": "https://oom.lt/a/1pm6rs_9",
+          "short_label": "oom.lt/a/1pm6rs_9",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_9",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_9",
+            "md5": "https://oom.lt/md5/2bdd93_9",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_9"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+          "body": "shaft_cam_b_outer",
+          "plate": 3,
+          "step": 8
+        }
+      ]
     },
     "H5": {
       "name": "M3 x 6 countersunk screw",
@@ -218,7 +1141,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_b",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_b",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+          "name": "Disc B screw half",
+          "quantity": 1,
+          "index": 10,
+          "md5_6_alpha": "1pm6rs_10",
+          "short_url": "https://oom.lt/a/1pm6rs_10",
+          "short_label": "oom.lt/a/1pm6rs_10",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_10",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_10",
+            "md5": "https://oom.lt/md5/2bdd93_10",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_10"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+          "body": "rotor_b",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     "rotor_b_cap": {
       "name": "Disc B nut half",
@@ -226,7 +1171,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_b_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_b_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+          "name": "Disc B nut half",
+          "quantity": 1,
+          "index": 11,
+          "md5_6_alpha": "1pm6rs_11",
+          "short_url": "https://oom.lt/a/1pm6rs_11",
+          "short_label": "oom.lt/a/1pm6rs_11",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_11",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_11",
+            "md5": "https://oom.lt/md5/2bdd93_11",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_11"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+          "body": "rotor_b_cap",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     "shaft_cam_b_inner": {
       "name": "B inner C half",
@@ -234,7 +1201,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_b_inner",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_b_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+          "name": "B inner C half",
+          "quantity": 1,
+          "index": 12,
+          "md5_6_alpha": "1pm6rs_12",
+          "short_url": "https://oom.lt/a/1pm6rs_12",
+          "short_label": "oom.lt/a/1pm6rs_12",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_12",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_12",
+            "md5": "https://oom.lt/md5/2bdd93_12",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_12"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+          "body": "shaft_cam_b_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     "shaft_cam_a_inner": {
       "name": "A inner C half",
@@ -242,7 +1231,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_a_inner",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_a_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+          "name": "A inner C half",
+          "quantity": 1,
+          "index": 13,
+          "md5_6_alpha": "1pm6rs_13",
+          "short_url": "https://oom.lt/a/1pm6rs_13",
+          "short_label": "oom.lt/a/1pm6rs_13",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_13",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_13",
+            "md5": "https://oom.lt/md5/2bdd93_13",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_13"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+          "body": "shaft_cam_a_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     "rotor_a": {
       "name": "Disc A screw half",
@@ -250,7 +1261,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_a",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_a",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+          "name": "Disc A screw half",
+          "quantity": 1,
+          "index": 15,
+          "md5_6_alpha": "1pm6rs_15",
+          "short_url": "https://oom.lt/a/1pm6rs_15",
+          "short_label": "oom.lt/a/1pm6rs_15",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_15",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_15",
+            "md5": "https://oom.lt/md5/2bdd93_15",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_15"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+          "body": "rotor_a",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     "rotor_a_cap": {
       "name": "Disc A nut half",
@@ -258,7 +1291,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "rotor_a_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "rotor_a_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+          "name": "Disc A nut half",
+          "quantity": 1,
+          "index": 14,
+          "md5_6_alpha": "1pm6rs_14",
+          "short_url": "https://oom.lt/a/1pm6rs_14",
+          "short_label": "oom.lt/a/1pm6rs_14",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_14",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_14",
+            "md5": "https://oom.lt/md5/2bdd93_14",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_14"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+          "body": "rotor_a_cap",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     "shaft_cam_a_outer": {
       "name": "A outer C half",
@@ -266,7 +1321,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "shaft_cam_a_outer",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_cam_a_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+          "name": "A outer C half",
+          "quantity": 1,
+          "index": 16,
+          "md5_6_alpha": "1pm6rs_16",
+          "short_url": "https://oom.lt/a/1pm6rs_16",
+          "short_label": "oom.lt/a/1pm6rs_16",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_16",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_16",
+            "md5": "https://oom.lt/md5/2bdd93_16",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_16"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+          "body": "shaft_cam_a_outer",
+          "plate": 3,
+          "step": 14
+        }
+      ]
     },
     "output_nut_plate": {
       "name": "Finishing OOBB plate",
@@ -274,7 +1351,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_nut_plate",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_nut_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+          "name": "Finishing OOBB plate",
+          "quantity": 1,
+          "index": 17,
+          "md5_6_alpha": "1pm6rs_17",
+          "short_url": "https://oom.lt/a/1pm6rs_17",
+          "short_label": "oom.lt/a/1pm6rs_17",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_17",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_17",
+            "md5": "https://oom.lt/md5/2bdd93_17",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_17"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+          "body": "output_nut_plate",
+          "plate": 1,
+          "step": 15
+        }
+      ]
     },
     "carrier_bottom": {
       "name": "Finishing carrier core",
@@ -282,7 +1381,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_bottom",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_bottom",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+          "name": "Finishing carrier core",
+          "quantity": 1,
+          "index": 18,
+          "md5_6_alpha": "1pm6rs_18",
+          "short_url": "https://oom.lt/a/1pm6rs_18",
+          "short_label": "oom.lt/a/1pm6rs_18",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_18",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_18",
+            "md5": "https://oom.lt/md5/2bdd93_18",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_18"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+          "body": "carrier_bottom",
+          "plate": 3,
+          "step": 15
+        }
+      ]
     },
     "shaft_mount_lower": {
       "name": "Finishing N nut carrier",
@@ -290,7 +1411,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "shaft_mount_lower",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_mount_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+          "name": "Finishing N nut carrier",
+          "quantity": 1,
+          "index": 19,
+          "md5_6_alpha": "1pm6rs_19",
+          "short_url": "https://oom.lt/a/1pm6rs_19",
+          "short_label": "oom.lt/a/1pm6rs_19",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_19",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_19",
+            "md5": "https://oom.lt/md5/2bdd93_19",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_19"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+          "body": "shaft_mount_lower",
+          "plate": 2,
+          "step": 15
+        }
+      ]
     },
     "shaft_end_lower": {
       "name": "Finishing E journal",
@@ -298,7 +1441,29 @@
       "provenance": "Native CAD body",
       "colour": "yellow",
       "key": "shaft_end_lower",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "shaft_end_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+          "name": "Finishing E journal",
+          "quantity": 1,
+          "index": 22,
+          "md5_6_alpha": "1pm6rs_22",
+          "short_url": "https://oom.lt/a/1pm6rs_22",
+          "short_label": "oom.lt/a/1pm6rs_22",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_22",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_22",
+            "md5": "https://oom.lt/md5/2bdd93_22",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_22"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+          "body": "shaft_end_lower",
+          "plate": 4,
+          "step": 18
+        }
+      ]
     },
     "carrier_bottom_cap": {
       "name": "Finishing carrier cap",
@@ -306,7 +1471,29 @@
       "provenance": "Native CAD body",
       "colour": "black",
       "key": "carrier_bottom_cap",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "carrier_bottom_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+          "name": "Finishing carrier cap",
+          "quantity": 1,
+          "index": 21,
+          "md5_6_alpha": "1pm6rs_21",
+          "short_url": "https://oom.lt/a/1pm6rs_21",
+          "short_label": "oom.lt/a/1pm6rs_21",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_21",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_21",
+            "md5": "https://oom.lt/md5/2bdd93_21",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_21"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+          "body": "carrier_bottom_cap",
+          "plate": 3,
+          "step": 18
+        }
+      ]
     },
     "output_nut_cylinder": {
       "name": "Finishing bearing cylinder",
@@ -314,7 +1501,29 @@
       "provenance": "Native CAD body",
       "colour": "teal",
       "key": "output_nut_cylinder",
-      "quantity": 1
+      "quantity": 1,
+      "pieces": [
+        {
+          "key": "output_nut_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+          "name": "Finishing bearing cylinder",
+          "quantity": 1,
+          "index": 20,
+          "md5_6_alpha": "1pm6rs_20",
+          "short_url": "https://oom.lt/a/1pm6rs_20",
+          "short_label": "oom.lt/a/1pm6rs_20",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_20",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_20",
+            "md5": "https://oom.lt/md5/2bdd93_20",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_20"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+          "body": "output_nut_cylinder",
+          "plate": 1,
+          "step": 18
+        }
+      ]
     }
   },
   "steps": [
@@ -331,7 +1540,69 @@
         "carrier_top_cap": 1,
         "output_cap_cylinder": 1,
         "shaft_end_upper": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_cap_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+          "name": "Starting bearing cylinder",
+          "quantity": 1,
+          "index": 1,
+          "md5_6_alpha": "1pm6rs_1",
+          "short_url": "https://oom.lt/a/1pm6rs_1",
+          "short_label": "oom.lt/a/1pm6rs_1",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_1",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_1",
+            "md5": "https://oom.lt/md5/2bdd93_1",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_1"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+          "body": "output_cap_cylinder",
+          "plate": 1,
+          "step": 1
+        },
+        {
+          "key": "carrier_top_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+          "name": "Starting carrier cap",
+          "quantity": 1,
+          "index": 2,
+          "md5_6_alpha": "1pm6rs_2",
+          "short_url": "https://oom.lt/a/1pm6rs_2",
+          "short_label": "oom.lt/a/1pm6rs_2",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_2",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_2",
+            "md5": "https://oom.lt/md5/2bdd93_2",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_2"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+          "body": "carrier_top_cap",
+          "plate": 3,
+          "step": 1
+        },
+        {
+          "key": "shaft_end_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+          "name": "Starting E journal",
+          "quantity": 1,
+          "index": 3,
+          "md5_6_alpha": "1pm6rs_3",
+          "short_url": "https://oom.lt/a/1pm6rs_3",
+          "short_label": "oom.lt/a/1pm6rs_3",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_3",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_3",
+            "md5": "https://oom.lt/md5/2bdd93_3",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_3"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+          "body": "shaft_end_upper",
+          "plate": 4,
+          "step": 1
+        }
+      ]
     },
     {
       "key": "step_02",
@@ -416,7 +1687,8 @@
       "loose_parts": {
         "H3": 30,
         "H4": 8
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_03",
@@ -429,7 +1701,8 @@
       "loose_parts": {
         "H1": 1,
         "H2": 1
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_04",
@@ -444,7 +1717,69 @@
         "carrier_top_nut_tray": 1,
         "output_cap_plate": 1,
         "shaft_mount_upper_nut_tray": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_cap_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+          "name": "Starting OOBB plate",
+          "quantity": 1,
+          "index": 4,
+          "md5_6_alpha": "1pm6rs_4",
+          "short_url": "https://oom.lt/a/1pm6rs_4",
+          "short_label": "oom.lt/a/1pm6rs_4",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_4",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_4",
+            "md5": "https://oom.lt/md5/2bdd93_4",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_4"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+          "body": "output_cap_plate",
+          "plate": 1,
+          "step": 4
+        },
+        {
+          "key": "carrier_top_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+          "name": "Carrier nut tray",
+          "quantity": 1,
+          "index": 5,
+          "md5_6_alpha": "1pm6rs_5",
+          "short_url": "https://oom.lt/a/1pm6rs_5",
+          "short_label": "oom.lt/a/1pm6rs_5",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_5",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_5",
+            "md5": "https://oom.lt/md5/2bdd93_5",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_5"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+          "body": "carrier_top_nut_tray",
+          "plate": 2,
+          "step": 4
+        },
+        {
+          "key": "shaft_mount_upper_nut_tray",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+          "name": "Shaft nut tray",
+          "quantity": 1,
+          "index": 6,
+          "md5_6_alpha": "1pm6rs_6",
+          "short_url": "https://oom.lt/a/1pm6rs_6",
+          "short_label": "oom.lt/a/1pm6rs_6",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_6",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_6",
+            "md5": "https://oom.lt/md5/2bdd93_6",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_6"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+          "body": "shaft_mount_upper_nut_tray",
+          "plate": 3,
+          "step": 4
+        }
+      ]
     },
     {
       "key": "step_05",
@@ -466,7 +1801,8 @@
       ],
       "loose_parts": {
         "H6": 12
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_06",
@@ -479,7 +1815,49 @@
       "loose_parts": {
         "carrier_top": 1,
         "shaft_mount_upper": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "carrier_top",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+          "name": "Starting carrier core",
+          "quantity": 1,
+          "index": 7,
+          "md5_6_alpha": "1pm6rs_7",
+          "short_url": "https://oom.lt/a/1pm6rs_7",
+          "short_label": "oom.lt/a/1pm6rs_7",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_7",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_7",
+            "md5": "https://oom.lt/md5/2bdd93_7",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_7"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+          "body": "carrier_top",
+          "plate": 4,
+          "step": 6
+        },
+        {
+          "key": "shaft_mount_upper",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+          "name": "Starting N nut carrier",
+          "quantity": 1,
+          "index": 8,
+          "md5_6_alpha": "1pm6rs_8",
+          "short_url": "https://oom.lt/a/1pm6rs_8",
+          "short_label": "oom.lt/a/1pm6rs_8",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_8",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_8",
+            "md5": "https://oom.lt/md5/2bdd93_8",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_8"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+          "body": "shaft_mount_upper",
+          "plate": 4,
+          "step": 6
+        }
+      ]
     },
     {
       "key": "step_07",
@@ -526,7 +1904,729 @@
       "loose_parts": {
         "printed_contact_sleeve": 30,
         "printed_drive_sleeve": 6
-      }
+      },
+      "pieces": [
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+          "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+          "quantity": 1,
+          "index": 23,
+          "md5_6_alpha": "1pm6rs_23",
+          "short_url": "https://oom.lt/a/1pm6rs_23",
+          "short_label": "oom.lt/a/1pm6rs_23",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_23",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_23",
+            "md5": "https://oom.lt/md5/2bdd93_23",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_23"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+          "body": "printed_drive_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+          "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+          "quantity": 1,
+          "index": 24,
+          "md5_6_alpha": "1pm6rs_24",
+          "short_url": "https://oom.lt/a/1pm6rs_24",
+          "short_label": "oom.lt/a/1pm6rs_24",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_24",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_24",
+            "md5": "https://oom.lt/md5/2bdd93_24",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_24"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+          "body": "printed_drive_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+          "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+          "quantity": 1,
+          "index": 25,
+          "md5_6_alpha": "1pm6rs_25",
+          "short_url": "https://oom.lt/a/1pm6rs_25",
+          "short_label": "oom.lt/a/1pm6rs_25",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_25",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_25",
+            "md5": "https://oom.lt/md5/2bdd93_25",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_25"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+          "body": "printed_drive_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+          "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+          "quantity": 1,
+          "index": 26,
+          "md5_6_alpha": "1pm6rs_26",
+          "short_url": "https://oom.lt/a/1pm6rs_26",
+          "short_label": "oom.lt/a/1pm6rs_26",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_26",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_26",
+            "md5": "https://oom.lt/md5/2bdd93_26",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_26"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+          "body": "printed_drive_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+          "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+          "quantity": 1,
+          "index": 27,
+          "md5_6_alpha": "1pm6rs_27",
+          "short_url": "https://oom.lt/a/1pm6rs_27",
+          "short_label": "oom.lt/a/1pm6rs_27",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_27",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_27",
+            "md5": "https://oom.lt/md5/2bdd93_27",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_27"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+          "body": "printed_drive_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_drive_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+          "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+          "quantity": 1,
+          "index": 28,
+          "md5_6_alpha": "1pm6rs_28",
+          "short_url": "https://oom.lt/a/1pm6rs_28",
+          "short_label": "oom.lt/a/1pm6rs_28",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_28",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_28",
+            "md5": "https://oom.lt/md5/2bdd93_28",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_28"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+          "body": "printed_drive_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+          "name": "Contact sleeve 7 \u00d7 16 mm (1/30)",
+          "quantity": 1,
+          "index": 29,
+          "md5_6_alpha": "1pm6rs_29",
+          "short_url": "https://oom.lt/a/1pm6rs_29",
+          "short_label": "oom.lt/a/1pm6rs_29",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_29",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_29",
+            "md5": "https://oom.lt/md5/2bdd93_29",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_29"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+          "body": "printed_contact_sleeve",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+          "name": "Contact sleeve 7 \u00d7 16 mm (2/30)",
+          "quantity": 1,
+          "index": 30,
+          "md5_6_alpha": "1pm6rs_30",
+          "short_url": "https://oom.lt/a/1pm6rs_30",
+          "short_label": "oom.lt/a/1pm6rs_30",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_30",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_30",
+            "md5": "https://oom.lt/md5/2bdd93_30",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_30"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+          "body": "printed_contact_sleeve (2)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+          "name": "Contact sleeve 7 \u00d7 16 mm (3/30)",
+          "quantity": 1,
+          "index": 31,
+          "md5_6_alpha": "1pm6rs_31",
+          "short_url": "https://oom.lt/a/1pm6rs_31",
+          "short_label": "oom.lt/a/1pm6rs_31",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_31",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_31",
+            "md5": "https://oom.lt/md5/2bdd93_31",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_31"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+          "body": "printed_contact_sleeve (3)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+          "name": "Contact sleeve 7 \u00d7 16 mm (4/30)",
+          "quantity": 1,
+          "index": 32,
+          "md5_6_alpha": "1pm6rs_32",
+          "short_url": "https://oom.lt/a/1pm6rs_32",
+          "short_label": "oom.lt/a/1pm6rs_32",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_32",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_32",
+            "md5": "https://oom.lt/md5/2bdd93_32",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_32"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+          "body": "printed_contact_sleeve (4)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+          "name": "Contact sleeve 7 \u00d7 16 mm (5/30)",
+          "quantity": 1,
+          "index": 33,
+          "md5_6_alpha": "1pm6rs_33",
+          "short_url": "https://oom.lt/a/1pm6rs_33",
+          "short_label": "oom.lt/a/1pm6rs_33",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_33",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_33",
+            "md5": "https://oom.lt/md5/2bdd93_33",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_33"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+          "body": "printed_contact_sleeve (5)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+          "name": "Contact sleeve 7 \u00d7 16 mm (6/30)",
+          "quantity": 1,
+          "index": 34,
+          "md5_6_alpha": "1pm6rs_34",
+          "short_url": "https://oom.lt/a/1pm6rs_34",
+          "short_label": "oom.lt/a/1pm6rs_34",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_34",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_34",
+            "md5": "https://oom.lt/md5/2bdd93_34",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_34"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+          "body": "printed_contact_sleeve (6)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+          "name": "Contact sleeve 7 \u00d7 16 mm (7/30)",
+          "quantity": 1,
+          "index": 35,
+          "md5_6_alpha": "1pm6rs_35",
+          "short_url": "https://oom.lt/a/1pm6rs_35",
+          "short_label": "oom.lt/a/1pm6rs_35",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_35",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_35",
+            "md5": "https://oom.lt/md5/2bdd93_35",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_35"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+          "body": "printed_contact_sleeve (7)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+          "name": "Contact sleeve 7 \u00d7 16 mm (8/30)",
+          "quantity": 1,
+          "index": 36,
+          "md5_6_alpha": "1pm6rs_36",
+          "short_url": "https://oom.lt/a/1pm6rs_36",
+          "short_label": "oom.lt/a/1pm6rs_36",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_36",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_36",
+            "md5": "https://oom.lt/md5/2bdd93_36",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_36"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+          "body": "printed_contact_sleeve (8)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+          "name": "Contact sleeve 7 \u00d7 16 mm (9/30)",
+          "quantity": 1,
+          "index": 37,
+          "md5_6_alpha": "1pm6rs_37",
+          "short_url": "https://oom.lt/a/1pm6rs_37",
+          "short_label": "oom.lt/a/1pm6rs_37",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_37",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_37",
+            "md5": "https://oom.lt/md5/2bdd93_37",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_37"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+          "body": "printed_contact_sleeve (9)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+          "name": "Contact sleeve 7 \u00d7 16 mm (10/30)",
+          "quantity": 1,
+          "index": 38,
+          "md5_6_alpha": "1pm6rs_38",
+          "short_url": "https://oom.lt/a/1pm6rs_38",
+          "short_label": "oom.lt/a/1pm6rs_38",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_38",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_38",
+            "md5": "https://oom.lt/md5/2bdd93_38",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_38"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+          "body": "printed_contact_sleeve (10)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+          "name": "Contact sleeve 7 \u00d7 16 mm (11/30)",
+          "quantity": 1,
+          "index": 39,
+          "md5_6_alpha": "1pm6rs_39",
+          "short_url": "https://oom.lt/a/1pm6rs_39",
+          "short_label": "oom.lt/a/1pm6rs_39",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_39",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_39",
+            "md5": "https://oom.lt/md5/2bdd93_39",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_39"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+          "body": "printed_contact_sleeve (11)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+          "name": "Contact sleeve 7 \u00d7 16 mm (12/30)",
+          "quantity": 1,
+          "index": 40,
+          "md5_6_alpha": "1pm6rs_40",
+          "short_url": "https://oom.lt/a/1pm6rs_40",
+          "short_label": "oom.lt/a/1pm6rs_40",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_40",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_40",
+            "md5": "https://oom.lt/md5/2bdd93_40",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_40"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+          "body": "printed_contact_sleeve (12)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+          "name": "Contact sleeve 7 \u00d7 16 mm (13/30)",
+          "quantity": 1,
+          "index": 41,
+          "md5_6_alpha": "1pm6rs_41",
+          "short_url": "https://oom.lt/a/1pm6rs_41",
+          "short_label": "oom.lt/a/1pm6rs_41",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_41",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_41",
+            "md5": "https://oom.lt/md5/2bdd93_41",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_41"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+          "body": "printed_contact_sleeve (13)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+          "name": "Contact sleeve 7 \u00d7 16 mm (14/30)",
+          "quantity": 1,
+          "index": 42,
+          "md5_6_alpha": "1pm6rs_42",
+          "short_url": "https://oom.lt/a/1pm6rs_42",
+          "short_label": "oom.lt/a/1pm6rs_42",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_42",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_42",
+            "md5": "https://oom.lt/md5/2bdd93_42",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_42"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+          "body": "printed_contact_sleeve (14)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+          "name": "Contact sleeve 7 \u00d7 16 mm (15/30)",
+          "quantity": 1,
+          "index": 43,
+          "md5_6_alpha": "1pm6rs_43",
+          "short_url": "https://oom.lt/a/1pm6rs_43",
+          "short_label": "oom.lt/a/1pm6rs_43",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_43",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_43",
+            "md5": "https://oom.lt/md5/2bdd93_43",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_43"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+          "body": "printed_contact_sleeve (15)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+          "name": "Contact sleeve 7 \u00d7 16 mm (16/30)",
+          "quantity": 1,
+          "index": 44,
+          "md5_6_alpha": "1pm6rs_44",
+          "short_url": "https://oom.lt/a/1pm6rs_44",
+          "short_label": "oom.lt/a/1pm6rs_44",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_44",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_44",
+            "md5": "https://oom.lt/md5/2bdd93_44",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_44"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+          "body": "printed_contact_sleeve (16)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+          "name": "Contact sleeve 7 \u00d7 16 mm (17/30)",
+          "quantity": 1,
+          "index": 45,
+          "md5_6_alpha": "1pm6rs_45",
+          "short_url": "https://oom.lt/a/1pm6rs_45",
+          "short_label": "oom.lt/a/1pm6rs_45",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_45",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_45",
+            "md5": "https://oom.lt/md5/2bdd93_45",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_45"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+          "body": "printed_contact_sleeve (17)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+          "name": "Contact sleeve 7 \u00d7 16 mm (18/30)",
+          "quantity": 1,
+          "index": 46,
+          "md5_6_alpha": "1pm6rs_46",
+          "short_url": "https://oom.lt/a/1pm6rs_46",
+          "short_label": "oom.lt/a/1pm6rs_46",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_46",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_46",
+            "md5": "https://oom.lt/md5/2bdd93_46",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_46"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+          "body": "printed_contact_sleeve (18)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+          "name": "Contact sleeve 7 \u00d7 16 mm (19/30)",
+          "quantity": 1,
+          "index": 47,
+          "md5_6_alpha": "1pm6rs_47",
+          "short_url": "https://oom.lt/a/1pm6rs_47",
+          "short_label": "oom.lt/a/1pm6rs_47",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_47",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_47",
+            "md5": "https://oom.lt/md5/2bdd93_47",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_47"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+          "body": "printed_contact_sleeve (19)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+          "name": "Contact sleeve 7 \u00d7 16 mm (20/30)",
+          "quantity": 1,
+          "index": 48,
+          "md5_6_alpha": "1pm6rs_48",
+          "short_url": "https://oom.lt/a/1pm6rs_48",
+          "short_label": "oom.lt/a/1pm6rs_48",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_48",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_48",
+            "md5": "https://oom.lt/md5/2bdd93_48",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_48"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+          "body": "printed_contact_sleeve (20)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+          "name": "Contact sleeve 7 \u00d7 16 mm (21/30)",
+          "quantity": 1,
+          "index": 49,
+          "md5_6_alpha": "1pm6rs_49",
+          "short_url": "https://oom.lt/a/1pm6rs_49",
+          "short_label": "oom.lt/a/1pm6rs_49",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_49",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_49",
+            "md5": "https://oom.lt/md5/2bdd93_49",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_49"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+          "body": "printed_contact_sleeve (21)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+          "name": "Contact sleeve 7 \u00d7 16 mm (22/30)",
+          "quantity": 1,
+          "index": 50,
+          "md5_6_alpha": "1pm6rs_50",
+          "short_url": "https://oom.lt/a/1pm6rs_50",
+          "short_label": "oom.lt/a/1pm6rs_50",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_50",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_50",
+            "md5": "https://oom.lt/md5/2bdd93_50",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_50"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+          "body": "printed_contact_sleeve (22)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+          "name": "Contact sleeve 7 \u00d7 16 mm (23/30)",
+          "quantity": 1,
+          "index": 51,
+          "md5_6_alpha": "1pm6rs_51",
+          "short_url": "https://oom.lt/a/1pm6rs_51",
+          "short_label": "oom.lt/a/1pm6rs_51",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_51",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_51",
+            "md5": "https://oom.lt/md5/2bdd93_51",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_51"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+          "body": "printed_contact_sleeve (23)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+          "name": "Contact sleeve 7 \u00d7 16 mm (24/30)",
+          "quantity": 1,
+          "index": 52,
+          "md5_6_alpha": "1pm6rs_52",
+          "short_url": "https://oom.lt/a/1pm6rs_52",
+          "short_label": "oom.lt/a/1pm6rs_52",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_52",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_52",
+            "md5": "https://oom.lt/md5/2bdd93_52",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_52"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+          "body": "printed_contact_sleeve (24)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+          "name": "Contact sleeve 7 \u00d7 16 mm (25/30)",
+          "quantity": 1,
+          "index": 53,
+          "md5_6_alpha": "1pm6rs_53",
+          "short_url": "https://oom.lt/a/1pm6rs_53",
+          "short_label": "oom.lt/a/1pm6rs_53",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_53",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_53",
+            "md5": "https://oom.lt/md5/2bdd93_53",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_53"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+          "body": "printed_contact_sleeve (25)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+          "name": "Contact sleeve 7 \u00d7 16 mm (26/30)",
+          "quantity": 1,
+          "index": 54,
+          "md5_6_alpha": "1pm6rs_54",
+          "short_url": "https://oom.lt/a/1pm6rs_54",
+          "short_label": "oom.lt/a/1pm6rs_54",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_54",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_54",
+            "md5": "https://oom.lt/md5/2bdd93_54",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_54"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+          "body": "printed_contact_sleeve (26)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+          "name": "Contact sleeve 7 \u00d7 16 mm (27/30)",
+          "quantity": 1,
+          "index": 55,
+          "md5_6_alpha": "1pm6rs_55",
+          "short_url": "https://oom.lt/a/1pm6rs_55",
+          "short_label": "oom.lt/a/1pm6rs_55",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_55",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_55",
+            "md5": "https://oom.lt/md5/2bdd93_55",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_55"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+          "body": "printed_contact_sleeve (27)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+          "name": "Contact sleeve 7 \u00d7 16 mm (28/30)",
+          "quantity": 1,
+          "index": 56,
+          "md5_6_alpha": "1pm6rs_56",
+          "short_url": "https://oom.lt/a/1pm6rs_56",
+          "short_label": "oom.lt/a/1pm6rs_56",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_56",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_56",
+            "md5": "https://oom.lt/md5/2bdd93_56",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_56"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+          "body": "printed_contact_sleeve (28)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+          "name": "Contact sleeve 7 \u00d7 16 mm (29/30)",
+          "quantity": 1,
+          "index": 57,
+          "md5_6_alpha": "1pm6rs_57",
+          "short_url": "https://oom.lt/a/1pm6rs_57",
+          "short_label": "oom.lt/a/1pm6rs_57",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_57",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_57",
+            "md5": "https://oom.lt/md5/2bdd93_57",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_57"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+          "body": "printed_contact_sleeve (29)",
+          "plate": 4,
+          "step": 7
+        },
+        {
+          "key": "printed_contact_sleeve",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+          "name": "Contact sleeve 7 \u00d7 16 mm (30/30)",
+          "quantity": 1,
+          "index": 58,
+          "md5_6_alpha": "1pm6rs_58",
+          "short_url": "https://oom.lt/a/1pm6rs_58",
+          "short_label": "oom.lt/a/1pm6rs_58",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_58",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_58",
+            "md5": "https://oom.lt/md5/2bdd93_58",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_58"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+          "body": "printed_contact_sleeve (30)",
+          "plate": 4,
+          "step": 7
+        }
+      ]
     },
     {
       "key": "step_08",
@@ -537,7 +2637,29 @@
       ],
       "loose_parts": {
         "shaft_cam_b_outer": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_b_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+          "name": "B outer C half",
+          "quantity": 1,
+          "index": 9,
+          "md5_6_alpha": "1pm6rs_9",
+          "short_url": "https://oom.lt/a/1pm6rs_9",
+          "short_label": "oom.lt/a/1pm6rs_9",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_9",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_9",
+            "md5": "https://oom.lt/md5/2bdd93_9",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_9"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+          "body": "shaft_cam_b_outer",
+          "plate": 3,
+          "step": 8
+        }
+      ]
     },
     {
       "key": "step_09",
@@ -552,7 +2674,49 @@
         "H2": 1,
         "rotor_b": 1,
         "rotor_b_cap": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "rotor_b",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+          "name": "Disc B screw half",
+          "quantity": 1,
+          "index": 10,
+          "md5_6_alpha": "1pm6rs_10",
+          "short_url": "https://oom.lt/a/1pm6rs_10",
+          "short_label": "oom.lt/a/1pm6rs_10",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_10",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_10",
+            "md5": "https://oom.lt/md5/2bdd93_10",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_10"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+          "body": "rotor_b",
+          "plate": 2,
+          "step": 9
+        },
+        {
+          "key": "rotor_b_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+          "name": "Disc B nut half",
+          "quantity": 1,
+          "index": 11,
+          "md5_6_alpha": "1pm6rs_11",
+          "short_url": "https://oom.lt/a/1pm6rs_11",
+          "short_label": "oom.lt/a/1pm6rs_11",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_11",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_11",
+            "md5": "https://oom.lt/md5/2bdd93_11",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_11"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+          "body": "rotor_b_cap",
+          "plate": 2,
+          "step": 9
+        }
+      ]
     },
     {
       "key": "step_10",
@@ -569,7 +2733,8 @@
       "loose_parts": {
         "H5": 3,
         "H6": 3
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_11",
@@ -582,7 +2747,49 @@
       "loose_parts": {
         "shaft_cam_a_inner": 1,
         "shaft_cam_b_inner": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_b_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+          "name": "B inner C half",
+          "quantity": 1,
+          "index": 12,
+          "md5_6_alpha": "1pm6rs_12",
+          "short_url": "https://oom.lt/a/1pm6rs_12",
+          "short_label": "oom.lt/a/1pm6rs_12",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_12",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_12",
+            "md5": "https://oom.lt/md5/2bdd93_12",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_12"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+          "body": "shaft_cam_b_inner",
+          "plate": 3,
+          "step": 11
+        },
+        {
+          "key": "shaft_cam_a_inner",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+          "name": "A inner C half",
+          "quantity": 1,
+          "index": 13,
+          "md5_6_alpha": "1pm6rs_13",
+          "short_url": "https://oom.lt/a/1pm6rs_13",
+          "short_label": "oom.lt/a/1pm6rs_13",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_13",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_13",
+            "md5": "https://oom.lt/md5/2bdd93_13",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_13"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+          "body": "shaft_cam_a_inner",
+          "plate": 3,
+          "step": 11
+        }
+      ]
     },
     {
       "key": "step_12",
@@ -597,7 +2804,49 @@
         "H2": 1,
         "rotor_a": 1,
         "rotor_a_cap": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "rotor_a_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+          "name": "Disc A nut half",
+          "quantity": 1,
+          "index": 14,
+          "md5_6_alpha": "1pm6rs_14",
+          "short_url": "https://oom.lt/a/1pm6rs_14",
+          "short_label": "oom.lt/a/1pm6rs_14",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_14",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_14",
+            "md5": "https://oom.lt/md5/2bdd93_14",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_14"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+          "body": "rotor_a_cap",
+          "plate": 2,
+          "step": 12
+        },
+        {
+          "key": "rotor_a",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+          "name": "Disc A screw half",
+          "quantity": 1,
+          "index": 15,
+          "md5_6_alpha": "1pm6rs_15",
+          "short_url": "https://oom.lt/a/1pm6rs_15",
+          "short_label": "oom.lt/a/1pm6rs_15",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_15",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_15",
+            "md5": "https://oom.lt/md5/2bdd93_15",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_15"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+          "body": "rotor_a",
+          "plate": 2,
+          "step": 12
+        }
+      ]
     },
     {
       "key": "step_13",
@@ -614,7 +2863,8 @@
       "loose_parts": {
         "H5": 3,
         "H6": 3
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_14",
@@ -625,7 +2875,29 @@
       ],
       "loose_parts": {
         "shaft_cam_a_outer": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "shaft_cam_a_outer",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+          "name": "A outer C half",
+          "quantity": 1,
+          "index": 16,
+          "md5_6_alpha": "1pm6rs_16",
+          "short_url": "https://oom.lt/a/1pm6rs_16",
+          "short_label": "oom.lt/a/1pm6rs_16",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_16",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_16",
+            "md5": "https://oom.lt/md5/2bdd93_16",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_16"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+          "body": "shaft_cam_a_outer",
+          "plate": 3,
+          "step": 14
+        }
+      ]
     },
     {
       "key": "step_15",
@@ -640,7 +2912,69 @@
         "carrier_bottom": 1,
         "output_nut_plate": 1,
         "shaft_mount_lower": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_nut_plate",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+          "name": "Finishing OOBB plate",
+          "quantity": 1,
+          "index": 17,
+          "md5_6_alpha": "1pm6rs_17",
+          "short_url": "https://oom.lt/a/1pm6rs_17",
+          "short_label": "oom.lt/a/1pm6rs_17",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_17",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_17",
+            "md5": "https://oom.lt/md5/2bdd93_17",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_17"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+          "body": "output_nut_plate",
+          "plate": 1,
+          "step": 15
+        },
+        {
+          "key": "carrier_bottom",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+          "name": "Finishing carrier core",
+          "quantity": 1,
+          "index": 18,
+          "md5_6_alpha": "1pm6rs_18",
+          "short_url": "https://oom.lt/a/1pm6rs_18",
+          "short_label": "oom.lt/a/1pm6rs_18",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_18",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_18",
+            "md5": "https://oom.lt/md5/2bdd93_18",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_18"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+          "body": "carrier_bottom",
+          "plate": 3,
+          "step": 15
+        },
+        {
+          "key": "shaft_mount_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+          "name": "Finishing N nut carrier",
+          "quantity": 1,
+          "index": 19,
+          "md5_6_alpha": "1pm6rs_19",
+          "short_url": "https://oom.lt/a/1pm6rs_19",
+          "short_label": "oom.lt/a/1pm6rs_19",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_19",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_19",
+            "md5": "https://oom.lt/md5/2bdd93_19",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_19"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+          "body": "shaft_mount_lower",
+          "plate": 2,
+          "step": 15
+        }
+      ]
     },
     {
       "key": "step_16",
@@ -662,7 +2996,8 @@
       ],
       "loose_parts": {
         "H6": 12
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_17",
@@ -675,7 +3010,8 @@
       "loose_parts": {
         "H1": 1,
         "H2": 1
-      }
+      },
+      "pieces": []
     },
     {
       "key": "step_18",
@@ -690,7 +3026,69 @@
         "carrier_bottom_cap": 1,
         "output_nut_cylinder": 1,
         "shaft_end_lower": 1
-      }
+      },
+      "pieces": [
+        {
+          "key": "output_nut_cylinder",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+          "name": "Finishing bearing cylinder",
+          "quantity": 1,
+          "index": 20,
+          "md5_6_alpha": "1pm6rs_20",
+          "short_url": "https://oom.lt/a/1pm6rs_20",
+          "short_label": "oom.lt/a/1pm6rs_20",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_20",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_20",
+            "md5": "https://oom.lt/md5/2bdd93_20",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_20"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+          "body": "output_nut_cylinder",
+          "plate": 1,
+          "step": 18
+        },
+        {
+          "key": "carrier_bottom_cap",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+          "name": "Finishing carrier cap",
+          "quantity": 1,
+          "index": 21,
+          "md5_6_alpha": "1pm6rs_21",
+          "short_url": "https://oom.lt/a/1pm6rs_21",
+          "short_label": "oom.lt/a/1pm6rs_21",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_21",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_21",
+            "md5": "https://oom.lt/md5/2bdd93_21",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_21"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+          "body": "carrier_bottom_cap",
+          "plate": 3,
+          "step": 18
+        },
+        {
+          "key": "shaft_end_lower",
+          "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+          "name": "Finishing E journal",
+          "quantity": 1,
+          "index": 22,
+          "md5_6_alpha": "1pm6rs_22",
+          "short_url": "https://oom.lt/a/1pm6rs_22",
+          "short_label": "oom.lt/a/1pm6rs_22",
+          "links": {
+            "a": "https://oom.lt/a/1pm6rs_22",
+            "bip": "https://oom.lt/bip/cloth_uncle_winner_major_22",
+            "md5": "https://oom.lt/md5/2bdd93_22",
+            "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_22"
+          },
+          "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+          "body": "shaft_end_lower",
+          "plate": 4,
+          "step": 18
+        }
+      ]
     },
     {
       "key": "step_19",
@@ -738,7 +3136,8 @@
       ],
       "loose_parts": {
         "H6": 38
-      }
+      },
+      "pieces": []
     }
   ],
   "printed_keys": [
@@ -776,6 +3175,32 @@
     "guide_count": 6.0
   },
   "source_logo_sha256": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+  "source_hashes": {
+    "working_assembly.py": "68d0c3025297c8e4ca6174f9d436c29424a6706da9f2cebdfb367a975fa91b69",
+    "working_oomp_populate.py": "7b1f00078c747f977e2137996a2d4c581d47230062f3f899d8fda2cc6ed77722",
+    "working_populate.py": "17a1d922c317568032aaf25c5ac1392533c26910702ab5df84fc0e7207b7cc51",
+    "working_printed_pieces.py": "b08459181c295eea56a955c38837c6385c48c8a00408c292b4df7a6944000dc5",
+    "working_pieces.py": "686084f58732a240c241cb5c6432ec3bdc40fda3c1a3b8404bf85a524e48a3d9",
+    "working_3mf.py": "a79d2919bb4bb7245f33cde47350774d6983d6c3c1da36ebf44b484fad5d27be",
+    "source_file/print_kit/version_11.json": "9f9388ee9a16e84dd9fcee21813005e46e5ea45ecdb9dae2518c4de1c60d68c1",
+    "gearbox_native/book/booklet.py": "901d3487b0cbe8dc5d240a5faa0bfff600f865a90cc42f6643ab91065aa56bb0",
+    "gearbox_native/book/assembly_book_sheets.py": "7129250fe4fd936f1b3bf5829bd01654f4c29c03397d086c600da7bdeb46830a",
+    "presentation/scripts/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "gearbox_native/book/viewer.py": "580c989c9768fca778b67421b87cf71b59bb06beea81274bac194e76ee099c89",
+    "gearbox_native/book/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "gearbox_native/book/readmes.py": "465f31167b7a6fa13cd2edbcb0827f3190092a83a73139500828d4b74c117f4b",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "config/part_details/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/working.yaml": "6ae0471bc22d479ed8d7f5039ff78a4bfedb69a5d67b8457659f608fc388155a",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/pieces.json": "2526a74aa1bb675e25faff61d0f183800dcdbe0249fab1dd1750420e10eb6a84",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/native_export_verification.json": "bd405fa3f7f0c6b07815e97b048ea8a54fbc6c2ff3b51bdcdf585f1e2e3c39f9",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/working.yaml": "e87592afa143d797c87e773d77b65356bb52ae39026130c4499c94d0e19ddd77",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/assembly_verification.json": "dab940bd90312712cff9790761ab249e4043a0cb472a17bb70f7abc0a6b1a805",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/P1S_VALIDATION.json": "82829b164cb0fe325c962895b8d5ce1d5b83200ef85162bfb12fad15ced85e83",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/working.3mf": "51cd3a2b05c14b301e4f99bddf3ad1b804b2f109f07e9655e6dcf9e704a62e9b",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/true.step": "84e41940d7d2099dd100e1554fee4f88f96dd9ff0660849d88d520c60b3aa937",
+    "parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/3dpr.stl": "81290fccf1783e1c699629e9ad71c67c01bc1d84c69940e88cdbb27f37f25688"
+  },
   "summary_inventory": {
     "printed": [
       {
@@ -784,7 +3209,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_end_upper",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_end_upper",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+            "name": "Starting E journal",
+            "quantity": 1,
+            "index": 3,
+            "md5_6_alpha": "1pm6rs_3",
+            "short_url": "https://oom.lt/a/1pm6rs_3",
+            "short_label": "oom.lt/a/1pm6rs_3",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_3",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_3",
+              "md5": "https://oom.lt/md5/2bdd93_3",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_3"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_3",
+            "body": "shaft_end_upper",
+            "plate": 4,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Starting carrier cap",
@@ -792,7 +3239,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_top_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+            "name": "Starting carrier cap",
+            "quantity": 1,
+            "index": 2,
+            "md5_6_alpha": "1pm6rs_2",
+            "short_url": "https://oom.lt/a/1pm6rs_2",
+            "short_label": "oom.lt/a/1pm6rs_2",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_2",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_2",
+              "md5": "https://oom.lt/md5/2bdd93_2",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_2"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_2",
+            "body": "carrier_top_cap",
+            "plate": 3,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Starting bearing cylinder",
@@ -800,7 +3269,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_cap_cylinder",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_cap_cylinder",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+            "name": "Starting bearing cylinder",
+            "quantity": 1,
+            "index": 1,
+            "md5_6_alpha": "1pm6rs_1",
+            "short_url": "https://oom.lt/a/1pm6rs_1",
+            "short_label": "oom.lt/a/1pm6rs_1",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_1",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_1",
+              "md5": "https://oom.lt/md5/2bdd93_1",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_1"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_1",
+            "body": "output_cap_cylinder",
+            "plate": 1,
+            "step": 1
+          }
+        ]
       },
       {
         "name": "Carrier nut tray",
@@ -808,7 +3299,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "carrier_top_nut_tray",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top_nut_tray",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+            "name": "Carrier nut tray",
+            "quantity": 1,
+            "index": 5,
+            "md5_6_alpha": "1pm6rs_5",
+            "short_url": "https://oom.lt/a/1pm6rs_5",
+            "short_label": "oom.lt/a/1pm6rs_5",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_5",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_5",
+              "md5": "https://oom.lt/md5/2bdd93_5",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_5"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_5",
+            "body": "carrier_top_nut_tray",
+            "plate": 2,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Shaft nut tray",
@@ -816,7 +3329,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_mount_upper_nut_tray",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_upper_nut_tray",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+            "name": "Shaft nut tray",
+            "quantity": 1,
+            "index": 6,
+            "md5_6_alpha": "1pm6rs_6",
+            "short_url": "https://oom.lt/a/1pm6rs_6",
+            "short_label": "oom.lt/a/1pm6rs_6",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_6",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_6",
+              "md5": "https://oom.lt/md5/2bdd93_6",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_6"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_6",
+            "body": "shaft_mount_upper_nut_tray",
+            "plate": 3,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Starting OOBB plate",
@@ -824,7 +3359,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_cap_plate",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_cap_plate",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+            "name": "Starting OOBB plate",
+            "quantity": 1,
+            "index": 4,
+            "md5_6_alpha": "1pm6rs_4",
+            "short_url": "https://oom.lt/a/1pm6rs_4",
+            "short_label": "oom.lt/a/1pm6rs_4",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_4",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_4",
+              "md5": "https://oom.lt/md5/2bdd93_4",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_4"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_4",
+            "body": "output_cap_plate",
+            "plate": 1,
+            "step": 4
+          }
+        ]
       },
       {
         "name": "Starting carrier core",
@@ -832,7 +3389,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "carrier_top",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_top",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+            "name": "Starting carrier core",
+            "quantity": 1,
+            "index": 7,
+            "md5_6_alpha": "1pm6rs_7",
+            "short_url": "https://oom.lt/a/1pm6rs_7",
+            "short_label": "oom.lt/a/1pm6rs_7",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_7",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_7",
+              "md5": "https://oom.lt/md5/2bdd93_7",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_7"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_7",
+            "body": "carrier_top",
+            "plate": 4,
+            "step": 6
+          }
+        ]
       },
       {
         "name": "Starting N nut carrier",
@@ -840,7 +3419,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_mount_upper",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_upper",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+            "name": "Starting N nut carrier",
+            "quantity": 1,
+            "index": 8,
+            "md5_6_alpha": "1pm6rs_8",
+            "short_url": "https://oom.lt/a/1pm6rs_8",
+            "short_label": "oom.lt/a/1pm6rs_8",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_8",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_8",
+              "md5": "https://oom.lt/md5/2bdd93_8",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_8"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_8",
+            "body": "shaft_mount_upper",
+            "plate": 4,
+            "step": 6
+          }
+        ]
       },
       {
         "name": "Contact sleeve 7 \u00d7 16 mm",
@@ -848,7 +3449,609 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "printed_contact_sleeve",
-        "quantity": 30
+        "quantity": 30,
+        "pieces": [
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+            "name": "Contact sleeve 7 \u00d7 16 mm (1/30)",
+            "quantity": 1,
+            "index": 29,
+            "md5_6_alpha": "1pm6rs_29",
+            "short_url": "https://oom.lt/a/1pm6rs_29",
+            "short_label": "oom.lt/a/1pm6rs_29",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_29",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_29",
+              "md5": "https://oom.lt/md5/2bdd93_29",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_29"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_29",
+            "body": "printed_contact_sleeve",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+            "name": "Contact sleeve 7 \u00d7 16 mm (2/30)",
+            "quantity": 1,
+            "index": 30,
+            "md5_6_alpha": "1pm6rs_30",
+            "short_url": "https://oom.lt/a/1pm6rs_30",
+            "short_label": "oom.lt/a/1pm6rs_30",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_30",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_30",
+              "md5": "https://oom.lt/md5/2bdd93_30",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_30"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_30",
+            "body": "printed_contact_sleeve (2)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+            "name": "Contact sleeve 7 \u00d7 16 mm (3/30)",
+            "quantity": 1,
+            "index": 31,
+            "md5_6_alpha": "1pm6rs_31",
+            "short_url": "https://oom.lt/a/1pm6rs_31",
+            "short_label": "oom.lt/a/1pm6rs_31",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_31",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_31",
+              "md5": "https://oom.lt/md5/2bdd93_31",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_31"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_31",
+            "body": "printed_contact_sleeve (3)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+            "name": "Contact sleeve 7 \u00d7 16 mm (4/30)",
+            "quantity": 1,
+            "index": 32,
+            "md5_6_alpha": "1pm6rs_32",
+            "short_url": "https://oom.lt/a/1pm6rs_32",
+            "short_label": "oom.lt/a/1pm6rs_32",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_32",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_32",
+              "md5": "https://oom.lt/md5/2bdd93_32",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_32"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_32",
+            "body": "printed_contact_sleeve (4)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+            "name": "Contact sleeve 7 \u00d7 16 mm (5/30)",
+            "quantity": 1,
+            "index": 33,
+            "md5_6_alpha": "1pm6rs_33",
+            "short_url": "https://oom.lt/a/1pm6rs_33",
+            "short_label": "oom.lt/a/1pm6rs_33",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_33",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_33",
+              "md5": "https://oom.lt/md5/2bdd93_33",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_33"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_33",
+            "body": "printed_contact_sleeve (5)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+            "name": "Contact sleeve 7 \u00d7 16 mm (6/30)",
+            "quantity": 1,
+            "index": 34,
+            "md5_6_alpha": "1pm6rs_34",
+            "short_url": "https://oom.lt/a/1pm6rs_34",
+            "short_label": "oom.lt/a/1pm6rs_34",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_34",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_34",
+              "md5": "https://oom.lt/md5/2bdd93_34",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_34"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_34",
+            "body": "printed_contact_sleeve (6)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+            "name": "Contact sleeve 7 \u00d7 16 mm (7/30)",
+            "quantity": 1,
+            "index": 35,
+            "md5_6_alpha": "1pm6rs_35",
+            "short_url": "https://oom.lt/a/1pm6rs_35",
+            "short_label": "oom.lt/a/1pm6rs_35",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_35",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_35",
+              "md5": "https://oom.lt/md5/2bdd93_35",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_35"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_35",
+            "body": "printed_contact_sleeve (7)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+            "name": "Contact sleeve 7 \u00d7 16 mm (8/30)",
+            "quantity": 1,
+            "index": 36,
+            "md5_6_alpha": "1pm6rs_36",
+            "short_url": "https://oom.lt/a/1pm6rs_36",
+            "short_label": "oom.lt/a/1pm6rs_36",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_36",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_36",
+              "md5": "https://oom.lt/md5/2bdd93_36",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_36"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_36",
+            "body": "printed_contact_sleeve (8)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+            "name": "Contact sleeve 7 \u00d7 16 mm (9/30)",
+            "quantity": 1,
+            "index": 37,
+            "md5_6_alpha": "1pm6rs_37",
+            "short_url": "https://oom.lt/a/1pm6rs_37",
+            "short_label": "oom.lt/a/1pm6rs_37",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_37",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_37",
+              "md5": "https://oom.lt/md5/2bdd93_37",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_37"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_37",
+            "body": "printed_contact_sleeve (9)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+            "name": "Contact sleeve 7 \u00d7 16 mm (10/30)",
+            "quantity": 1,
+            "index": 38,
+            "md5_6_alpha": "1pm6rs_38",
+            "short_url": "https://oom.lt/a/1pm6rs_38",
+            "short_label": "oom.lt/a/1pm6rs_38",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_38",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_38",
+              "md5": "https://oom.lt/md5/2bdd93_38",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_38"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_38",
+            "body": "printed_contact_sleeve (10)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+            "name": "Contact sleeve 7 \u00d7 16 mm (11/30)",
+            "quantity": 1,
+            "index": 39,
+            "md5_6_alpha": "1pm6rs_39",
+            "short_url": "https://oom.lt/a/1pm6rs_39",
+            "short_label": "oom.lt/a/1pm6rs_39",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_39",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_39",
+              "md5": "https://oom.lt/md5/2bdd93_39",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_39"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_39",
+            "body": "printed_contact_sleeve (11)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+            "name": "Contact sleeve 7 \u00d7 16 mm (12/30)",
+            "quantity": 1,
+            "index": 40,
+            "md5_6_alpha": "1pm6rs_40",
+            "short_url": "https://oom.lt/a/1pm6rs_40",
+            "short_label": "oom.lt/a/1pm6rs_40",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_40",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_40",
+              "md5": "https://oom.lt/md5/2bdd93_40",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_40"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_40",
+            "body": "printed_contact_sleeve (12)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+            "name": "Contact sleeve 7 \u00d7 16 mm (13/30)",
+            "quantity": 1,
+            "index": 41,
+            "md5_6_alpha": "1pm6rs_41",
+            "short_url": "https://oom.lt/a/1pm6rs_41",
+            "short_label": "oom.lt/a/1pm6rs_41",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_41",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_41",
+              "md5": "https://oom.lt/md5/2bdd93_41",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_41"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_41",
+            "body": "printed_contact_sleeve (13)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+            "name": "Contact sleeve 7 \u00d7 16 mm (14/30)",
+            "quantity": 1,
+            "index": 42,
+            "md5_6_alpha": "1pm6rs_42",
+            "short_url": "https://oom.lt/a/1pm6rs_42",
+            "short_label": "oom.lt/a/1pm6rs_42",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_42",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_42",
+              "md5": "https://oom.lt/md5/2bdd93_42",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_42"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_42",
+            "body": "printed_contact_sleeve (14)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+            "name": "Contact sleeve 7 \u00d7 16 mm (15/30)",
+            "quantity": 1,
+            "index": 43,
+            "md5_6_alpha": "1pm6rs_43",
+            "short_url": "https://oom.lt/a/1pm6rs_43",
+            "short_label": "oom.lt/a/1pm6rs_43",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_43",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_43",
+              "md5": "https://oom.lt/md5/2bdd93_43",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_43"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_43",
+            "body": "printed_contact_sleeve (15)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+            "name": "Contact sleeve 7 \u00d7 16 mm (16/30)",
+            "quantity": 1,
+            "index": 44,
+            "md5_6_alpha": "1pm6rs_44",
+            "short_url": "https://oom.lt/a/1pm6rs_44",
+            "short_label": "oom.lt/a/1pm6rs_44",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_44",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_44",
+              "md5": "https://oom.lt/md5/2bdd93_44",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_44"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_44",
+            "body": "printed_contact_sleeve (16)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+            "name": "Contact sleeve 7 \u00d7 16 mm (17/30)",
+            "quantity": 1,
+            "index": 45,
+            "md5_6_alpha": "1pm6rs_45",
+            "short_url": "https://oom.lt/a/1pm6rs_45",
+            "short_label": "oom.lt/a/1pm6rs_45",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_45",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_45",
+              "md5": "https://oom.lt/md5/2bdd93_45",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_45"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_45",
+            "body": "printed_contact_sleeve (17)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+            "name": "Contact sleeve 7 \u00d7 16 mm (18/30)",
+            "quantity": 1,
+            "index": 46,
+            "md5_6_alpha": "1pm6rs_46",
+            "short_url": "https://oom.lt/a/1pm6rs_46",
+            "short_label": "oom.lt/a/1pm6rs_46",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_46",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_46",
+              "md5": "https://oom.lt/md5/2bdd93_46",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_46"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_46",
+            "body": "printed_contact_sleeve (18)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+            "name": "Contact sleeve 7 \u00d7 16 mm (19/30)",
+            "quantity": 1,
+            "index": 47,
+            "md5_6_alpha": "1pm6rs_47",
+            "short_url": "https://oom.lt/a/1pm6rs_47",
+            "short_label": "oom.lt/a/1pm6rs_47",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_47",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_47",
+              "md5": "https://oom.lt/md5/2bdd93_47",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_47"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_47",
+            "body": "printed_contact_sleeve (19)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+            "name": "Contact sleeve 7 \u00d7 16 mm (20/30)",
+            "quantity": 1,
+            "index": 48,
+            "md5_6_alpha": "1pm6rs_48",
+            "short_url": "https://oom.lt/a/1pm6rs_48",
+            "short_label": "oom.lt/a/1pm6rs_48",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_48",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_48",
+              "md5": "https://oom.lt/md5/2bdd93_48",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_48"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_48",
+            "body": "printed_contact_sleeve (20)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+            "name": "Contact sleeve 7 \u00d7 16 mm (21/30)",
+            "quantity": 1,
+            "index": 49,
+            "md5_6_alpha": "1pm6rs_49",
+            "short_url": "https://oom.lt/a/1pm6rs_49",
+            "short_label": "oom.lt/a/1pm6rs_49",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_49",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_49",
+              "md5": "https://oom.lt/md5/2bdd93_49",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_49"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_49",
+            "body": "printed_contact_sleeve (21)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+            "name": "Contact sleeve 7 \u00d7 16 mm (22/30)",
+            "quantity": 1,
+            "index": 50,
+            "md5_6_alpha": "1pm6rs_50",
+            "short_url": "https://oom.lt/a/1pm6rs_50",
+            "short_label": "oom.lt/a/1pm6rs_50",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_50",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_50",
+              "md5": "https://oom.lt/md5/2bdd93_50",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_50"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_50",
+            "body": "printed_contact_sleeve (22)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+            "name": "Contact sleeve 7 \u00d7 16 mm (23/30)",
+            "quantity": 1,
+            "index": 51,
+            "md5_6_alpha": "1pm6rs_51",
+            "short_url": "https://oom.lt/a/1pm6rs_51",
+            "short_label": "oom.lt/a/1pm6rs_51",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_51",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_51",
+              "md5": "https://oom.lt/md5/2bdd93_51",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_51"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_51",
+            "body": "printed_contact_sleeve (23)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+            "name": "Contact sleeve 7 \u00d7 16 mm (24/30)",
+            "quantity": 1,
+            "index": 52,
+            "md5_6_alpha": "1pm6rs_52",
+            "short_url": "https://oom.lt/a/1pm6rs_52",
+            "short_label": "oom.lt/a/1pm6rs_52",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_52",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_52",
+              "md5": "https://oom.lt/md5/2bdd93_52",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_52"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_52",
+            "body": "printed_contact_sleeve (24)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+            "name": "Contact sleeve 7 \u00d7 16 mm (25/30)",
+            "quantity": 1,
+            "index": 53,
+            "md5_6_alpha": "1pm6rs_53",
+            "short_url": "https://oom.lt/a/1pm6rs_53",
+            "short_label": "oom.lt/a/1pm6rs_53",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_53",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_53",
+              "md5": "https://oom.lt/md5/2bdd93_53",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_53"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_53",
+            "body": "printed_contact_sleeve (25)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+            "name": "Contact sleeve 7 \u00d7 16 mm (26/30)",
+            "quantity": 1,
+            "index": 54,
+            "md5_6_alpha": "1pm6rs_54",
+            "short_url": "https://oom.lt/a/1pm6rs_54",
+            "short_label": "oom.lt/a/1pm6rs_54",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_54",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_54",
+              "md5": "https://oom.lt/md5/2bdd93_54",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_54"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_54",
+            "body": "printed_contact_sleeve (26)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+            "name": "Contact sleeve 7 \u00d7 16 mm (27/30)",
+            "quantity": 1,
+            "index": 55,
+            "md5_6_alpha": "1pm6rs_55",
+            "short_url": "https://oom.lt/a/1pm6rs_55",
+            "short_label": "oom.lt/a/1pm6rs_55",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_55",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_55",
+              "md5": "https://oom.lt/md5/2bdd93_55",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_55"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_55",
+            "body": "printed_contact_sleeve (27)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+            "name": "Contact sleeve 7 \u00d7 16 mm (28/30)",
+            "quantity": 1,
+            "index": 56,
+            "md5_6_alpha": "1pm6rs_56",
+            "short_url": "https://oom.lt/a/1pm6rs_56",
+            "short_label": "oom.lt/a/1pm6rs_56",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_56",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_56",
+              "md5": "https://oom.lt/md5/2bdd93_56",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_56"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_56",
+            "body": "printed_contact_sleeve (28)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+            "name": "Contact sleeve 7 \u00d7 16 mm (29/30)",
+            "quantity": 1,
+            "index": 57,
+            "md5_6_alpha": "1pm6rs_57",
+            "short_url": "https://oom.lt/a/1pm6rs_57",
+            "short_label": "oom.lt/a/1pm6rs_57",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_57",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_57",
+              "md5": "https://oom.lt/md5/2bdd93_57",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_57"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_57",
+            "body": "printed_contact_sleeve (29)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_contact_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+            "name": "Contact sleeve 7 \u00d7 16 mm (30/30)",
+            "quantity": 1,
+            "index": 58,
+            "md5_6_alpha": "1pm6rs_58",
+            "short_url": "https://oom.lt/a/1pm6rs_58",
+            "short_label": "oom.lt/a/1pm6rs_58",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_58",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_58",
+              "md5": "https://oom.lt/md5/2bdd93_58",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_58"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_58",
+            "body": "printed_contact_sleeve (30)",
+            "plate": 4,
+            "step": 7
+          }
+        ]
       },
       {
         "name": "Guide sleeve 7 \u00d7 16 mm",
@@ -856,7 +4059,129 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "printed_drive_sleeve",
-        "quantity": 6
+        "quantity": 6,
+        "pieces": [
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+            "name": "Guide sleeve 7 \u00d7 16 mm (1/6)",
+            "quantity": 1,
+            "index": 23,
+            "md5_6_alpha": "1pm6rs_23",
+            "short_url": "https://oom.lt/a/1pm6rs_23",
+            "short_label": "oom.lt/a/1pm6rs_23",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_23",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_23",
+              "md5": "https://oom.lt/md5/2bdd93_23",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_23"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_23",
+            "body": "printed_drive_sleeve",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+            "name": "Guide sleeve 7 \u00d7 16 mm (2/6)",
+            "quantity": 1,
+            "index": 24,
+            "md5_6_alpha": "1pm6rs_24",
+            "short_url": "https://oom.lt/a/1pm6rs_24",
+            "short_label": "oom.lt/a/1pm6rs_24",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_24",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_24",
+              "md5": "https://oom.lt/md5/2bdd93_24",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_24"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_24",
+            "body": "printed_drive_sleeve (2)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+            "name": "Guide sleeve 7 \u00d7 16 mm (3/6)",
+            "quantity": 1,
+            "index": 25,
+            "md5_6_alpha": "1pm6rs_25",
+            "short_url": "https://oom.lt/a/1pm6rs_25",
+            "short_label": "oom.lt/a/1pm6rs_25",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_25",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_25",
+              "md5": "https://oom.lt/md5/2bdd93_25",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_25"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_25",
+            "body": "printed_drive_sleeve (3)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+            "name": "Guide sleeve 7 \u00d7 16 mm (4/6)",
+            "quantity": 1,
+            "index": 26,
+            "md5_6_alpha": "1pm6rs_26",
+            "short_url": "https://oom.lt/a/1pm6rs_26",
+            "short_label": "oom.lt/a/1pm6rs_26",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_26",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_26",
+              "md5": "https://oom.lt/md5/2bdd93_26",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_26"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_26",
+            "body": "printed_drive_sleeve (4)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+            "name": "Guide sleeve 7 \u00d7 16 mm (5/6)",
+            "quantity": 1,
+            "index": 27,
+            "md5_6_alpha": "1pm6rs_27",
+            "short_url": "https://oom.lt/a/1pm6rs_27",
+            "short_label": "oom.lt/a/1pm6rs_27",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_27",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_27",
+              "md5": "https://oom.lt/md5/2bdd93_27",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_27"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_27",
+            "body": "printed_drive_sleeve (5)",
+            "plate": 4,
+            "step": 7
+          },
+          {
+            "key": "printed_drive_sleeve",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+            "name": "Guide sleeve 7 \u00d7 16 mm (6/6)",
+            "quantity": 1,
+            "index": 28,
+            "md5_6_alpha": "1pm6rs_28",
+            "short_url": "https://oom.lt/a/1pm6rs_28",
+            "short_label": "oom.lt/a/1pm6rs_28",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_28",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_28",
+              "md5": "https://oom.lt/md5/2bdd93_28",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_28"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_28",
+            "body": "printed_drive_sleeve (6)",
+            "plate": 4,
+            "step": 7
+          }
+        ]
       },
       {
         "name": "B outer C half",
@@ -864,7 +4189,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_b_outer",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_b_outer",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+            "name": "B outer C half",
+            "quantity": 1,
+            "index": 9,
+            "md5_6_alpha": "1pm6rs_9",
+            "short_url": "https://oom.lt/a/1pm6rs_9",
+            "short_label": "oom.lt/a/1pm6rs_9",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_9",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_9",
+              "md5": "https://oom.lt/md5/2bdd93_9",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_9"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_9",
+            "body": "shaft_cam_b_outer",
+            "plate": 3,
+            "step": 8
+          }
+        ]
       },
       {
         "name": "Disc B screw half",
@@ -872,7 +4219,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_b",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_b",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+            "name": "Disc B screw half",
+            "quantity": 1,
+            "index": 10,
+            "md5_6_alpha": "1pm6rs_10",
+            "short_url": "https://oom.lt/a/1pm6rs_10",
+            "short_label": "oom.lt/a/1pm6rs_10",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_10",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_10",
+              "md5": "https://oom.lt/md5/2bdd93_10",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_10"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_10",
+            "body": "rotor_b",
+            "plate": 2,
+            "step": 9
+          }
+        ]
       },
       {
         "name": "Disc B nut half",
@@ -880,7 +4249,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_b_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_b_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+            "name": "Disc B nut half",
+            "quantity": 1,
+            "index": 11,
+            "md5_6_alpha": "1pm6rs_11",
+            "short_url": "https://oom.lt/a/1pm6rs_11",
+            "short_label": "oom.lt/a/1pm6rs_11",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_11",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_11",
+              "md5": "https://oom.lt/md5/2bdd93_11",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_11"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_11",
+            "body": "rotor_b_cap",
+            "plate": 2,
+            "step": 9
+          }
+        ]
       },
       {
         "name": "B inner C half",
@@ -888,7 +4279,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_b_inner",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_b_inner",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+            "name": "B inner C half",
+            "quantity": 1,
+            "index": 12,
+            "md5_6_alpha": "1pm6rs_12",
+            "short_url": "https://oom.lt/a/1pm6rs_12",
+            "short_label": "oom.lt/a/1pm6rs_12",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_12",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_12",
+              "md5": "https://oom.lt/md5/2bdd93_12",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_12"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_12",
+            "body": "shaft_cam_b_inner",
+            "plate": 3,
+            "step": 11
+          }
+        ]
       },
       {
         "name": "A inner C half",
@@ -896,7 +4309,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_a_inner",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_a_inner",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+            "name": "A inner C half",
+            "quantity": 1,
+            "index": 13,
+            "md5_6_alpha": "1pm6rs_13",
+            "short_url": "https://oom.lt/a/1pm6rs_13",
+            "short_label": "oom.lt/a/1pm6rs_13",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_13",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_13",
+              "md5": "https://oom.lt/md5/2bdd93_13",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_13"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_13",
+            "body": "shaft_cam_a_inner",
+            "plate": 3,
+            "step": 11
+          }
+        ]
       },
       {
         "name": "Disc A screw half",
@@ -904,7 +4339,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_a",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_a",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+            "name": "Disc A screw half",
+            "quantity": 1,
+            "index": 15,
+            "md5_6_alpha": "1pm6rs_15",
+            "short_url": "https://oom.lt/a/1pm6rs_15",
+            "short_label": "oom.lt/a/1pm6rs_15",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_15",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_15",
+              "md5": "https://oom.lt/md5/2bdd93_15",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_15"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_15",
+            "body": "rotor_a",
+            "plate": 2,
+            "step": 12
+          }
+        ]
       },
       {
         "name": "Disc A nut half",
@@ -912,7 +4369,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "rotor_a_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "rotor_a_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+            "name": "Disc A nut half",
+            "quantity": 1,
+            "index": 14,
+            "md5_6_alpha": "1pm6rs_14",
+            "short_url": "https://oom.lt/a/1pm6rs_14",
+            "short_label": "oom.lt/a/1pm6rs_14",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_14",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_14",
+              "md5": "https://oom.lt/md5/2bdd93_14",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_14"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_14",
+            "body": "rotor_a_cap",
+            "plate": 2,
+            "step": 12
+          }
+        ]
       },
       {
         "name": "A outer C half",
@@ -920,7 +4399,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "shaft_cam_a_outer",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_cam_a_outer",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+            "name": "A outer C half",
+            "quantity": 1,
+            "index": 16,
+            "md5_6_alpha": "1pm6rs_16",
+            "short_url": "https://oom.lt/a/1pm6rs_16",
+            "short_label": "oom.lt/a/1pm6rs_16",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_16",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_16",
+              "md5": "https://oom.lt/md5/2bdd93_16",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_16"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_16",
+            "body": "shaft_cam_a_outer",
+            "plate": 3,
+            "step": 14
+          }
+        ]
       },
       {
         "name": "Finishing OOBB plate",
@@ -928,7 +4429,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_nut_plate",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_nut_plate",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+            "name": "Finishing OOBB plate",
+            "quantity": 1,
+            "index": 17,
+            "md5_6_alpha": "1pm6rs_17",
+            "short_url": "https://oom.lt/a/1pm6rs_17",
+            "short_label": "oom.lt/a/1pm6rs_17",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_17",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_17",
+              "md5": "https://oom.lt/md5/2bdd93_17",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_17"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_17",
+            "body": "output_nut_plate",
+            "plate": 1,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing carrier core",
@@ -936,7 +4459,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_bottom",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_bottom",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+            "name": "Finishing carrier core",
+            "quantity": 1,
+            "index": 18,
+            "md5_6_alpha": "1pm6rs_18",
+            "short_url": "https://oom.lt/a/1pm6rs_18",
+            "short_label": "oom.lt/a/1pm6rs_18",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_18",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_18",
+              "md5": "https://oom.lt/md5/2bdd93_18",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_18"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_18",
+            "body": "carrier_bottom",
+            "plate": 3,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing N nut carrier",
@@ -944,7 +4489,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "shaft_mount_lower",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_mount_lower",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+            "name": "Finishing N nut carrier",
+            "quantity": 1,
+            "index": 19,
+            "md5_6_alpha": "1pm6rs_19",
+            "short_url": "https://oom.lt/a/1pm6rs_19",
+            "short_label": "oom.lt/a/1pm6rs_19",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_19",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_19",
+              "md5": "https://oom.lt/md5/2bdd93_19",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_19"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_19",
+            "body": "shaft_mount_lower",
+            "plate": 2,
+            "step": 15
+          }
+        ]
       },
       {
         "name": "Finishing E journal",
@@ -952,7 +4519,29 @@
         "provenance": "Native CAD body",
         "colour": "yellow",
         "key": "shaft_end_lower",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "shaft_end_lower",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+            "name": "Finishing E journal",
+            "quantity": 1,
+            "index": 22,
+            "md5_6_alpha": "1pm6rs_22",
+            "short_url": "https://oom.lt/a/1pm6rs_22",
+            "short_label": "oom.lt/a/1pm6rs_22",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_22",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_22",
+              "md5": "https://oom.lt/md5/2bdd93_22",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_22"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_22",
+            "body": "shaft_end_lower",
+            "plate": 4,
+            "step": 18
+          }
+        ]
       },
       {
         "name": "Finishing carrier cap",
@@ -960,7 +4549,29 @@
         "provenance": "Native CAD body",
         "colour": "black",
         "key": "carrier_bottom_cap",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "carrier_bottom_cap",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+            "name": "Finishing carrier cap",
+            "quantity": 1,
+            "index": 21,
+            "md5_6_alpha": "1pm6rs_21",
+            "short_url": "https://oom.lt/a/1pm6rs_21",
+            "short_label": "oom.lt/a/1pm6rs_21",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_21",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_21",
+              "md5": "https://oom.lt/md5/2bdd93_21",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_21"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_21",
+            "body": "carrier_bottom_cap",
+            "plate": 3,
+            "step": 18
+          }
+        ]
       },
       {
         "name": "Finishing bearing cylinder",
@@ -968,7 +4579,29 @@
         "provenance": "Native CAD body",
         "colour": "teal",
         "key": "output_nut_cylinder",
-        "quantity": 1
+        "quantity": 1,
+        "pieces": [
+          {
+            "key": "output_nut_cylinder",
+            "id": "oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+            "name": "Finishing bearing cylinder",
+            "quantity": 1,
+            "index": 20,
+            "md5_6_alpha": "1pm6rs_20",
+            "short_url": "https://oom.lt/a/1pm6rs_20",
+            "short_label": "oom.lt/a/1pm6rs_20",
+            "links": {
+              "a": "https://oom.lt/a/1pm6rs_20",
+              "bip": "https://oom.lt/bip/cloth_uncle_winner_major_20",
+              "md5": "https://oom.lt/md5/2bdd93_20",
+              "oomp": "https://oom.lt/oomp/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction_20"
+            },
+            "identity_source": "https://github.com/oomlout/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/tree/main/parts/oobb_part_motor_gearbox_cycloidal_version_11_30_to_1_reduction/part_20",
+            "body": "output_nut_cylinder",
+            "plate": 1,
+            "step": 18
+          }
+        ]
       }
     ],
     "hardware": [
@@ -1082,13 +4715,13 @@
     },
     {
       "kind": "spacer",
-      "title": "Build notes",
-      "ruling": "lines"
+      "title": "Print index",
+      "ruling": "pieces"
     },
     {
       "kind": "spacer",
-      "title": "Sketches",
-      "ruling": "dots"
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
       "kind": "back"

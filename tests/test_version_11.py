@@ -76,11 +76,18 @@ def test_populated_ratios_have_distinct_exports_and_instructions():
     )
 
 
-def test_one_populate_entry_defines_another_ratio(monkeypatch):
+def test_one_populate_entry_defines_another_ratio(monkeypatch, tmp_path):
     import working_oomp_populate as populate
-
-    monkeypatch.setattr(populate, "RATIOS", (20, 24, 30))
+    import working_populate
+    entry = working_populate.new_definition(ratio=24)
+    folder = tmp_path / entry["id"]
+    folder.mkdir()
+    (folder / "working.yaml").write_text(yaml.safe_dump(entry), encoding="utf-8")
+    monkeypatch.setattr(working_populate, "DIRECTORY", tmp_path)
+    monkeypatch.setattr(populate, "RATIOS", working_populate.ratios())
     option = populate.get_options([24])[0]
+    assert len(option["printed_pieces"]) == 52
+    assert option["printed_pieces"][-1]["body"] == "printed_contact_sleeve (24)"
     assert build_oomp_id(option).endswith("_24_to_1_reduction")
     assert option["native_parameters"]["reduction"] == "24"
     assert populate.define_assembly_book(24)["viewer_url"].endswith("/24-to-1/")

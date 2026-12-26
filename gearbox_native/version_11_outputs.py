@@ -264,6 +264,7 @@ def publish(part, source, views, template_sha=None):
 
     nav = ROOT / "navigation_oobb/oobb/part/motor_gearbox/cycloidal" / STYLE / f"{ring}_to_1_reduction"
     nav.mkdir(parents=True, exist_ok=True)
+    (nav / "oomp_id.txt").write_text(part.name + "\n", encoding="utf-8", newline="\n")
     link = os.path.relpath(part / "README.md", nav).replace(os.sep, "/")
     (nav / "README.md").write_text(f"# Manual {ring}:1 cycloidal gearbox\n\n[Parts and assembly notes]({link})\n", newline="\n")
     (nav / "active_part.json").write_text(json.dumps(dict(version=STYLE, part_id=part.name,

@@ -18,7 +18,7 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 
 from .assembly_book_pages import page_plan
-from .assembly_book_sheets import draw_parts_page, draw_workshop_page
+from .assembly_book_sheets import draw_parts_page, draw_workshop_page, draw_print_index
 
 
 def fonts():
@@ -66,6 +66,10 @@ def publish(**kwargs):
     margin, gutter = style["margin_mm"]*mm, style["gutter_mm"]*mm
     per_page = style["columns"]*style["rows"]
     plan = page_plan(step_count=len(data["steps"]), steps_per_page=per_page, signature_pages=book["signature_pages"], summary_step=book["summary_step"])
+    if plan[9]["kind"] != "spacer":
+        raise ValueError("Review print index position before changing the assembly sequence")
+    plan[9].update(title="Print index", ruling="pieces")
+    plan[10].update(title="Build notes", ruling="lines")
     book["viewer_start"] = "page-01"
     groups = inventory_groups(data=data)
     data["summary_inventory"] = groups
@@ -182,7 +186,27 @@ def publish(**kwargs):
             baseline = name_top-used-0.65*mm-style["font_code_pt"]*.75
             if baseline < item_top-19.8*mm:
                 raise ValueError("Part URL outside its row: "+key)
-            part_url(part, box_x+2*mm, baseline)
+            copies = part.get("pieces", [])
+            if len(copies) == 1:
+                item = copies[0]
+                pdf.setFont(mono_bold, 6.4)
+                pdf.drawString(box_x+2*mm, baseline, f'P{item["index"]}   Plate {item["plate"]}')
+                pdf.linkURL(item["identity_source"], (box_x, item_top-19*mm, box_x+box_w, item_top), thickness=0)
+            elif copies:
+                pdf.setFont(mono_bold, 6.4)
+                pdf.drawString(box_x+2*mm, baseline, f'P{copies[0]["index"]}-P{copies[-1]["index"]}   Plate {copies[0]["plate"]}')
+            else:
+                part_url(part, box_x+2*mm, baseline)
+        if len(step["pieces"]) > 5:
+            grid = sorted(step["pieces"], key=lambda item: item["index"])
+            pdf.setFont(mono_bold, 6.6)
+            for i, piece in enumerate(grid):
+                cell_x = box_x + (i % 4)*box_w/4
+                cell_y = box_top - box_h - (i//4+1)*5*mm
+                if cell_y < y+2*mm:
+                    raise ValueError("Too many sleeve links for this page")
+                pdf.drawString(cell_x+mm, cell_y+mm, f'P{piece["index"]}')
+                pdf.linkURL(piece["identity_source"], (cell_x,cell_y,cell_x+box_w/4,cell_y+5*mm), thickness=0)
         picture(step["key"], x+2*mm, y+3*mm, box_x-x-4*mm, card_h-15*mm)
         # No arrows, captions, titles, footer or explanatory text on step panels.
 
@@ -221,6 +245,8 @@ def publish(**kwargs):
             picture(book["summary_view"], 29*mm, 16*mm, page_w-58*mm, page_h-40*mm)
         elif kind == "parts":
             draw_parts_page(pdf, data=data, raw=output/"render/raw")
+        elif kind == "spacer" and page.get("ruling") == "pieces":
+            draw_print_index(pdf, data=data, page=page)
         elif kind == "spacer":
             draw_workshop_page(pdf, data=data, page=page)
         elif kind == "back":

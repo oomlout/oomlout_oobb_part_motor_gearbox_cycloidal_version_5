@@ -188,7 +188,8 @@ def main(output=None,evidence=None,style=None):
   assert any(c.get('name') in ('output_casing_lobes','output_nut_plate') for c in document['components']),'Publish the native master first'
   unknown=set(option.get('native_parameters',{}))-favorites
   if unknown:raise ValueError(f'Variant changes non-exposed parameters: {unknown}')
- working_oomp_populate.main(style=style)
+ import working_populate
+ working_populate.main(style=style)
  for option in options:
   working_oomp.main(part_filter=working_oomp_populate.build_oomp_id(option),wait_for_completion=True)
  catalogue_label = options[0]['style'] if len({o['style'] for o in options})==1 else NATIVE_NAME
