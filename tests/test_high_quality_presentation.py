@@ -25,7 +25,11 @@ class HighQualityPresentationTests(unittest.TestCase):
     def test_m6_thread_uses_matching_designation_and_pick(self):
         spec=copy.deepcopy(self.f.SPECS['bolt_m3_25mm_hex_head'])
         spec['designation']='M6x1'
-        spec['parameters'].update(diameter=6,length=40,head_af=10,head_height=4)
+        # OOMP hardware_bolt_m6_40_mm_length at oomp_hardware_bolt_version_5@9b9b643.
+        # The shaft pick depends on the tip chamfer. Do not inherit the M3 tip.
+        spec['pitch']=1
+        spec['parameters'].update(diameter=6,length=40,head_af=10,head_height=4,
+                                  tip_chamfer=.5,runout=1)
         client=Client();self.f.author(client,spec)
         thread=next(p for c,p in client.commands if c=='solid.thread')
         self.assertEqual(thread['designation'],'M6x1')
