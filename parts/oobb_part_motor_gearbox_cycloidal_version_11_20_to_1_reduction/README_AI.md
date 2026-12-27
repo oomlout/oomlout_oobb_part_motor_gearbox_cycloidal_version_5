@@ -30,7 +30,7 @@ subprocess.run([sys.executable, "action_export_native.py", "--design", str(desig
 
 Keep the reduction in the native master and input YAML aligned. The two ratios share the version 11 recipe. The native export above runs only this ratio.
 
-**Check the result** — Compare the ratio in native_parameters with the motion verification. Keep the cycloids opposed and check bearing and shaft clearance at each stage.
+**Check the result** — Compare the ratio in native_parameters with the motion verification. Keep the cycloids opposed and check bearing and shaft clearance at each stage. Check the ratio on the native design. Do not mix the cycloids, carriers or indexed print files from the two sets.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 48 indexed pieces](part_1/)
 <!-- workshop:end -->

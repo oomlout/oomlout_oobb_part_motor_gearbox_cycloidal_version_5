@@ -1,44 +1,6 @@
 {
   "home": "README.md",
-  "id": "oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction",
-  "example": "a cycloidal reduction stage",
-  "purpose": "Choose a 20∶1 or 30∶1 reduction. Hold the inner carrier fixed and turn the input shaft to move the outer casing.",
-  "caption": "A drive pedestal under the square gearbox shows the central input and the clearance around the rotating flanges. The pedestal illustrates the drive arrangement.",
-  "check": "Check the ratio on the native design. Do not mix the cycloids, carriers or indexed print files from the two sets.",
-  "verify": "Compare the ratio in native_parameters with the motion verification. Keep the cycloids opposed and check bearing and shaft clearance at each stage.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "Keep the reduction in the native master and input YAML aligned. The two ratios share the version 11 recipe. The native export above runs only this ratio.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "gearbox",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }

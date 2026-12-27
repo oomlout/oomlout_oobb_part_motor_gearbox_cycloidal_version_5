@@ -30,13 +30,17 @@ subprocess.run([sys.executable, "action_export_native.py", "--design", str(desig
 
 Keep the reduction in the native master and input YAML aligned. The two ratios share the version 11 recipe. The native export above runs only this ratio.
 
-**Check the result** — Compare the ratio in native_parameters with the motion verification. Keep the cycloids opposed and check bearing and shaft clearance at each stage.
+**Check the result** — Compare the ratio in native_parameters with the motion verification. Keep the cycloids opposed and check bearing and shaft clearance at each stage. Check the ratio on the native design. Do not mix the cycloids, carriers or indexed print files from the two sets.
 
 [Layout SCAD](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.scad) · [Layout STL](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl) · [Printer project](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf) · [Plate assignments](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/plates.yaml) · [Assembly PDF](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.pdf) · [First of 48 indexed pieces](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Run these commands from the repository root with the configured SolidCraft environment, Blender and Bambu Studio available.
