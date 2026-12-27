@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Choose a 20∶1 or 30∶1 reduction. Hold the inner carrier fixed and turn the input shaft to move the outer casing.
 
-[Example design](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/) · [Print project](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf) · [Print layout](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl) · [Offline guide](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/) · [Print project](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf) · [Print layout](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_motor_gearbox_cycloidal_version_5/20-to-1/) · [Assembly PDF](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a cycloidal reduction stage](showcase/in-use.jpg)](showcase/workshop.blend)
 
