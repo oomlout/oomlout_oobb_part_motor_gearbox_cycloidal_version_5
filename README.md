@@ -1,5 +1,19 @@
 # OOBB cycloidal gearbox
 
+<!-- workshop:start -->
+Choose a 20∶1 or 30∶1 reduction. Hold the inner carrier fixed and turn the input shaft to move the outer casing.
+
+[Example design](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/) · [Print project](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/working.3mf) · [Print layout](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/3dpr.stl) · [Offline guide](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_motor_gearbox_cycloidal_version_11_20_to_1_reduction/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a cycloidal reduction stage](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*A drive pedestal under the square gearbox shows the central input and the clearance around the rotating flanges. The pedestal illustrates the drive arrangement.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Check the ratio on the native design. Do not mix the cycloids, carriers or indexed print files from the two sets.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Hold the black inner carrier fixed and drive the centre shaft. The ratio gives the number of input turns for one turn of the turquoise outer casing. Each ratio uses two opposed cycloids, square OOBB flanges and 6810 casing bearings.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
